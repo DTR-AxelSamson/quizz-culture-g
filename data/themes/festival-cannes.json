@@ -3,7 +3,7 @@
   "titre": "Le Festival de Cannes",
   "categorie": "Cinéma",
   "emoji": "🌴",
-  "accroche": "Tapis rouge, montée des marches et palmarès attendus : montez sur la Croisette pour tester votre culture du plus prestigieux des festivals.",
+  "accroche": "Tapis rouge, montée des marches et palmarès très attendus : testez votre culture du plus prestigieux des festivals de cinéma.",
   "questions": [
     {
       "q": "Comment s'appelle la récompense suprême du Festival de Cannes ?",
@@ -19,7 +19,7 @@
       "choix": ["La Croisette", "La promenade des Anglais", "La Canebière", "Le cours Mirabeau"],
       "fiche": {
         "titre": "La Croisette",
-        "texte": "Le boulevard de la Croisette est la célèbre promenade de Cannes qui longe la baie sur environ deux kilomètres, bordée de palmiers, de plages privées et de palaces comme le Carlton, le Martinez ou le Majestic. Le Palais des festivals et des congrès, inauguré en 1982 à son extrémité ouest, accueille les projections officielles et la montée des marches. Pendant le Festival, la Croisette est envahie par les photographes, les badauds et les professionnels, au point que son nom désigne souvent le Festival lui-même.",
+        "texte": "Le boulevard de la Croisette est la célèbre promenade de Cannes qui longe la baie, bordée de palmiers, de plages privées et de palaces comme le Carlton, le Martinez ou le Majestic. Le Palais des festivals et des congrès, inauguré en 1982 à son extrémité ouest, accueille les projections officielles et la montée des marches. Pendant le Festival, la Croisette est envahie par les photographes, les badauds et les professionnels, au point que son nom désigne souvent le Festival lui-même.",
         "wiki": "Boulevard de la Croisette"
       }
     },
@@ -28,7 +28,7 @@
       "choix": ["Les Alpes-Maritimes", "Le Var", "Les Bouches-du-Rhône", "Les Alpes-de-Haute-Provence"],
       "fiche": {
         "titre": "Cannes",
-        "texte": "Cannes est une ville de la Côte d'Azur située dans le département des Alpes-Maritimes, à une trentaine de kilomètres à l'ouest de Nice, face aux îles de Lérins. Ancien village de pêcheurs, elle devient une station de villégiature prisée au XIXe siècle, après l'installation du lord britannique Henry Brougham dans les années 1830. Son climat doux et ses plages attirent l'aristocratie européenne, puis les vedettes. Le Festival international du film, qu'elle accueille depuis l'après-guerre, lui assure une renommée mondiale.",
+        "texte": "Cannes est une ville de la Côte d'Azur située dans le département des Alpes-Maritimes, à une trentaine de kilomètres à l'ouest de Nice, face aux îles de Lérins. Ancien village de pêcheurs, elle devient une station de villégiature prisée au XIXe siècle, après l'installation du lord britannique Henry Brougham dans les années 1830. Son climat doux et ses plages attirent l'aristocratie européenne, puis les vedettes. Le Festival international du film, qu'elle accueille chaque année, lui assure une renommée mondiale.",
         "wiki": "Cannes"
       }
     },
