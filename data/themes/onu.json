@@ -78,11 +78,11 @@
       }
     },
     {
-      "q": "Quel secrétaire général suédois de l'ONU est mort dans un accident d'avion en Afrique en 1961 ?",
+      "q": "Quel secrétaire général suédois de l'ONU a péri en 1961 lorsque son avion s'est écrasé en Afrique ?",
       "choix": ["Dag Hammarskjöld", "Trygve Lie", "U Thant", "Kurt Waldheim"],
       "fiche": {
         "titre": "Dag Hammarskjöld",
-        "texte": "Dag Hammarskjöld est un diplomate suédois, deuxième secrétaire général des Nations unies, de 1953 à 1961. Il renforce considérablement le rôle de l'organisation, notamment lors de la crise de Suez en 1956, avec la création de la première grande force de maintien de la paix. Le 18 septembre 1961, alors qu'il tente une médiation dans la crise du Congo, son avion s'écrase près de Ndola, en Rhodésie du Nord, l'actuelle Zambie. Il reçoit à titre posthume le prix Nobel de la paix en 1961.",
+        "texte": "Dag Hammarskjöld est un diplomate suédois, deuxième secrétaire général des Nations unies, de 1953 à 1961. Il renforce considérablement le rôle de l'organisation, notamment lors de la crise de Suez en 1956, avec la création de la première grande force de maintien de la paix. Le 18 septembre 1961, alors qu'il tente une médiation dans la crise du Congo, son avion s'écrase près de Ndola, en Rhodésie du Nord, l'actuelle Zambie, dans des circonstances qui restent débattues. Il reçoit à titre posthume le prix Nobel de la paix en 1961.",
         "wiki": "Dag Hammarskjöld"
       }
     },

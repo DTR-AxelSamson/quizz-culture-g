@@ -61,7 +61,7 @@
     },
     {
       "q": "Quelle est la deuxième plus grande île du monde ?",
-      "choix": ["La Nouvelle-Guinée", "Bornéo", "Madagascar", "Sumatra"],
+      "choix": ["La Nouvelle-Guinée", "Sumatra", "Honshū", "La Grande-Bretagne"],
       "fiche": {
         "titre": "Nouvelle-Guinée",
         "texte": "La Nouvelle-Guinée est la deuxième plus grande île du monde, après le Groenland, avec environ 785 000 kilomètres carrés. Située au nord de l'Australie, elle est partagée entre l'Indonésie, à l'ouest, et la Papouasie-Nouvelle-Guinée, à l'est. Montagneuse et couverte de forêts tropicales, elle abrite une extraordinaire diversité culturelle, avec plusieurs centaines de langues, et des oiseaux spectaculaires comme les paradisiers. Son point culminant, le Puncak Jaya, dépasse 4 800 mètres d'altitude.",

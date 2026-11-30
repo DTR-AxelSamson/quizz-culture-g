@@ -78,7 +78,7 @@
       }
     },
     {
-      "q": "Quelle joueuse américaine détient le record de sept victoires dans le simple dames de Roland-Garros ?",
+      "q": "Quelle joueuse américaine a remporté sept fois le simple dames de Roland-Garros, entre 1974 et 1986 ?",
       "choix": ["Chris Evert", "Martina Navratilova", "Monica Seles", "Serena Williams"],
       "fiche": {
         "titre": "Chris Evert",

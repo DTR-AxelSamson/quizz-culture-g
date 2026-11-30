@@ -88,7 +88,7 @@
     },
     {
       "q": "Quel est le plus haut sommet du Canada ?",
-      "choix": ["Le mont Logan", "Le mont Robson", "Le mont Columbia", "Le mont Saint Elias"],
+      "choix": ["Le mont Logan", "Le mont Robson", "Le mont Columbia", "Le mont Saint-Élie"],
       "fiche": {
         "titre": "Mont Logan",
         "texte": "Le mont Logan est le plus haut sommet du Canada, culminant à près de 5 960 mètres dans le territoire du Yukon, au sein des monts Saint-Élie, près de la frontière avec l'Alaska. Deuxième plus haut sommet d'Amérique du Nord, il porte le nom du géologue William Edmond Logan, fondateur de la Commission géologique du Canada. Son massif est l'un des plus volumineux du monde. Sa première ascension a été réalisée en 1925 par une expédition canado-américaine.",
