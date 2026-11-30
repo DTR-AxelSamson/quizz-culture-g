@@ -3,14 +3,14 @@
   "titre": "Les Rolling Stones",
   "categorie": "Musique",
   "emoji": "👅",
-  "accroche": "Soixante ans de riffs, de scandales et de tournées géantes : êtes-vous incollable sur les « bad boys » du rock ?",
+  "accroche": "Plus de soixante ans de riffs, de scandales et de tournées géantes : êtes-vous incollable sur les « bad boys » du rock ?",
   "questions": [
     {
       "q": "Qui est le chanteur des Rolling Stones depuis les débuts du groupe ?",
       "choix": ["Mick Jagger", "Roger Daltrey", "Robert Plant", "Rod Stewart"],
       "fiche": {
         "titre": "Mick Jagger",
-        "texte": "Mick Jagger, né le 26 juillet 1943 à Dartford, dans le Kent, est le chanteur et leader charismatique des Rolling Stones. Ancien étudiant de la London School of Economics, il forme avec le guitariste Keith Richards l'un des tandems d'auteurs-compositeurs les plus prolifiques du rock. Sa voix, ses lèvres pulpeuses et son jeu de scène survolté ont largement façonné l'image du groupe. Également acteur et artiste solo, il a été anobli par la reine Élisabeth II en 2003.",
+        "texte": "Mick Jagger, né le 26 juillet 1943 à Dartford, dans le Kent, est le chanteur et leader charismatique des Rolling Stones. Ancien étudiant de la London School of Economics, il forme avec le guitariste Keith Richards l'un des tandems d'auteurs-compositeurs les plus prolifiques du rock. Sa voix, ses lèvres pulpeuses et son jeu de scène survolté ont largement façonné l'image du groupe. Également acteur et artiste solo, il a été anobli en 2003.",
         "wiki": "Mick Jagger"
       }
     },
