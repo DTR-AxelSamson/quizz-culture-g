@@ -1,0 +1,99 @@
+{
+  "id": "chateaux-loire",
+  "titre": "Les châteaux de la Loire",
+  "categorie": "Géographie",
+  "emoji": "🏰",
+  "accroche": "Rois, favorites et complots : visitez les joyaux de la Renaissance qui jalonnent le Val de Loire.",
+  "questions": [
+    {
+      "q": "Quel est le plus vaste des châteaux de la Loire, lancé par François Ier en 1519 ?",
+      "choix": ["Chambord", "Amboise", "Saumur", "Loches"],
+      "fiche": {
+        "titre": "Château de Chambord",
+        "texte": "Le château de Chambord, dans le Loir-et-Cher, est le plus vaste des châteaux de la Loire. Sa construction est lancée en 1519 par François Ier, qui souhaite en faire un pavillon de chasse grandiose au cœur d'une forêt giboyeuse. Il compte plus de 400 pièces et une forêt de cheminées et de lanternes sur ses toits. En son centre s'élève un célèbre escalier à double révolution, dont la conception aurait pu être inspirée par Léonard de Vinci. Son domaine, entouré d'un mur d'une trentaine de kilomètres, est le plus grand parc clos d'Europe.",
+        "wiki": "Château de Chambord"
+      }
+    },
+    {
+      "q": "Quel château est célèbre pour sa galerie qui enjambe le Cher ?",
+      "choix": ["Chenonceau", "Montsoreau", "Valençay", "Loches"],
+      "fiche": {
+        "titre": "Château de Chenonceau",
+        "texte": "Le château de Chenonceau, en Indre-et-Loire, est bâti au-dessus du Cher. Il est construit à partir de 1513 pour Thomas Bohier, receveur des finances, sur les fondations d'un ancien moulin. Le roi Henri II l'offre ensuite à sa favorite, Diane de Poitiers, qui fait édifier un pont reliant le château à l'autre rive. Ce pont est couvert dans les années 1570 d'une galerie à deux étages, qui donne au château sa silhouette unique. Surnommé « le château des Dames », il a été façonné par plusieurs femmes au fil des siècles.",
+        "wiki": "Château de Chenonceau"
+      }
+    },
+    {
+      "q": "Quel château est réputé pour ses jardins Renaissance, dont un célèbre potager décoratif ?",
+      "choix": ["Villandry", "Valençay", "Brissac", "Saumur"],
+      "fiche": {
+        "titre": "Château de Villandry",
+        "texte": "Le château de Villandry, en Indre-et-Loire, est le dernier des grands châteaux de la Loire bâtis à la Renaissance, achevé vers 1536 pour Jean Le Breton, haut fonctionnaire au service de François Ier. Il est surtout célèbre pour ses jardins, recréés au début du XXe siècle par le médecin espagnol Joachim Carvallo dans l'esprit de la Renaissance. Son potager décoratif, où légumes et fleurs dessinent des motifs géométriques renouvelés à chaque saison, est unique au monde. On y trouve aussi un jardin d'ornement aux buis taillés et un jardin d'eau.",
+        "wiki": "Château de Villandry"
+      }
+    },
+    {
+      "q": "Quel château a inspiré à Hergé le château de Moulinsart, demeure du capitaine Haddock ?",
+      "choix": ["Cheverny", "Brissac", "Valençay", "Montsoreau"],
+      "fiche": {
+        "titre": "Château de Cheverny",
+        "texte": "Le château de Cheverny, dans le Loir-et-Cher, est un château de style classique bâti au début du XVIIe siècle, appartenant à la même famille depuis plus de six siècles, la famille Hurault. Sa façade harmonieuse en pierre blanche de Bourré a inspiré à Hergé le château de Moulinsart, demeure du capitaine Haddock : le dessinateur en a simplement retiré les deux ailes extérieures. Le château a conservé un riche mobilier d'époque et une meute de chiens de chasse à courre, dont le repas attire les visiteurs.",
+        "wiki": "Château de Cheverny"
+      }
+    },
+    {
+      "q": "Quel château aurait inspiré à Charles Perrault le décor de « La Belle au bois dormant » ?",
+      "choix": ["Ussé", "Montsoreau", "Saumur", "Sully-sur-Loire"],
+      "fiche": {
+        "titre": "Château d'Ussé",
+        "texte": "Le château d'Ussé, en Indre-et-Loire, se dresse en bordure de la forêt de Chinon, dominant la vallée de l'Indre près de sa confluence avec la Loire. Avec ses tours, ses toits pointus et ses tourelles blanches, il aurait inspiré à Charles Perrault le château de « La Belle au bois dormant », conte publié en 1697. D'origine médiévale, il a été transformé aux XVe et XVIe siècles, puis agrémenté au XVIIe siècle de jardins en terrasses. Des mannequins y mettent aujourd'hui en scène le célèbre conte.",
+        "wiki": "Château d'Ussé"
+      }
+    },
+    {
+      "q": "Dans quel château le roi Henri III fit-il assassiner le duc de Guise en 1588 ?",
+      "choix": ["Blois", "Amboise", "Loches", "Chinon"],
+      "fiche": {
+        "titre": "Château de Blois",
+        "texte": "Le château de Blois, dans le Loir-et-Cher, fut l'une des résidences favorites des rois de France à la Renaissance. Il réunit des ailes de styles différents, dont l'aile François Ier et son célèbre escalier à vis, ajouré et sculpté, qui s'avance sur la cour. Le 23 décembre 1588, pendant les guerres de Religion, le roi Henri III y fait assassiner par sa garde Henri de Guise, chef de la Ligue catholique, qui menaçait son autorité. Le cardinal de Guise, son frère, est tué le lendemain.",
+        "wiki": "Château de Blois"
+      }
+    },
+    {
+      "q": "Quel château Renaissance, bâti sur une île de l'Indre, semble flotter sur l'eau ?",
+      "choix": ["Azay-le-Rideau", "Loches", "Valençay", "Montsoreau"],
+      "fiche": {
+        "titre": "Château d'Azay-le-Rideau",
+        "texte": "Le château d'Azay-le-Rideau, en Indre-et-Loire, est un chef-d'œuvre de la première Renaissance française. Il a été construit entre 1518 et 1527 pour Gilles Berthelot, trésorier de France et maire de Tours, sur une île de l'Indre, dont les eaux forment un miroir autour de ses façades. Accusé de malversations, son propriétaire dut fuir avant la fin des travaux et le château fut confisqué par François Ier. Honoré de Balzac l'a décrit comme « un diamant taillé à facettes, serti par l'Indre ».",
+        "wiki": "Château d'Azay-le-Rideau"
+      }
+    },
+    {
+      "q": "Quel roi mourut à Amboise en 1498 après s'être heurté la tête contre le linteau d'une porte ?",
+      "choix": ["Charles VIII", "Louis XI", "Louis XII", "François Ier"],
+      "fiche": {
+        "titre": "Charles VIII",
+        "texte": "Charles VIII, fils de Louis XI, devient roi de France en 1483, à l'âge de treize ans. Il est l'initiateur des guerres d'Italie, lancées en 1494 pour faire valoir ses droits sur le royaume de Naples ; il en rapporte le goût de l'art italien et fait venir des artistes pour embellir le château d'Amboise, où il est né. Le 7 avril 1498, alors qu'il se rend à une partie de jeu de paume, il se heurte violemment le front contre le linteau d'une porte basse et meurt quelques heures plus tard. Sans héritier, il a pour successeur Louis XII.",
+        "wiki": "Charles VIII (roi de France)"
+      }
+    },
+    {
+      "q": "Dans quel château fut célébré, en 1491, le mariage d'Anne de Bretagne avec le roi de France ?",
+      "choix": ["Langeais", "Amboise", "Loches", "Saumur"],
+      "fiche": {
+        "titre": "Château de Langeais",
+        "texte": "Le château de Langeais, en Indre-et-Loire, est une forteresse de la fin du Moyen Âge construite dans les années 1460 pour Jean Bourré, ministre du roi Louis XI. Le 6 décembre 1491, il accueille le mariage du roi Charles VIII et de la duchesse Anne de Bretagne, union qui prépare le rattachement de la Bretagne au royaume de France. Une reconstitution de la cérémonie y est présentée. Dans son parc se dressent les ruines d'un donjon de pierre élevé vers l'an mil par le comte d'Anjou Foulques Nerra, l'un des plus anciens de France.",
+        "wiki": "Château de Langeais"
+      }
+    },
+    {
+      "q": "Quel château Catherine de Médicis imposa-t-elle à Diane de Poitiers en échange de Chenonceau ?",
+      "choix": ["Chaumont-sur-Loire", "Amboise", "Blois", "Loches"],
+      "fiche": {
+        "titre": "Château de Chaumont-sur-Loire",
+        "texte": "Le château de Chaumont-sur-Loire, dans le Loir-et-Cher, domine la Loire du haut d'un coteau. Acquis par Catherine de Médicis en 1550, il devient l'instrument de sa revanche : après la mort d'Henri II en 1559, la reine contraint Diane de Poitiers, l'ancienne favorite du roi, à lui céder Chenonceau en échange de Chaumont. Diane n'y séjourne guère et se retire dans son château d'Anet. Le domaine accueille depuis 1992 le Festival international des jardins, qui présente chaque année des créations paysagères contemporaines.",
+        "wiki": "Château de Chaumont-sur-Loire"
+      }
+    }
+  ]
+}
