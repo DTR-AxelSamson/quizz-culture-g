@@ -10,7 +10,7 @@
       "choix": ["Le requin-baleine", "Le grand requin blanc", "Le requin-tigre", "Le requin-marteau"],
       "fiche": {
         "titre": "Le requin-baleine",
-        "texte": "Le requin-baleine est le plus grand poisson du monde : il dépasse couramment 12 mètres de long et peut peser plusieurs dizaines de tonnes. Malgré sa taille, ce géant paisible se nourrit presque exclusivement de plancton, de petits poissons et d'œufs, qu'il filtre en nageant la bouche grande ouverte. Il vit dans les eaux chaudes des océans tropicaux et se reconnaît à sa peau sombre parsemée de taches claires, propre à chaque individu. Ce n'est pas une baleine : il doit simplement son nom à sa taille et à son mode d'alimentation.",
+        "texte": "Le requin-baleine est le plus grand poisson du monde : il peut dépasser 12 mètres de long et peser plus de 20 tonnes. Malgré sa taille, ce géant paisible se nourrit presque exclusivement de plancton, de petits poissons et d'œufs, qu'il filtre en nageant la bouche grande ouverte. Il vit dans les eaux chaudes des océans tropicaux et se reconnaît à sa peau sombre parsemée de taches claires, propre à chaque individu. Ce n'est pas une baleine : il doit simplement son nom à sa taille et à son mode d'alimentation.",
         "wiki": "Requin-baleine"
       }
     },

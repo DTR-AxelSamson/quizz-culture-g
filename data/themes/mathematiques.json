@@ -16,7 +16,7 @@
     },
     {
       "q": "Quel mathématicien grec a donné son nom à un théorème sur le triangle rectangle ?",
-      "choix": ["Pythagore", "Thalès", "Archimède", "Euclide"],
+      "choix": ["Pythagore", "Ératosthène", "Archimède", "Euclide"],
       "fiche": {
         "titre": "Le théorème de Pythagore",
         "texte": "Le théorème de Pythagore énonce que, dans un triangle rectangle, le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Il porte le nom de Pythagore, philosophe et mathématicien grec du VIe siècle avant notre ère, fondateur d'une école à Crotone, en Italie du Sud. La relation était pourtant déjà connue et utilisée bien avant lui, notamment par les Babyloniens. Le triplet 3, 4, 5 en est l'exemple le plus célèbre : 9 + 16 = 25.",

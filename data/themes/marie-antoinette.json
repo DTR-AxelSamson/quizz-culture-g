@@ -19,7 +19,7 @@
       "choix": ["Louis XVI", "Louis XV", "Louis XVIII", "Charles X"],
       "fiche": {
         "titre": "Louis XVI",
-        "texte": "Louis XVI, petit-fils de Louis XV, épouse Marie-Antoinette le 16 mai 1770 dans la chapelle royale du château de Versailles. Il devient roi de France en 1774, à vingt ans. Le couple n'a son premier enfant qu'en 1778, après huit années d'un mariage longtemps resté sans descendance. Ils ont quatre enfants, dont seule leur fille aînée, Marie-Thérèse, survivra à la Révolution. Déchu en 1792, Louis XVI est guillotiné le 21 janvier 1793, neuf mois avant son épouse.",
+        "texte": "Louis XVI, petit-fils de Louis XV, épouse Marie-Antoinette le 16 mai 1770 dans la chapelle royale du château de Versailles. Il devient roi de France en 1774, à dix-neuf ans. Le couple n'a son premier enfant qu'en 1778, après huit années d'un mariage longtemps resté sans descendance. Ils ont quatre enfants, dont seule leur fille aînée, Marie-Thérèse, survivra à la Révolution. Déchu en 1792, Louis XVI est guillotiné le 21 janvier 1793, neuf mois avant son épouse.",
         "wiki": "Louis XVI"
       }
     },
@@ -92,7 +92,7 @@
       "fiche": {
         "titre": "Maria Antonia",
         "texte": "Marie-Antoinette est née sous le nom de Maria Antonia Josepha Johanna de Habsbourg-Lorraine, le 2 novembre 1755 au palais de la Hofburg à Vienne. Elle est le quinzième et avant-dernier enfant de l'impératrice Marie-Thérèse d'Autriche, dont presque toutes les filles portent le prénom de Maria. Dans sa famille, on la surnommait « Antoine ». C'est lors de son mariage avec le dauphin de France, en 1770, que son prénom est francisé en Marie-Antoinette.",
-        "wiki": "Marie-Thérèse d'Autriche"
+        "wiki": "Marie-Antoinette d'Autriche"
       }
     }
   ]
