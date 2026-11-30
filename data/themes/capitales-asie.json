@@ -1,0 +1,99 @@
+{
+  "id": "capitales-asie",
+  "titre": "Les capitales d'Asie",
+  "categorie": "Géographie",
+  "emoji": "🌏",
+  "accroche": "Mégapoles bouillonnantes ou villes nouvelles sorties de terre : saurez-vous situer les capitales du plus vaste continent ?",
+  "questions": [
+    {
+      "q": "Quelle est la capitale de la Chine ?",
+      "choix": ["Pékin", "Shanghai", "Hong Kong", "Canton"],
+      "fiche": {
+        "titre": "Pékin",
+        "texte": "Pékin, ou Beijing, est la capitale de la république populaire de Chine. Son nom signifie « capitale du Nord ». Elle a été la capitale impériale sous les dynasties Yuan, Ming et Qing, qui y ont laissé la Cité interdite, immense palais des empereurs, et le temple du Ciel. Au cœur de la ville s'étend la place Tian'anmen, l'une des plus vastes places urbaines du monde. Pékin a accueilli les Jeux olympiques d'été en 2008, puis ceux d'hiver en 2022.",
+        "wiki": "Pékin"
+      }
+    },
+    {
+      "q": "Quelle ville est la capitale de la Thaïlande ?",
+      "choix": ["Bangkok", "Chiang Mai", "Phuket", "Pattaya"],
+      "fiche": {
+        "titre": "Bangkok",
+        "texte": "Bangkok est la capitale et de loin la plus grande ville de la Thaïlande. Fondée comme capitale en 1782 par le roi Rama Ier, premier souverain de la dynastie Chakri, elle s'étend sur les rives du fleuve Chao Phraya. Les Thaïlandais l'appellent Krung Thep, « la cité des anges », abréviation d'un nom cérémoniel parmi les plus longs du monde. Ses temples, comme le Wat Pho et son Bouddha couché, son Grand Palais et ses marchés flottants attirent des millions de visiteurs.",
+        "wiki": "Bangkok"
+      }
+    },
+    {
+      "q": "Quelle est la capitale de la Corée du Sud ?",
+      "choix": ["Séoul", "Busan", "Incheon", "Pyongyang"],
+      "fiche": {
+        "titre": "Séoul",
+        "texte": "Séoul est la capitale de la Corée du Sud, traversée par le fleuve Han. Elle est devenue la capitale du royaume de Corée en 1394, sous la dynastie Joseon, qui y a bâti plusieurs palais, dont le Gyeongbokgung. Ravagée pendant la guerre de Corée, elle s'est transformée en quelques décennies en une métropole moderne et technologique, au cœur d'une agglomération qui rassemble près de la moitié de la population du pays. Elle a accueilli les Jeux olympiques d'été de 1988.",
+        "wiki": "Séoul"
+      }
+    },
+    {
+      "q": "Quelle ville est la capitale de l'Inde ?",
+      "choix": ["New Delhi", "Bombay", "Calcutta", "Bangalore"],
+      "fiche": {
+        "titre": "New Delhi",
+        "texte": "New Delhi est la capitale de l'Inde. Décidée en 1911 par les Britanniques, qui choisissent alors de quitter Calcutta pour s'installer à Delhi, cette ville nouvelle est conçue principalement par l'architecte Edwin Lutyens et inaugurée en 1931. Ses larges avenues relient le palais présidentiel, Rashtrapati Bhavan, à la Porte de l'Inde, monument aux morts de la Première Guerre mondiale. New Delhi fait partie de l'immense agglomération de Delhi, riche de monuments moghols comme le Fort Rouge.",
+        "wiki": "New Delhi"
+      }
+    },
+    {
+      "q": "Hanoï est la capitale de quel pays ?",
+      "choix": ["Le Viêt Nam", "Le Laos", "Le Cambodge", "La Thaïlande"],
+      "fiche": {
+        "titre": "Hanoï",
+        "texte": "Hanoï est la capitale du Viêt Nam, située dans le delta du fleuve Rouge, au nord du pays, sur un site occupé depuis plus d'un millénaire. Ancienne capitale de l'Indochine française à partir de 1902, elle devient la capitale du Viêt Nam du Nord en 1954, puis du pays réunifié en 1976. Elle se distingue par son vieux quartier aux rues commerçantes, le lac Hoàn Kiếm et le mausolée de Hô Chi Minh. Sa grande rivale économique est Hô Chi Minh-Ville, l'ancienne Saïgon.",
+        "wiki": "Hanoï"
+      }
+    },
+    {
+      "q": "Quelle ville nouvelle, bâtie dans les années 1960, est la capitale du Pakistan ?",
+      "choix": ["Islamabad", "Lahore", "Rawalpindi", "Peshawar"],
+      "fiche": {
+        "titre": "Islamabad",
+        "texte": "Islamabad est la capitale du Pakistan. Elle a été construite dans les années 1960 pour remplacer Karachi, jugée trop excentrée et vulnérable, selon un plan d'urbanisme dessiné par l'architecte grec Constantinos Doxiadis. Son nom signifie « la ville de l'islam ». Située au pied des collines de Margalla, elle forme une agglomération jumelle avec Rawalpindi, qui servit de capitale provisoire pendant les travaux. Elle abrite la mosquée Faisal, l'une des plus grandes du monde.",
+        "wiki": "Islamabad"
+      }
+    },
+    {
+      "q": "Oulan-Bator est la capitale de quel pays ?",
+      "choix": ["La Mongolie", "Le Kazakhstan", "Le Kirghizistan", "L'Ouzbékistan"],
+      "fiche": {
+        "titre": "Oulan-Bator",
+        "texte": "Oulan-Bator est la capitale de la Mongolie et regroupe près de la moitié de la population du pays. Son nom, adopté en 1924 lors de la proclamation de la République populaire mongole, signifie « héros rouge ». Située sur un plateau à plus de 1 300 mètres d'altitude, elle est souvent citée comme la capitale nationale la plus froide du monde. Autour de son centre aux bâtiments d'inspiration soviétique s'étendent de vastes quartiers de yourtes, appelées ger en mongol.",
+        "wiki": "Oulan-Bator"
+      }
+    },
+    {
+      "q": "Quelle ville a remplacé Rangoun comme capitale de la Birmanie dans les années 2000 ?",
+      "choix": ["Naypyidaw", "Mandalay", "Pagan", "Moulmein"],
+      "fiche": {
+        "titre": "Naypyidaw",
+        "texte": "Naypyidaw est la capitale de la Birmanie, aussi appelée Myanmar. Bâtie dans le plus grand secret par la junte militaire au centre du pays, elle a succédé à Rangoun comme siège du gouvernement en 2005, avant d'être officiellement baptisée en 2006. Son nom signifie « demeure des rois ». La ville est célèbre pour ses avenues démesurées, parfois larges d'une vingtaine de voies, qui restent pratiquement vides, et pour ses bâtiments officiels très dispersés.",
+        "wiki": "Naypyidaw"
+      }
+    },
+    {
+      "q": "Quelle est la capitale du royaume himalayen du Bhoutan ?",
+      "choix": ["Thimphou", "Katmandou", "Paro", "Punakha"],
+      "fiche": {
+        "titre": "Thimphou",
+        "texte": "Thimphou est la capitale du Bhoutan, petit royaume bouddhiste de l'Himalaya situé entre l'Inde et la Chine. Perchée à plus de 2 000 mètres d'altitude dans une vallée, elle a succédé au milieu du XXe siècle à Punakha, l'ancienne capitale du royaume. Le gouvernement et le monastère central siègent dans le Tashichho Dzong, une forteresse traditionnelle. Le Bhoutan est connu pour avoir fait du « bonheur national brut » un principe de gouvernement, plutôt que la seule croissance économique.",
+        "wiki": "Thimphou"
+      }
+    },
+    {
+      "q": "Dans quelle ville, capitale officielle du Sri Lanka, siège le Parlement du pays ?",
+      "choix": ["Sri Jayawardenepura Kotte", "Colombo", "Kandy", "Galle"],
+      "fiche": {
+        "titre": "Sri Jayawardenepura Kotte",
+        "texte": "Sri Jayawardenepura Kotte est la capitale officielle du Sri Lanka, où siège le Parlement depuis 1982. Elle se trouve dans la banlieue de Colombo, qui reste la plus grande ville et la capitale économique de l'île. Kotte fut déjà la capitale d'un royaume cinghalais aux XVe et XVIe siècles, avant l'arrivée des Portugais. Son long nom reprend celui de cette ancienne cité royale, qui signifie à peu près « ville fortifiée de la victoire croissante ».",
+        "wiki": "Sri Jayawardenepura Kotte"
+      }
+    }
+  ]
+}

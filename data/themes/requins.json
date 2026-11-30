@@ -1,0 +1,99 @@
+{
+  "id": "requins",
+  "titre": "Les requins",
+  "categorie": "Nature",
+  "emoji": "🦈",
+  "accroche": "Géants filtreurs ou prédateurs redoutés : plongez à la rencontre des seigneurs des océans.",
+  "questions": [
+    {
+      "q": "Quel est le plus grand poisson du monde ?",
+      "choix": ["Le requin-baleine", "Le grand requin blanc", "Le requin-tigre", "Le requin-marteau"],
+      "fiche": {
+        "titre": "Le requin-baleine",
+        "texte": "Le requin-baleine est le plus grand poisson du monde : il dépasse couramment 12 mètres de long et peut peser plusieurs dizaines de tonnes. Malgré sa taille, ce géant paisible se nourrit presque exclusivement de plancton, de petits poissons et d'œufs, qu'il filtre en nageant la bouche grande ouverte. Il vit dans les eaux chaudes des océans tropicaux et se reconnaît à sa peau sombre parsemée de taches claires, propre à chaque individu. Ce n'est pas une baleine : il doit simplement son nom à sa taille et à son mode d'alimentation.",
+        "wiki": "Requin-baleine"
+      }
+    },
+    {
+      "q": "Quel film de Steven Spielberg, sorti en 1975, a rendu le grand requin blanc terrifiant ?",
+      "choix": ["Les Dents de la mer", "Abyss", "Orca", "Piranhas"],
+      "fiche": {
+        "titre": "Les Dents de la mer",
+        "texte": "« Les Dents de la mer » est un film américain réalisé par Steven Spielberg et sorti en 1975, adapté du roman de Peter Benchley. Un grand requin blanc y sème la terreur parmi les baigneurs d'une station balnéaire fictive, l'île d'Amity. Grand succès mondial, il est souvent considéré comme le premier « blockbuster » estival de l'histoire du cinéma. Sa musique angoissante de deux notes, composée par John Williams, est devenue célèbre. Le film a aussi durablement renforcé la peur des requins dans le grand public.",
+        "wiki": "Les Dents de la mer"
+      }
+    },
+    {
+      "q": "De quoi est constitué le squelette des requins ?",
+      "choix": ["De cartilage", "D'os", "De chitine", "De kératine"],
+      "fiche": {
+        "titre": "Les poissons cartilagineux",
+        "texte": "Les requins appartiennent au groupe des poissons cartilagineux, ou chondrichtyens, dont le squelette est fait de cartilage et non d'os. Ce tissu souple et léger, que l'on retrouve chez l'homme dans le nez ou les oreilles, peut être en partie renforcé par des dépôts de calcium. Ce groupe comprend aussi les raies et les chimères. Les poissons cartilagineux sont apparus il y a plus de 400 millions d'années ; leurs fossiles sont surtout des dents, le cartilage se conservant mal.",
+        "wiki": "Chondrichthyes"
+      }
+    },
+    {
+      "q": "Quel organe de flottaison, présent chez la plupart des poissons osseux, manque aux requins ?",
+      "choix": ["La vessie natatoire", "Les branchies", "Le foie", "La ligne latérale"],
+      "fiche": {
+        "titre": "La vessie natatoire",
+        "texte": "La vessie natatoire est une poche remplie de gaz qui permet à la plupart des poissons osseux de régler leur flottabilité et de rester immobiles entre deux eaux. Les requins en sont dépourvus. Pour éviter de couler, ils comptent sur un foie énorme, riche en huiles plus légères que l'eau, qui peut représenter jusqu'à un quart de leur masse, ainsi que sur la portance créée par leurs nageoires pectorales. Beaucoup d'espèces doivent nager en permanence, ce qui fait aussi circuler l'eau dans leurs branchies.",
+        "wiki": "Vessie natatoire"
+      }
+    },
+    {
+      "q": "Quel requin, deuxième plus grand poisson du monde, se nourrit lui aussi de plancton ?",
+      "choix": ["Le requin pèlerin", "Le requin-taureau", "Le requin mako", "Le requin-citron"],
+      "fiche": {
+        "titre": "Le requin pèlerin",
+        "texte": "Le requin pèlerin est le deuxième plus grand poisson du monde, avec une longueur qui peut atteindre une dizaine de mètres. Inoffensif pour l'homme, il se nourrit de plancton qu'il filtre en nageant lentement près de la surface, la gueule grande ouverte, grâce à de longues fentes branchiales. Il fréquente les eaux tempérées et on l'observe parfois au large de la Bretagne au printemps et en été. Longtemps chassé pour l'huile de son foie, il est aujourd'hui protégé dans de nombreux pays.",
+        "wiki": "Requin pèlerin"
+      }
+    },
+    {
+      "q": "Quel requin rayé est réputé avaler à peu près n'importe quoi, d'où son surnom de « poubelle des mers » ?",
+      "choix": ["Le requin-tigre", "Le requin-marteau", "Le requin-bouledogue", "Le requin océanique"],
+      "fiche": {
+        "titre": "Le requin-tigre",
+        "texte": "Le requin-tigre est un grand requin des mers tropicales et subtropicales, qui doit son nom aux rayures sombres marquant le dos des jeunes et s'estompant avec l'âge. Il peut dépasser 4 mètres de long. Prédateur opportuniste, il mange des poissons, des tortues, des oiseaux marins ou des cadavres, et l'on aurait retrouvé dans son estomac des objets aussi variés que des pneus ou des plaques d'immatriculation. Ce régime omnivore lui vaut le surnom de « poubelle des mers ». Il figure parmi les espèces impliquées dans des attaques graves sur l'homme.",
+        "wiki": "Requin-tigre"
+      }
+    },
+    {
+      "q": "Quel requin des eaux arctiques pourrait vivre plusieurs siècles ?",
+      "choix": ["Le requin du Groenland", "Le requin-lutin", "Le requin-taupe", "La roussette"],
+      "fiche": {
+        "titre": "Le requin du Groenland",
+        "texte": "Le requin du Groenland est un grand requin des eaux froides et profondes de l'Atlantique Nord et de l'océan Arctique. Il nage très lentement et grandit d'environ un centimètre par an. En 2016, une étude fondée sur la datation du cristallin de leurs yeux a estimé que certains individus auraient plus de 270 ans, voire bien davantage, ce qui en ferait le vertébré connu le plus longévif. Les femelles ne seraient en âge de se reproduire qu'au bout d'environ 150 ans. Sa chair, toxique crue, est consommée fermentée en Islande.",
+        "wiki": "Requin du Groenland"
+      }
+    },
+    {
+      "q": "Quel requin, capable de vivre en eau douce, remonte des fleuves comme le Mississippi ou le Zambèze ?",
+      "choix": ["Le requin-bouledogue", "Le requin-citron", "Le requin-nourrice", "Le requin-baleine"],
+      "fiche": {
+        "titre": "Le requin-bouledogue",
+        "texte": "Le requin-bouledogue est un requin trapu au museau court et arrondi, qui fréquente les eaux côtières chaudes du monde entier. Il possède la particularité rare de supporter l'eau douce grâce à des reins et des glandes qui régulent sa teneur en sel. Il remonte ainsi de grands fleuves comme le Mississippi, l'Amazone ou le Zambèze, parfois sur des centaines de kilomètres, et vit aussi dans le lac Nicaragua. Puissant et territorial, il est considéré comme l'un des requins les plus dangereux pour l'homme.",
+        "wiki": "Requin-bouledogue"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on les minuscules écailles qui donnent à la peau des requins un toucher de papier de verre ?",
+      "choix": ["Les denticules cutanés", "Les écailles cycloïdes", "Les écailles ganoïdes", "Les écailles cténoïdes"],
+      "fiche": {
+        "titre": "Les denticules cutanés",
+        "texte": "La peau des requins est recouverte de denticules cutanés, aussi appelés écailles placoïdes. Ces minuscules structures ont la même composition qu'une dent, avec une pulpe, de la dentine et une couche dure comparable à l'émail. Orientées vers l'arrière, elles rendent la peau lisse dans un sens et râpeuse dans l'autre ; séchée, elle a d'ailleurs longtemps servi d'abrasif pour polir le bois. Leurs fines rainures réduisent les turbulences de l'eau, ce qui a inspiré des combinaisons de natation et des revêtements de coques de bateaux.",
+        "wiki": "Requin"
+      }
+    },
+    {
+      "q": "Comment s'appellent les organes qui permettent aux requins de percevoir les champs électriques de leurs proies ?",
+      "choix": ["Les ampoules de Lorenzini", "Les organes de Corti", "Les corpuscules de Pacini", "Les cellules de Leydig"],
+      "fiche": {
+        "titre": "Les ampoules de Lorenzini",
+        "texte": "Les ampoules de Lorenzini sont des organes sensoriels situés sur le museau des requins et des raies. Elles forment de petits pores reliés à des canaux remplis d'une substance gélatineuse. Elles détectent les infimes champs électriques produits par les muscles et le cœur des autres animaux, ce qui permet aux requins de repérer une proie cachée dans le sable. Elles doivent leur nom au médecin italien Stefano Lorenzini, qui les décrivit en 1678, bien avant que leur fonction électrique ne soit comprise au XXe siècle.",
+        "wiki": "Requin"
+      }
+    }
+  ]
+}

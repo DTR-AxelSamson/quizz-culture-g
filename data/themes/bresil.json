@@ -1,0 +1,99 @@
+{
+  "id": "bresil",
+  "titre": "Le Brésil",
+  "categorie": "Géographie",
+  "emoji": "🇧🇷",
+  "accroche": "Samba, chutes vertigineuses et capitale futuriste : explorez le géant de l'Amérique du Sud.",
+  "questions": [
+    {
+      "q": "Quelle est la capitale du Brésil ?",
+      "choix": ["Brasília", "Rio de Janeiro", "São Paulo", "Belo Horizonte"],
+      "fiche": {
+        "titre": "Brasília",
+        "texte": "Brasília est la capitale du Brésil depuis son inauguration, le 21 avril 1960. Construite en quelques années seulement au cœur du plateau central, elle a remplacé Rio de Janeiro afin de favoriser le développement de l'intérieur du pays. Son plan, dessiné par l'urbaniste Lúcio Costa, évoque la forme d'un avion ou d'un oiseau aux ailes déployées. Ville emblématique de l'architecture moderniste du XXe siècle, elle est inscrite au patrimoine mondial de l'UNESCO depuis 1987.",
+        "wiki": "Brasília"
+      }
+    },
+    {
+      "q": "Quelle est la langue officielle du Brésil ?",
+      "choix": ["Le portugais", "L'espagnol", "L'italien", "Le français"],
+      "fiche": {
+        "titre": "Le portugais au Brésil",
+        "texte": "Le portugais est la langue officielle du Brésil, héritage de la colonisation portugaise. Au XVe siècle, le traité de Tordesillas de 1494 avait partagé les terres à découvrir entre l'Espagne et le Portugal, plaçant l'est de l'Amérique du Sud dans la zone portugaise. C'est pourquoi le Brésil est aujourd'hui le seul pays lusophone du continent, entouré de voisins hispanophones. Avec plus de 200 millions d'habitants, il est de loin le pays qui compte le plus de locuteurs du portugais au monde.",
+        "wiki": "Portugais"
+      }
+    },
+    {
+      "q": "Quelle danse est l'emblème du carnaval de Rio de Janeiro ?",
+      "choix": ["La samba", "La salsa", "Le tango", "La rumba"],
+      "fiche": {
+        "titre": "Samba",
+        "texte": "La samba est une musique et une danse brésiliennes nées au début du XXe siècle à Rio de Janeiro, au sein des communautés afro-brésiliennes, à partir de rythmes hérités de l'Afrique. Elle est indissociable du carnaval de Rio, où de grandes « écoles de samba » rivalisent chaque année lors de défilés spectaculaires, avec chars, costumes et des milliers de danseurs et de percussionnistes. La samba de Rio est inscrite au patrimoine culturel immatériel du Brésil et symbolise l'identité nationale.",
+        "wiki": "Samba"
+      }
+    },
+    {
+      "q": "Quelle statue domine Rio de Janeiro du haut du mont Corcovado ?",
+      "choix": ["Le Christ Rédempteur", "Le Christ des Andes", "Notre-Dame d'Aparecida", "Le Christ-Roi"],
+      "fiche": {
+        "titre": "Christ Rédempteur",
+        "texte": "Le Christ Rédempteur est une statue monumentale du Christ aux bras ouverts qui domine Rio de Janeiro du sommet du Corcovado, à plus de 700 mètres d'altitude. Haute d'une trentaine de mètres sans son socle, réalisée en béton armé recouvert d'une mosaïque de pierre stéatite, elle a été inaugurée en 1931. Elle est due à l'ingénieur brésilien Heitor da Silva Costa et au sculpteur français Paul Landowski. Devenue le symbole de la ville et du pays, elle attire chaque année des millions de visiteurs.",
+        "wiki": "Corcovado"
+      }
+    },
+    {
+      "q": "Quel navigateur portugais aborda les côtes du Brésil en 1500 ?",
+      "choix": ["Pedro Álvares Cabral", "Vasco de Gama", "Fernand de Magellan", "Bartolomeu Dias"],
+      "fiche": {
+        "titre": "Pedro Álvares Cabral",
+        "texte": "Pedro Álvares Cabral est un navigateur portugais considéré comme le découvreur européen du Brésil. Parti de Lisbonne en mars 1500 à la tête d'une flotte d'une douzaine de navires en route vers les Indes, il s'écarte largement vers l'ouest dans l'Atlantique et aperçoit la côte sud-américaine le 22 avril 1500, dans l'actuel État de Bahia. Il en prend possession au nom du roi du Portugal, avant de reprendre sa route vers l'Inde. Cette arrivée marque le début de la colonisation portugaise du Brésil.",
+        "wiki": "Pedro Álvares Cabral"
+      }
+    },
+    {
+      "q": "Quelles chutes spectaculaires le Brésil partage-t-il avec l'Argentine ?",
+      "choix": ["Les chutes d'Iguaçu", "Les chutes Victoria", "Les chutes du Niagara", "Le Salto Ángel"],
+      "fiche": {
+        "titre": "Chutes d'Iguaçu",
+        "texte": "Les chutes d'Iguaçu, ou d'Iguazú en espagnol, se trouvent sur la rivière Iguaçu, à la frontière entre le Brésil et l'Argentine, non loin du Paraguay. Elles forment un immense ensemble de plusieurs centaines de cascades réparties sur près de trois kilomètres, au milieu d'une forêt tropicale. Le site le plus impressionnant est la « Gorge du Diable », un étroit canyon en forme de fer à cheval. Les parcs nationaux qui les entourent, de part et d'autre de la frontière, sont inscrits au patrimoine mondial de l'UNESCO.",
+        "wiki": "Chutes d'Iguaçu"
+      }
+    },
+    {
+      "q": "Quel architecte a conçu les principaux édifices de Brasília ?",
+      "choix": ["Oscar Niemeyer", "Le Corbusier", "Roberto Burle Marx", "Lina Bo Bardi"],
+      "fiche": {
+        "titre": "Oscar Niemeyer",
+        "texte": "Oscar Niemeyer est un architecte brésilien, grande figure du modernisme, connu pour ses formes courbes et sensuelles en béton armé. Il a dessiné les principaux bâtiments de Brasília, dont le Congrès national avec ses deux coupoles, la cathédrale aux colonnes en forme de mains tendues vers le ciel et le palais présidentiel de l'Alvorada. Lauréat du prix Pritzker en 1988, il a aussi travaillé en France, où il a conçu le siège du Parti communiste à Paris. Il meurt en 2012, à 104 ans.",
+        "wiki": "Oscar Niemeyer"
+      }
+    },
+    {
+      "q": "Quel prince proclama l'indépendance du Brésil en 1822 avant d'en devenir l'empereur ?",
+      "choix": ["Pierre Ier", "Jean VI", "Pierre II", "Maximilien Ier"],
+      "fiche": {
+        "titre": "Pierre Ier du Brésil",
+        "texte": "Pierre Ier est le premier empereur du Brésil. Fils du roi Jean VI de Portugal, dont la cour s'était réfugiée à Rio de Janeiro pour fuir les armées de Napoléon, il reste au Brésil comme régent après le retour de son père à Lisbonne. Le 7 septembre 1822, au bord de la rivière Ipiranga, près de São Paulo, il proclame l'indépendance par le célèbre cri « L'indépendance ou la mort ! ». Il abdique en 1831 au profit de son fils, le futur Pierre II.",
+        "wiki": "Pierre Ier (empereur du Brésil)"
+      }
+    },
+    {
+      "q": "Quel président brésilien lança la construction de Brasília dans les années 1950 ?",
+      "choix": ["Juscelino Kubitschek", "Getúlio Vargas", "João Goulart", "Eurico Gaspar Dutra"],
+      "fiche": {
+        "titre": "Juscelino Kubitschek",
+        "texte": "Juscelino Kubitschek est un homme politique brésilien, président de la République de 1956 à 1961. Élu sur le slogan « cinquante ans de progrès en cinq », il mène une politique d'industrialisation rapide et de grands travaux. Son projet phare est la construction d'une nouvelle capitale au centre du pays, inscrite dans la Constitution depuis la fin du XIXe siècle mais jamais réalisée : Brasília sort de terre en un temps record. Surnommé « JK », il est inhumé dans un mémorial qui lui est consacré dans la capitale.",
+        "wiki": "Juscelino Kubitschek"
+      }
+    },
+    {
+      "q": "Quelle ville fut la capitale du Brésil colonial de 1549 à 1763 ?",
+      "choix": ["Salvador", "Recife", "Olinda", "Rio de Janeiro"],
+      "fiche": {
+        "titre": "Salvador",
+        "texte": "Salvador, aussi appelée Salvador de Bahia, est une ville du nord-est du Brésil, fondée en 1549 par le gouverneur Tomé de Sousa. Elle fut la première capitale du Brésil colonial jusqu'en 1763, date à laquelle ce rôle passa à Rio de Janeiro. Grand port du commerce du sucre et de la traite des esclaves, elle est aujourd'hui le cœur de la culture afro-brésilienne, avec la capoeira et le candomblé. Son centre historique, le Pelourinho, aux façades coloniales colorées, est inscrit au patrimoine mondial de l'UNESCO.",
+        "wiki": "Salvador (Bahia)"
+      }
+    }
+  ]
+}

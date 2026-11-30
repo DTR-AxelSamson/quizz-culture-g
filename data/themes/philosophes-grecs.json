@@ -1,0 +1,99 @@
+{
+  "id": "philosophes-grecs",
+  "titre": "Les philosophes grecs",
+  "categorie": "Société",
+  "emoji": "🦉",
+  "accroche": "De la ciguë de Socrate au tonneau de Diogène, partez à la rencontre des penseurs qui ont inventé la philosophie.",
+  "questions": [
+    {
+      "q": "Quel philosophe athénien fut condamné à boire la ciguë en 399 av. J.-C. ?",
+      "choix": ["Socrate", "Platon", "Aristote", "Diogène"],
+      "fiche": {
+        "titre": "Socrate",
+        "texte": "Socrate est un philosophe athénien né vers 470 av. J.-C. Il n'a laissé aucun écrit et n'est connu que par les témoignages de ses disciples, comme Xénophon, et par les comédies d'Aristophane. Il interrogeait ses concitoyens sur la place publique pour les amener à découvrir leurs propres contradictions, une méthode qu'il comparait au métier de sa mère, sage-femme : la maïeutique. Accusé d'impiété et de corruption de la jeunesse, il est condamné à mort en 399 av. J.-C. et boit la ciguë.",
+        "wiki": "Socrate"
+      }
+    },
+    {
+      "q": "Quel philosophe a fondé l'Académie, école installée près d'Athènes vers 387 av. J.-C. ?",
+      "choix": ["Platon", "Aristote", "Épicure", "Pythagore"],
+      "fiche": {
+        "titre": "Platon",
+        "texte": "Platon est un philosophe athénien né vers 428 av. J.-C., disciple de Socrate, qu'il met en scène dans la plupart de ses dialogues. Vers 387 av. J.-C., il fonde l'Académie, école installée dans un jardin dédié au héros Akadêmos, qui lui donne son nom. Son œuvre, dont « La République », « Le Banquet » ou « Phédon », développe la théorie des Idées, selon laquelle le monde sensible n'est que le reflet d'un monde intelligible. L'allégorie de la caverne en est l'illustration la plus célèbre.",
+        "wiki": "Platon"
+      }
+    },
+    {
+      "q": "Quel philosophe fut le précepteur du jeune Alexandre le Grand ?",
+      "choix": ["Aristote", "Platon", "Socrate", "Diogène"],
+      "fiche": {
+        "titre": "Aristote",
+        "texte": "Aristote est un philosophe grec né en 384 av. J.-C. à Stagire, en Macédoine, ce qui lui vaut le surnom de « Stagirite ». Élève de Platon à l'Académie pendant une vingtaine d'années, il est appelé par le roi Philippe II pour devenir le précepteur de son fils, le futur Alexandre le Grand. De retour à Athènes, il fonde le Lycée, dont les disciples sont appelés péripatéticiens, car il enseignait en marchant. Son œuvre immense couvre la logique, la physique, la biologie, l'éthique, la politique et la poétique.",
+        "wiki": "Aristote"
+      }
+    },
+    {
+      "q": "Quel philosophe cynique est réputé avoir vécu dans un tonneau ?",
+      "choix": ["Diogène", "Épicure", "Zénon de Citium", "Héraclite"],
+      "fiche": {
+        "titre": "Diogène de Sinope",
+        "texte": "Diogène de Sinope est un philosophe grec du IVe siècle av. J.-C., figure majeure de l'école cynique, dont le nom vient du grec « kuôn », le chien. Méprisant les conventions et les richesses, il vivait dans le dénuement, logeant selon la tradition dans un tonneau, en réalité une grande jarre de terre cuite. On raconte qu'il parcourait Athènes en plein jour avec une lanterne en disant « Je cherche un homme ». À Alexandre le Grand qui lui proposait d'exaucer un vœu, il aurait répondu : « Ôte-toi de mon soleil. »",
+        "wiki": "Diogène de Sinope"
+      }
+    },
+    {
+      "q": "Quel philosophe a donné son nom au théorème reliant les carrés des côtés d'un triangle rectangle ?",
+      "choix": ["Pythagore", "Thalès", "Euclide", "Archimède"],
+      "fiche": {
+        "titre": "Pythagore",
+        "texte": "Pythagore est un philosophe et mathématicien grec né à Samos vers 570 av. J.-C. Installé à Crotone, dans le sud de l'Italie, il y fonde une communauté à la fois philosophique, scientifique et religieuse, l'école pythagoricienne, qui voit dans les nombres le principe de toute chose. Il croyait également à la transmigration des âmes. Le célèbre théorème qui porte son nom, selon lequel le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés, était cependant déjà connu des Babyloniens.",
+        "wiki": "Pythagore"
+      }
+    },
+    {
+      "q": "À quel philosophe attribue-t-on la pensée « On ne se baigne jamais deux fois dans le même fleuve » ?",
+      "choix": ["Héraclite", "Parménide", "Démocrite", "Anaximandre"],
+      "fiche": {
+        "titre": "Héraclite",
+        "texte": "Héraclite est un philosophe présocratique né vers 540 av. J.-C. à Éphèse, en Ionie. Surnommé « l'Obscur » en raison du style énigmatique de ses aphorismes, dont seuls des fragments nous sont parvenus, il voit dans le changement perpétuel et l'union des contraires la loi de l'univers, dont le feu serait l'élément fondamental. On lui attribue la célèbre formule « On ne se baigne jamais deux fois dans le même fleuve », ainsi que l'expression « tout s'écoule », transmises par des auteurs postérieurs comme Platon.",
+        "wiki": "Héraclite"
+      }
+    },
+    {
+      "q": "Quelle école fondée par Zénon de Citium tire son nom d'un portique d'Athènes ?",
+      "choix": ["Le stoïcisme", "L'épicurisme", "Le cynisme", "Le scepticisme"],
+      "fiche": {
+        "titre": "Stoïcisme",
+        "texte": "Le stoïcisme est une école philosophique fondée à Athènes vers 300 av. J.-C. par Zénon de Citium. Son nom vient du grec « stoa », le portique : Zénon enseignait sous le Portique peint, la Stoa poikilè, situé sur l'agora. Les stoïciens invitent à vivre en accord avec la nature et la raison, à distinguer ce qui dépend de nous de ce qui n'en dépend pas, et à accepter le destin avec sérénité. L'école a connu un grand succès à Rome avec Sénèque, Épictète et l'empereur Marc Aurèle.",
+        "wiki": "Stoïcisme"
+      }
+    },
+    {
+      "q": "Quel philosophe soutint, avec son maître Leucippe, que la matière est composée d'atomes ?",
+      "choix": ["Démocrite", "Empédocle", "Anaxagore", "Parménide"],
+      "fiche": {
+        "titre": "Démocrite",
+        "texte": "Démocrite est un philosophe grec né vers 460 av. J.-C. à Abdère, en Thrace. Avec son maître Leucippe, il développe l'atomisme, une théorie selon laquelle toute chose est composée de particules invisibles et indivisibles, les atomes, du grec « atomos », « que l'on ne peut couper », qui se déplacent dans le vide. Contemporain de Socrate, il est souvent classé parmi les présocratiques. Surnommé le « philosophe rieur », il aurait considéré la sérénité de l'âme comme le but de la vie.",
+        "wiki": "Démocrite"
+      }
+    },
+    {
+      "q": "Quel philosophe enseignait dans un jardin d'Athènes et voyait dans l'ataraxie la clé du bonheur ?",
+      "choix": ["Épicure", "Zénon de Citium", "Aristippe de Cyrène", "Pyrrhon d'Élis"],
+      "fiche": {
+        "titre": "Épicure",
+        "texte": "Épicure est un philosophe grec né à Samos en 341 av. J.-C. Vers 306 av. J.-C., il fonde à Athènes une école installée dans un jardin, d'où le nom de « Jardin » donné à sa communauté, qui accueillait aussi les femmes et les esclaves. Sa philosophie fait du plaisir le souverain bien, mais un plaisir sobre, défini comme l'absence de douleur physique et de trouble de l'âme, l'ataraxie. Sa « Lettre à Ménécée » résume sa doctrine, transmise à Rome par le poète Lucrèce.",
+        "wiki": "Épicure"
+      }
+    },
+    {
+      "q": "Quel penseur, souvent présenté comme le premier philosophe, aurait prédit une éclipse de Soleil en 585 av. J.-C. ?",
+      "choix": ["Thalès de Milet", "Anaximandre", "Anaximène", "Xénophane"],
+      "fiche": {
+        "titre": "Thalès de Milet",
+        "texte": "Thalès est un savant grec né à Milet, en Ionie, vers 625 av. J.-C. Aristote le considère comme le premier philosophe, car il cherche une explication naturelle, et non mythologique, à l'origine du monde : selon lui, l'eau est le principe de toute chose. Compté parmi les Sept Sages de la Grèce, il est aussi mathématicien et astronome. Selon l'historien Hérodote, il aurait prédit l'éclipse de Soleil de 585 av. J.-C., survenue pendant une bataille entre Mèdes et Lydiens, qui y mirent fin.",
+        "wiki": "Thalès"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "felins",
+  "titre": "Les félins",
+  "categorie": "Nature",
+  "emoji": "🐆",
+  "accroche": "Rois de la savane, fantômes des neiges ou sprinteurs hors pair : partez sur la piste des grands et petits chats sauvages.",
+  "questions": [
+    {
+      "q": "Quel félin est surnommé « le roi des animaux » ?",
+      "choix": ["Le lion", "Le tigre", "Le jaguar", "Le léopard"],
+      "fiche": {
+        "titre": "Le lion",
+        "texte": "Le lion, surnommé « le roi des animaux », est un grand félin vivant surtout dans les savanes d'Afrique subsaharienne ; une petite population subsiste aussi en Inde, dans la forêt de Gir. Le mâle se distingue par sa crinière, qui le fait paraître plus imposant. Contrairement à la plupart des félins, le lion vit en groupes appelés troupes, composés de femelles apparentées, de leurs petits et d'un ou plusieurs mâles. Ce sont principalement les lionnes qui chassent, souvent en coopérant. Son rugissement peut s'entendre à plusieurs kilomètres.",
+        "wiki": "Lion"
+      }
+    },
+    {
+      "q": "Quel félin est l'animal terrestre le plus rapide ?",
+      "choix": ["Le guépard", "Le léopard", "Le puma", "Le lion"],
+      "fiche": {
+        "titre": "Le guépard",
+        "texte": "Le guépard est l'animal terrestre le plus rapide : il peut dépasser 100 km/h en pointe, mais seulement sur quelques centaines de mètres. Son corps élancé, sa colonne vertébrale très souple, ses longues pattes et sa queue servant de balancier en font un véritable sprinteur. Ses griffes, peu rétractiles, lui assurent une bonne adhérence au sol, comme des crampons. On le reconnaît à son pelage moucheté de taches pleines et aux deux bandes noires, dites « larmes », qui descendent de ses yeux vers sa bouche. Il vit surtout dans les savanes africaines.",
+        "wiki": "Guépard"
+      }
+    },
+    {
+      "q": "Quel est le plus grand félin du monde ?",
+      "choix": ["Le tigre", "Le lion", "Le jaguar", "Le puma"],
+      "fiche": {
+        "titre": "Le tigre",
+        "texte": "Le tigre est le plus grand félin du monde : les plus grands mâles, notamment ceux de la sous-espèce de Sibérie, ou de l'Amour, peuvent dépasser 3 mètres de long, queue comprise, et peser plus de 250 kilos. Il vit exclusivement en Asie, des forêts de l'Extrême-Orient russe aux jungles de l'Inde et de l'Asie du Sud-Est. Son pelage orangé est rayé de bandes noires dont le motif est propre à chaque individu. Solitaire et excellent nageur, il chasse surtout à l'affût de grands mammifères comme les cerfs et les sangliers.",
+        "wiki": "Tigre"
+      }
+    },
+    {
+      "q": "Quel félin aux oreilles terminées par des pinceaux de poils a été réintroduit dans les Vosges dans les années 1980 ?",
+      "choix": ["Le lynx", "Le caracal", "Le serval", "Le chat forestier"],
+      "fiche": {
+        "titre": "Le lynx boréal",
+        "texte": "Le lynx boréal, ou lynx d'Eurasie, est le plus grand félin sauvage d'Europe. Il se reconnaît à ses oreilles surmontées de pinceaux de poils noirs, à ses favoris et à sa queue courte terminée de noir. Disparu de France au début du XXe siècle à cause de la chasse et de la déforestation, il est revenu dans le Jura à partir de la Suisse, où il avait été réintroduit dans les années 1970, puis a été relâché dans le massif des Vosges entre 1983 et 1993. Discret et solitaire, il chasse surtout les chevreuils et les chamois.",
+        "wiki": "Lynx boréal"
+      }
+    },
+    {
+      "q": "Quel est le plus grand félin du continent américain ?",
+      "choix": ["Le jaguar", "Le puma", "L'ocelot", "Le margay"],
+      "fiche": {
+        "titre": "Le jaguar",
+        "texte": "Le jaguar est le plus grand félin du continent américain et le troisième au monde par la taille. Il vit principalement dans les forêts tropicales d'Amérique centrale et du Sud, notamment en Amazonie et dans les marais du Pantanal. Son pelage porte des rosettes noires avec souvent un ou plusieurs points au centre, ce qui le distingue du léopard d'Afrique et d'Asie. Doté d'une mâchoire d'une puissance exceptionnelle, il peut tuer ses proies en perçant leur crâne. Excellent nageur, il chasse aussi des caïmans et des poissons.",
+        "wiki": "Jaguar"
+      }
+    },
+    {
+      "q": "Quel félin américain est aussi appelé couguar ou « lion des montagnes » ?",
+      "choix": ["Le puma", "Le lynx roux", "L'ocelot", "Le jaguarondi"],
+      "fiche": {
+        "titre": "Le puma",
+        "texte": "Le puma est un grand félin au pelage uni, fauve ou grisâtre, qui occupe une aire immense, du Canada jusqu'au sud de l'Amérique du Sud. Il est connu sous de nombreux noms, dont couguar, cougouar ou « lion des montagnes ». Malgré sa taille, il appartient à la même sous-famille que les petits félins : il ne rugit pas, mais il peut ronronner, siffler et pousser des cris aigus. Chasseur solitaire et très bon sauteur, il se nourrit surtout de cerfs. Il s'adapte à des milieux très variés, des montagnes aux déserts.",
+        "wiki": "Puma"
+      }
+    },
+    {
+      "q": "Quel phénomène pigmentaire donne leur couleur aux « panthères noires » ?",
+      "choix": ["Le mélanisme", "L'albinisme", "Le leucisme", "Le vitiligo"],
+      "fiche": {
+        "titre": "Le mélanisme",
+        "texte": "Le mélanisme est une particularité génétique qui provoque une production excessive de mélanine, le pigment sombre de la peau et des poils. C'est lui qui explique l'existence des « panthères noires », qui ne forment pas une espèce à part : il s'agit de léopards ou de jaguars au pelage noir. Sous une lumière rasante, on distingue d'ailleurs les taches et rosettes habituelles. Le mélanisme est plus fréquent chez les félins des forêts denses et humides, comme en Asie du Sud-Est. Il s'oppose à l'albinisme, absence de pigmentation.",
+        "wiki": "Mélanisme"
+      }
+    },
+    {
+      "q": "Quel autre nom donne-t-on à la panthère des neiges ?",
+      "choix": ["L'once", "Le serval", "Le caracal", "Le margay"],
+      "fiche": {
+        "titre": "La panthère des neiges",
+        "texte": "La panthère des neiges, aussi appelée once ou léopard des neiges, est un félin des hautes montagnes d'Asie centrale, de l'Himalaya à l'Altaï, où elle vit souvent entre 3 000 et 5 000 mètres d'altitude. Son épaisse fourrure gris clair tachetée de rosettes, ses larges pattes et sa très longue queue, qui l'aide à garder l'équilibre et dont elle s'enveloppe pour se protéger du froid, sont autant d'adaptations à ce milieu. Rare et très discrète, elle est surnommée le « fantôme des montagnes ».",
+        "wiki": "Panthère des neiges"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on l'hybride d'un lion et d'une tigresse ?",
+      "choix": ["Le ligre", "Le tigron", "Le léopon", "Le jaglion"],
+      "fiche": {
+        "titre": "Le ligre",
+        "texte": "Le ligre est l'hybride issu du croisement entre un lion mâle et une tigresse. Il est souvent plus grand que ses deux parents et figure parmi les plus grands félins connus, certains individus dépassant 300 kilos. Ce gigantisme serait lié à l'absence de certains gènes qui, normalement, limitent la croissance. Le croisement inverse, entre un tigre et une lionne, donne le tigron, généralement plus petit. Ces hybrides n'existent pratiquement qu'en captivité, car les aires de répartition actuelles des lions et des tigres ne se recoupent presque pas.",
+        "wiki": "Ligre"
+      }
+    },
+    {
+      "q": "Quel petit félin des steppes d'Asie, aux pupilles rondes et au pelage très épais, est aussi appelé chat de Pallas ?",
+      "choix": ["Le manul", "Le caracal", "Le chat des sables", "Le chat de Geoffroy"],
+      "fiche": {
+        "titre": "Le manul",
+        "texte": "Le manul, ou chat de Pallas, est un petit félin des steppes froides et des montagnes d'Asie centrale, de l'Iran à la Mongolie et au plateau tibétain. De la taille d'un chat domestique, il paraît plus massif en raison de sa fourrure, l'une des plus denses de tous les félins. Ses oreilles basses et écartées, sa face aplatie et ses pupilles rondes, et non verticales, lui donnent une expression singulière. Il doit son autre nom au naturaliste allemand Peter Simon Pallas, qui l'a décrit en 1776.",
+        "wiki": "Manul"
+      }
+    }
+  ]
+}

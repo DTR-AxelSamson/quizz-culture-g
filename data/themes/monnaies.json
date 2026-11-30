@@ -1,0 +1,99 @@
+{
+  "id": "monnaies",
+  "titre": "Les monnaies du monde",
+  "categorie": "Société",
+  "emoji": "💱",
+  "accroche": "Livre, roupie, rand ou złoty : faites tinter votre culture générale au rythme des monnaies de la planète.",
+  "questions": [
+    {
+      "q": "Quelle est la monnaie du Royaume-Uni ?",
+      "choix": ["La livre sterling", "L'euro", "Le dollar", "Le franc"],
+      "fiche": {
+        "titre": "Livre sterling",
+        "texte": "La livre sterling est la monnaie du Royaume-Uni, considérée comme la plus ancienne monnaie encore en circulation. Son symbole, £, dérive de la lettre L du latin « libra », la livre, unité de poids. Ses billets sont émis par la Banque d'Angleterre, fondée en 1694. Longtemps divisée en vingt shillings de douze pence chacun, soit 240 pence, elle est passée au système décimal le 15 février 1971 : une livre vaut depuis cent pence. Le Royaume-Uni n'a jamais adopté l'euro.",
+        "wiki": "Livre sterling"
+      }
+    },
+    {
+      "q": "Quelle monnaie la France utilisait-elle avant le passage à l'euro ?",
+      "choix": ["Le franc", "L'écu", "La livre", "Le louis"],
+      "fiche": {
+        "titre": "Franc français",
+        "texte": "Le franc a été la monnaie de la France jusqu'à l'adoption de l'euro. Son nom apparaît en 1360 avec le « franc à cheval », pièce d'or frappée pour payer la rançon du roi Jean le Bon, prisonnier des Anglais. Après la Révolution, le franc devient l'unité monétaire officielle et Bonaparte crée en 1803 le « franc germinal », d'une remarquable stabilité. En 1960, le « nouveau franc » remplace cent anciens francs. Les pièces et billets en francs ont cessé d'avoir cours légal en février 2002.",
+        "wiki": "Franc français"
+      }
+    },
+    {
+      "q": "Quelle est l'unité monétaire de la République populaire de Chine ?",
+      "choix": ["Le yuan", "Le won", "Le baht", "Le ringgit"],
+      "fiche": {
+        "titre": "Renminbi",
+        "texte": "Le renminbi, dont le nom signifie « monnaie du peuple », est la monnaie officielle de la République populaire de Chine ; son unité de compte est le yuan. Il est émis par la Banque populaire de Chine, qui a mis en circulation les premiers billets à la fin de 1948, peu avant la proclamation de la République populaire. Les billets actuels portent le portrait de Mao Zedong. Hong Kong et Macao conservent leurs propres monnaies, le dollar de Hong Kong et la pataca.",
+        "wiki": "Renminbi"
+      }
+    },
+    {
+      "q": "Quelle est la monnaie de l'Inde ?",
+      "choix": ["La roupie", "Le taka", "Le dinar", "Le rial"],
+      "fiche": {
+        "titre": "Roupie indienne",
+        "texte": "La roupie indienne est la monnaie officielle de l'Inde, émise par la Banque de réserve de l'Inde. Son nom vient du sanskrit « rūpya », qui désigne l'argent métal. La roupie était déjà la monnaie de l'empire moghol, et plusieurs pays voisins, comme le Pakistan, le Népal ou le Sri Lanka, utilisent aussi une monnaie de ce nom. En 2010, l'Inde a adopté un symbole spécifique, ₹, inspiré de la lettre R et de la lettre devanagari « ra ». Les billets portent l'effigie du Mahatma Gandhi.",
+        "wiki": "Roupie indienne"
+      }
+    },
+    {
+      "q": "Quelle est la monnaie du Brésil ?",
+      "choix": ["Le real", "Le peso", "Le sol", "Le bolivar"],
+      "fiche": {
+        "titre": "Real brésilien",
+        "texte": "Le real est la monnaie du Brésil depuis 1994. Il a été introduit dans le cadre du « plan Real », destiné à mettre fin à l'hyperinflation qui ravageait l'économie du pays et avait entraîné plusieurs changements de monnaie en quelques années. Son nom, qui signifie à la fois « royal » et « réel » en portugais, reprend celui de l'ancienne monnaie de l'époque coloniale. Son pluriel est « reais ». Les billets représentent sur leur revers des animaux de la faune brésilienne.",
+        "wiki": "Real brésilien"
+      }
+    },
+    {
+      "q": "Dans quel pays le rand est-il la monnaie nationale ?",
+      "choix": ["L'Afrique du Sud", "Le Kenya", "Le Nigeria", "L'Égypte"],
+      "fiche": {
+        "titre": "Rand",
+        "texte": "Le rand est la monnaie de l'Afrique du Sud, introduite en 1961 en remplacement de la livre sud-africaine. Son nom provient du Witwatersrand, la chaîne de collines de la région de Johannesburg où furent découverts à la fin du XIXe siècle les plus riches gisements d'or du monde. Le rand a également cours légal au Lesotho, en Eswatini et en Namibie, liés à l'Afrique du Sud par une union monétaire. Le pays a aussi créé en 1967 le Krugerrand, célèbre pièce d'investissement en or.",
+        "wiki": "Rand (monnaie)"
+      }
+    },
+    {
+      "q": "Quel pays de l'Union européenne a pour monnaie le złoty ?",
+      "choix": ["La Pologne", "La Hongrie", "La Tchéquie", "La Roumanie"],
+      "fiche": {
+        "titre": "Złoty",
+        "texte": "Le złoty est la monnaie de la Pologne. Son nom signifie « doré » en polonais : il désignait à l'origine, au Moyen Âge, des pièces d'or étrangères circulant dans le royaume, comme les ducats. Il est divisé en cent grosze. Après une période de forte inflation consécutive à la chute du communisme, une réforme a créé en 1995 un nouveau złoty valant 10 000 anciens. Bien que membre de l'Union européenne depuis 2004, la Pologne n'a pas adopté l'euro et conserve sa monnaie nationale.",
+        "wiki": "Złoty"
+      }
+    },
+    {
+      "q": "Quelle monnaie a été créée en 1945 pour les colonies françaises d'Afrique ?",
+      "choix": ["Le franc CFA", "Le dinar", "Le naira", "Le cédi"],
+      "fiche": {
+        "titre": "Franc CFA",
+        "texte": "Le franc CFA a été créé le 26 décembre 1945 ; son sigle signifiait alors « franc des colonies françaises d'Afrique ». Après les indépendances, il a été conservé par de nombreux États d'Afrique de l'Ouest et d'Afrique centrale, et son sigle a pris d'autres significations. Il recouvre en réalité deux monnaies distinctes, émises par deux banques centrales régionales. Arrimé au franc français puis à l'euro par une parité fixe, il a été dévalué de moitié en 1994. Une réforme annoncée en 2019 prévoit de le remplacer par l'eco en Afrique de l'Ouest.",
+        "wiki": "Franc CFA"
+      }
+    },
+    {
+      "q": "Quelle monnaie d'argent, frappée en Bohême au XVIe siècle, a donné son nom au dollar ?",
+      "choix": ["Le thaler", "Le florin", "Le ducat", "Le denier"],
+      "fiche": {
+        "titre": "Thaler",
+        "texte": "Le thaler est une grosse pièce d'argent frappée à partir de 1520 environ à Joachimsthal, aujourd'hui Jáchymov, en Bohême, grâce aux riches mines d'argent de la vallée. Appelée d'abord « Joachimsthaler », puis simplement « thaler », elle connaît un immense succès dans tout le Saint-Empire et au-delà, pendant plusieurs siècles. Son nom a été adapté dans de nombreuses langues, notamment en « daalder » aux Pays-Bas, et a donné le mot anglais « dollar », adopté par les États-Unis comme nom de leur monnaie à la fin du XVIIIe siècle.",
+        "wiki": "Thaler"
+      }
+    },
+    {
+      "q": "Dans quel pays sont apparus les premiers billets de banque, au XIe siècle ?",
+      "choix": ["La Chine", "La Suède", "L'Italie", "La Perse"],
+      "fiche": {
+        "titre": "Les premiers billets de banque",
+        "texte": "Les premiers billets de banque sont apparus en Chine sous la dynastie Song. Au début du XIe siècle, dans la province du Sichuan, des marchands émettent des certificats en papier, les « jiaozi », pour éviter de transporter de lourdes pièces de fer ; l'État en prend le monopole en 1023. Au XIIIe siècle, Marco Polo s'émerveille de la monnaie de papier en usage dans l'empire mongol. En Europe, les premiers billets ne sont émis qu'en 1661, par la Banque de Stockholm, en Suède.",
+        "wiki": "Billet de banque"
+      }
+    }
+  ]
+}

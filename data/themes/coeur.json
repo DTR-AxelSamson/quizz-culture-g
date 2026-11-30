@@ -1,0 +1,99 @@
+{
+  "id": "coeur",
+  "titre": "Le cœur et la circulation sanguine",
+  "categorie": "Sciences",
+  "emoji": "❤️",
+  "accroche": "Cent mille battements par jour : plongez au cœur de la pompe qui fait circuler votre sang.",
+  "questions": [
+    {
+      "q": "Combien de cavités compte le cœur humain ?",
+      "choix": ["Quatre", "Deux", "Trois", "Six"],
+      "fiche": {
+        "titre": "Le cœur humain",
+        "texte": "Le cœur humain est un muscle creux, à peu près de la taille d'un poing, situé dans le thorax entre les deux poumons. Il compte quatre cavités : deux oreillettes, qui reçoivent le sang, et deux ventricules, qui l'éjectent. Une cloison sépare le cœur droit, qui envoie le sang vers les poumons, du cœur gauche, qui l'expédie dans tout l'organisme. Au repos, il bat en moyenne 60 à 80 fois par minute, soit environ 100 000 battements par jour.",
+        "wiki": "Cœur"
+      }
+    },
+    {
+      "q": "Quels vaisseaux ramènent le sang vers le cœur ?",
+      "choix": ["Les veines", "Les artères", "Les artérioles", "Les bronches"],
+      "fiche": {
+        "titre": "Les veines",
+        "texte": "Les veines sont les vaisseaux sanguins qui ramènent le sang des organes vers le cœur, tandis que les artères le transportent du cœur vers les organes. Leur paroi est plus mince que celle des artères et la pression y est beaucoup plus faible. Dans les membres, de petites valvules empêchent le sang de refluer, et la contraction des muscles des jambes aide à le faire remonter. Les veines caves, supérieure et inférieure, se jettent dans l'oreillette droite.",
+        "wiki": "Veine"
+      }
+    },
+    {
+      "q": "Quelle est la plus grosse artère du corps humain ?",
+      "choix": ["L'aorte", "La carotide", "L'artère fémorale", "L'artère pulmonaire"],
+      "fiche": {
+        "titre": "L'aorte",
+        "texte": "L'aorte est la plus grosse artère du corps humain : son diamètre avoisine 2,5 à 3 centimètres à sa sortie du cœur. Elle naît du ventricule gauche, forme une crosse au-dessus du cœur, puis descend le long de la colonne vertébrale à travers le thorax et l'abdomen. De ses branches partent les artères qui irriguent la tête, les bras, les organes digestifs et les reins. Elle se divise enfin en deux artères iliaques qui alimentent les membres inférieurs.",
+        "wiki": "Aorte"
+      }
+    },
+    {
+      "q": "Quelles cellules du sang transportent l'oxygène ?",
+      "choix": ["Les globules rouges", "Les globules blancs", "Les plaquettes", "Les lymphocytes"],
+      "fiche": {
+        "titre": "Les globules rouges",
+        "texte": "Les globules rouges, ou hématies, sont les cellules sanguines chargées de transporter l'oxygène des poumons vers les tissus. Ils doivent leur couleur à l'hémoglobine, une protéine contenant du fer qui fixe l'oxygène. Fabriqués dans la moelle osseuse, ils sont dépourvus de noyau chez l'être humain et vivent environ 120 jours. Un millimètre cube de sang en contient plusieurs millions, ce qui en fait de loin les cellules les plus nombreuses du sang.",
+        "wiki": "Globule rouge"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on la phase de contraction du cœur ?",
+      "choix": ["La systole", "La diastole", "L'arythmie", "La fibrillation"],
+      "fiche": {
+        "titre": "La systole",
+        "texte": "La systole est la phase du cycle cardiaque pendant laquelle le muscle du cœur se contracte pour expulser le sang. Elle alterne avec la diastole, phase de relâchement durant laquelle les cavités se remplissent. La systole ventriculaire propulse le sang dans les artères et produit la pression la plus élevée : c'est le premier chiffre de la tension artérielle, par exemple 12 dans « 12/8 ». Le second chiffre correspond à la pression diastolique.",
+        "wiki": "Systole"
+      }
+    },
+    {
+      "q": "Quel instrument le médecin René Laennec a-t-il inventé en 1816 ?",
+      "choix": ["Le stéthoscope", "Le tensiomètre", "Le thermomètre médical", "L'électrocardiographe"],
+      "fiche": {
+        "titre": "Le stéthoscope",
+        "texte": "Le stéthoscope a été inventé en 1816 par le médecin breton René Laennec, à l'hôpital Necker de Paris. Gêné à l'idée de coller son oreille contre la poitrine d'une jeune patiente, il aurait roulé une feuille de papier en cylindre et constaté qu'il entendait mieux les bruits du cœur. Il remplace ensuite le papier par un tube de bois et expose sa méthode en 1819 dans un traité sur « l'auscultation médiate ». L'instrument est devenu le symbole du médecin.",
+        "wiki": "Stéthoscope"
+      }
+    },
+    {
+      "q": "Quel chirurgien sud-africain a réalisé la première greffe du cœur, en 1967 ?",
+      "choix": ["Christiaan Barnard", "Norman Shumway", "Michael DeBakey", "Christian Cabrol"],
+      "fiche": {
+        "titre": "Christiaan Barnard",
+        "texte": "Christiaan Barnard est le chirurgien sud-africain qui a réalisé la première transplantation cardiaque d'homme à homme, le 3 décembre 1967, à l'hôpital Groote Schuur du Cap. Son patient, Louis Washkansky, reçut le cœur d'une jeune femme décédée dans un accident de la route. Il survécut dix-huit jours avant de succomber à une pneumonie. L'opération eut un retentissement mondial ; les greffes ne se généralisèrent toutefois qu'à partir des années 1980, avec l'arrivée de la ciclosporine contre le rejet.",
+        "wiki": "Christiaan Barnard"
+      }
+    },
+    {
+      "q": "Quel médecin anglais a décrit en 1628 la circulation du sang ?",
+      "choix": ["William Harvey", "Edward Jenner", "Thomas Sydenham", "Joseph Lister"],
+      "fiche": {
+        "titre": "William Harvey",
+        "texte": "William Harvey est un médecin anglais qui a démontré la circulation du sang dans un ouvrage publié en latin à Francfort en 1628, « Exercitatio anatomica de motu cordis et sanguinis in animalibus ». Il y établit que le cœur agit comme une pompe et que le sang circule en boucle, partant par les artères et revenant par les veines. Cette découverte rompait avec la doctrine héritée de Galien, qui dominait la médecine depuis l'Antiquité. Elle fut d'abord vivement contestée, notamment en France.",
+        "wiki": "William Harvey"
+      }
+    },
+    {
+      "q": "Quel « stimulateur naturel » du cœur, situé dans l'oreillette droite, déclenche chaque battement ?",
+      "choix": ["Le nœud sinusal", "Le nœud auriculo-ventriculaire", "Le faisceau de His", "Le réseau de Purkinje"],
+      "fiche": {
+        "titre": "Le nœud sinusal",
+        "texte": "Le nœud sinusal, ou nœud de Keith et Flack, est un petit amas de cellules spécialisées situé dans la paroi de l'oreillette droite. Il produit spontanément les impulsions électriques qui déclenchent chaque battement : c'est le stimulateur naturel du cœur. L'influx se propage ensuite aux oreillettes, puis aux ventricules en passant par le nœud auriculo-ventriculaire et le faisceau de His. Lorsque ce système est défaillant, un stimulateur cardiaque artificiel, ou pacemaker, peut prendre le relais.",
+        "wiki": "Nœud sinusal"
+      }
+    },
+    {
+      "q": "Quelle valve sépare l'oreillette gauche du ventricule gauche ?",
+      "choix": ["La valve mitrale", "La valve tricuspide", "La valve aortique", "La valve pulmonaire"],
+      "fiche": {
+        "titre": "La valve mitrale",
+        "texte": "La valve mitrale est la valve cardiaque qui sépare l'oreillette gauche du ventricule gauche. Composée de deux feuillets, elle doit son nom à sa ressemblance avec la mitre d'un évêque. Elle s'ouvre pour laisser passer le sang oxygéné venu des poumons et se ferme lors de la contraction du ventricule, empêchant le reflux. Son équivalent dans le cœur droit, la valve tricuspide, compte trois feuillets. Les fuites et rétrécissements mitraux font partie des maladies valvulaires les plus fréquentes.",
+        "wiki": "Valve mitrale"
+      }
+    }
+  ]
+}

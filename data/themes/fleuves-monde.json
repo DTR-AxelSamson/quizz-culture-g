@@ -1,0 +1,99 @@
+{
+  "id": "fleuves-monde",
+  "titre": "Les grands fleuves du monde",
+  "categorie": "Géographie",
+  "emoji": "🌊",
+  "accroche": "De la Tamise au Congo, remontez le cours des fleuves qui ont façonné les continents et les civilisations.",
+  "questions": [
+    {
+      "q": "Quel fleuve traverse Londres ?",
+      "choix": ["La Tamise", "La Severn", "La Clyde", "La Trent"],
+      "fiche": {
+        "titre": "Tamise",
+        "texte": "La Tamise est un fleuve du sud de l'Angleterre, long d'environ 346 kilomètres. Elle prend sa source dans les collines des Cotswolds, traverse Oxford puis Londres avant de se jeter dans la mer du Nord par un large estuaire. Au cœur de la capitale britannique, elle longe le palais de Westminster et la tour de Londres et passe sous le célèbre Tower Bridge. Longtemps axe vital du commerce, elle est aujourd'hui protégée des grandes marées par une barrière mobile, la Thames Barrier.",
+        "wiki": "Tamise"
+      }
+    },
+    {
+      "q": "Quel fleuve possède le plus fort débit du monde ?",
+      "choix": ["L'Amazone", "Le Nil", "Le Mississippi", "L'Orénoque"],
+      "fiche": {
+        "titre": "Amazone",
+        "texte": "L'Amazone est le fleuve au plus fort débit du monde : il déverse en moyenne plus de 200 000 mètres cubes d'eau par seconde dans l'océan Atlantique, soit environ un cinquième de l'eau douce apportée par les fleuves aux océans. Né dans les Andes péruviennes, il traverse le Brésil d'ouest en est, à travers la plus vaste forêt tropicale de la planète. Son bassin est aussi le plus grand du monde. Son nom lui aurait été donné par l'explorateur espagnol Francisco de Orellana, en référence aux Amazones de la mythologie grecque.",
+        "wiki": "Amazone (fleuve)"
+      }
+    },
+    {
+      "q": "Quel fleuve sacré de l'Inde attire les pèlerins hindous à Varanasi ?",
+      "choix": ["Le Gange", "L'Indus", "Le Brahmapoutre", "Le Mékong"],
+      "fiche": {
+        "titre": "Gange",
+        "texte": "Le Gange est un fleuve de l'Inde et du Bangladesh, né d'un glacier de l'Himalaya. Il est vénéré par les hindous comme une déesse, Ganga, et ses eaux sont réputées purifier les péchés. À Varanasi, ou Bénarès, l'une des villes saintes de l'hindouisme, des millions de pèlerins viennent s'y baigner depuis les ghats, de grands escaliers qui descendent vers le fleuve, et les défunts y sont incinérés. Il rejoint le Brahmapoutre pour former un immense delta sur le golfe du Bengale, où se trouvent les Sundarbans.",
+        "wiki": "Gange"
+      }
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Asie ?",
+      "choix": ["Le Yangzi Jiang", "Le Huang He", "Le Mékong", "L'Ienisseï"],
+      "fiche": {
+        "titre": "Yangzi Jiang",
+        "texte": "Le Yangzi Jiang, ou fleuve Bleu, est le plus long fleuve d'Asie et le troisième du monde, avec environ 6 300 kilomètres. Il prend sa source sur le plateau tibétain et traverse la Chine d'ouest en est, en passant par Chongqing et Wuhan, avant de se jeter dans la mer de Chine orientale près de Shanghai. Son bassin nourrit une grande partie de la population chinoise. Il est barré par le barrage des Trois-Gorges, mis en service au début des années 2000, la plus puissante centrale hydroélectrique du monde.",
+        "wiki": "Yangzi Jiang"
+      }
+    },
+    {
+      "q": "Quel fleuve européen traverse ou borde dix pays, un record mondial ?",
+      "choix": ["Le Danube", "Le Rhin", "L'Elbe", "Le Dniepr"],
+      "fiche": {
+        "titre": "Danube",
+        "texte": "Le Danube est un fleuve d'Europe centrale et orientale, long d'environ 2 850 kilomètres. Né dans la Forêt-Noire, en Allemagne, il se jette dans la mer Noire par un vaste delta. Il traverse ou longe dix pays, plus que tout autre fleuve au monde : l'Allemagne, l'Autriche, la Slovaquie, la Hongrie, la Croatie, la Serbie, la Roumanie, la Bulgarie, la Moldavie et l'Ukraine. Il arrose quatre capitales, Vienne, Bratislava, Budapest et Belgrade, et a inspiré à Johann Strauss fils la valse « Le Beau Danube bleu ».",
+        "wiki": "Danube"
+      }
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Europe ?",
+      "choix": ["La Volga", "Le Danube", "Le Dniepr", "L'Oural"],
+      "fiche": {
+        "titre": "Volga",
+        "texte": "La Volga est le plus long fleuve d'Europe, avec environ 3 500 kilomètres, et coule entièrement en Russie. Née sur le plateau du Valdaï, au nord-ouest de Moscou, elle traverse des villes comme Nijni Novgorod, Kazan et Volgograd, l'ancienne Stalingrad, avant de se jeter dans la mer Caspienne par un immense delta. Surnommée « Mère Volga » par les Russes, elle occupe une place centrale dans leur histoire et leur culture, comme en témoigne la célèbre chanson des bateliers de la Volga.",
+        "wiki": "Volga"
+      }
+    },
+    {
+      "q": "Quel fleuve traverse La Nouvelle-Orléans avant de se jeter dans le golfe du Mexique ?",
+      "choix": ["Le Mississippi", "Le Missouri", "Le Rio Grande", "Le Colorado"],
+      "fiche": {
+        "titre": "Mississippi",
+        "texte": "Le Mississippi est le principal fleuve des États-Unis. Il prend sa source dans le Minnesota, au lac Itasca, puis coule vers le sud sur près de 3 800 kilomètres, en recevant notamment le Missouri et l'Ohio, jusqu'à La Nouvelle-Orléans et au golfe du Mexique, où il forme un delta en patte d'oiseau. Son nom viendrait d'un mot algonquien signifiant « grande rivière ». Ses bateaux à aubes ont été immortalisés par Mark Twain, ancien pilote sur le fleuve, dans « Les Aventures de Tom Sawyer ».",
+        "wiki": "Mississippi (fleuve)"
+      }
+    },
+    {
+      "q": "Sur quel fleuve se trouvent les chutes Victoria ?",
+      "choix": ["Le Zambèze", "Le Limpopo", "L'Orange", "L'Okavango"],
+      "fiche": {
+        "titre": "Zambèze",
+        "texte": "Le Zambèze est le quatrième plus long fleuve d'Afrique. Né en Zambie, il traverse l'Afrique australe d'ouest en est avant de se jeter dans l'océan Indien, au Mozambique. Il forme sur une partie de son cours la frontière entre la Zambie et le Zimbabwe, où se trouvent les chutes Victoria, larges de plus d'un kilomètre et demi. L'explorateur écossais David Livingstone les découvre pour les Européens en 1855 et les baptise en l'honneur de la reine. Les populations locales les appellent Mosi-oa-Tunya, « la fumée qui gronde ».",
+        "wiki": "Zambèze"
+      }
+    },
+    {
+      "q": "De quel lac le fleuve Saint-Laurent est-il l'émissaire ?",
+      "choix": ["Le lac Ontario", "Le lac Érié", "Le lac Supérieur", "Le lac Huron"],
+      "fiche": {
+        "titre": "Fleuve Saint-Laurent",
+        "texte": "Le Saint-Laurent est un grand fleuve d'Amérique du Nord qui sort du lac Ontario, près de Kingston, et s'écoule vers le nord-est jusqu'au golfe du Saint-Laurent et à l'océan Atlantique. Il sert d'exutoire à l'ensemble des Grands Lacs. Il passe notamment par Montréal et Québec, et forme sur une partie de son cours la frontière entre le Canada et les États-Unis. Axe majeur de la colonisation française, il est aménagé depuis 1959 en voie maritime permettant aux navires de rejoindre les Grands Lacs.",
+        "wiki": "Fleuve Saint-Laurent"
+      }
+    },
+    {
+      "q": "Quel grand fleuve africain a la particularité de traverser deux fois l'équateur ?",
+      "choix": ["Le Congo", "Le Nil", "Le Niger", "Le Zambèze"],
+      "fiche": {
+        "titre": "Congo",
+        "texte": "Le Congo est un fleuve d'Afrique centrale, le deuxième du monde par son débit après l'Amazone. Il a la particularité de traverser deux fois l'équateur, ce qui lui assure un débit relativement régulier : ses affluents de l'hémisphère Nord et de l'hémisphère Sud connaissent leur saison des pluies à des périodes différentes. Il forme sur une partie de son cours la frontière entre les deux Congo et sépare leurs capitales, Kinshasa et Brazzaville, qui se font face. Il compte parmi les fleuves les plus profonds du monde.",
+        "wiki": "Congo (fleuve)"
+      }
+    }
+  ]
+}

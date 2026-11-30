@@ -1,0 +1,99 @@
+{
+  "id": "plats-regionaux",
+  "titre": "Les plats régionaux français",
+  "categorie": "Gastronomie",
+  "emoji": "🍲",
+  "accroche": "De la bouillabaisse au kig ha farz, passez à table pour un tour de France des spécialités du terroir.",
+  "questions": [
+    {
+      "q": "De quelle ville la bouillabaisse est-elle la grande spécialité ?",
+      "choix": ["Marseille", "Nice", "Toulon", "Sète"],
+      "fiche": {
+        "titre": "Bouillabaisse",
+        "texte": "La bouillabaisse est une soupe de poissons emblématique de Marseille, à l'origine un plat de pêcheurs préparé avec les invendus de la pêche. Elle associe des poissons de roche, comme la rascasse, le congre ou le saint-pierre, cuits dans un bouillon parfumé à l'huile d'olive, à l'ail, à la tomate, au fenouil et au safran. Traditionnellement, on sert d'abord le bouillon avec des croûtons frottés d'ail et de la rouille, puis les poissons. Son nom viendrait du provençal « bolh abaissa », « quand ça bout, baisse le feu ».",
+        "wiki": "Bouillabaisse"
+      }
+    },
+    {
+      "q": "Quel plat alsacien associe chou fermenté, saucisses et pièces de porc ?",
+      "choix": ["La choucroute", "Le baeckeoffe", "La flammekueche", "Le presskopf"],
+      "fiche": {
+        "titre": "Choucroute",
+        "texte": "La choucroute est un plat emblématique de l'Alsace. Elle désigne d'abord le chou blanc finement émincé puis fermenté dans une saumure, procédé ancien qui permettait de conserver le légume tout l'hiver et dont le nom vient de l'alsacien « sürkrüt », « chou aigre ». Dans sa version garnie, elle est cuite avec du vin blanc et des baies de genièvre, puis servie avec des saucisses de Strasbourg et de Montbéliard, du lard, de la palette fumée et des pommes de terre.",
+        "wiki": "Choucroute"
+      }
+    },
+    {
+      "q": "Quel plat à base de haricots blancs et de confit a Castelnaudary pour capitale revendiquée ?",
+      "choix": ["Le cassoulet", "La garbure", "La potée", "L'aligot"],
+      "fiche": {
+        "titre": "Cassoulet",
+        "texte": "Le cassoulet est un plat du Languedoc composé de haricots blancs mijotés longuement avec du confit de canard ou d'oie, de la saucisse, de la couenne et parfois du mouton. Il tire son nom de la « cassole », le plat en terre cuite dans lequel il est préparé. Trois villes s'en disputent la paternité, Castelnaudary, Carcassonne et Toulouse : le gastronome Prosper Montagné les comparait respectivement au Père, au Fils et au Saint-Esprit. Selon la légende, il serait né lors d'un siège de Castelnaudary pendant la guerre de Cent Ans.",
+        "wiki": "Cassoulet"
+      }
+    },
+    {
+      "q": "Quelle spécialité niçoise est un mélange de légumes du soleil mijotés à l'huile d'olive ?",
+      "choix": ["La ratatouille", "La socca", "La pissaladière", "Le pan bagnat"],
+      "fiche": {
+        "titre": "Ratatouille",
+        "texte": "La ratatouille est une spécialité de la cuisine niçoise et provençale, composée de légumes d'été mijotés à l'huile d'olive : aubergines, courgettes, poivrons, tomates et oignons, parfumés à l'ail et aux herbes de Provence. Les puristes recommandent de cuire chaque légume séparément avant de les réunir. Son nom vient de l'occitan « ratatolha », dérivé du verbe « tatouiller », remuer. Plat d'accompagnement ou plat unique, elle se déguste chaude ou froide et a donné son titre à un film d'animation de Pixar sorti en 2007.",
+        "wiki": "Ratatouille"
+      }
+    },
+    {
+      "q": "Quel plat de l'Aubrac mêle purée de pommes de terre et tome fraîche, jusqu'à former un long ruban ?",
+      "choix": ["L'aligot", "La truffade", "La tartiflette", "Le pounti"],
+      "fiche": {
+        "titre": "Aligot",
+        "texte": "L'aligot est une spécialité du plateau de l'Aubrac, à la croisée de l'Aveyron, du Cantal et de la Lozère. Il est préparé en incorporant de la tome fraîche à une purée de pommes de terre additionnée de beurre, de crème et d'ail, puis en la travaillant vigoureusement jusqu'à obtenir une pâte lisse et filante qui forme un long ruban. Selon la tradition, des moines de l'Aubrac l'auraient servi aux pèlerins en route vers Saint-Jacques-de-Compostelle. Il accompagne souvent la saucisse grillée.",
+        "wiki": "Aligot"
+      }
+    },
+    {
+      "q": "Quel poisson est l'ingrédient principal de la brandade de Nîmes ?",
+      "choix": ["La morue", "Le thon", "Le maquereau", "Le hareng"],
+      "fiche": {
+        "titre": "Brandade de morue",
+        "texte": "La brandade de morue est une spécialité de Nîmes et du Languedoc, préparée avec de la morue dessalée et pochée, émiettée puis émulsionnée avec de l'huile d'olive et du lait, et parfumée à l'ail. Son nom vient du provençal « brandar », qui signifie remuer ou agiter, en référence au geste vigoureux nécessaire pour monter la préparation. Selon la tradition, la morue salée y serait arrivée grâce aux pêcheurs venus chercher le sel des salins de la côte. Certaines recettes y ajoutent des pommes de terre.",
+        "wiki": "Brandade de morue"
+      }
+    },
+    {
+      "q": "Quelle spécialité lyonnaise est traditionnellement servie avec une sauce Nantua aux écrevisses ?",
+      "choix": ["La quenelle", "Le tablier de sapeur", "La cervelle de canut", "Le saucisson brioché"],
+      "fiche": {
+        "titre": "Quenelle de brochet",
+        "texte": "La quenelle est une préparation de forme allongée, emblématique de la cuisine lyonnaise. Elle est composée d'une panade, mélange de farine, de beurre, de lait et d'œufs, à laquelle on incorpore traditionnellement de la chair de brochet. Pochée puis cuite au four, elle gonfle et devient moelleuse. Elle est classiquement servie avec une sauce Nantua, une sauce crémée aux écrevisses qui tire son nom de la ville de Nantua, dans l'Ain. Les bouchons lyonnais la proposent aussi en gratin.",
+        "wiki": "Quenelle"
+      }
+    },
+    {
+      "q": "Quel plat du pays de Léon associe viandes pochées et pâte de sarrasin cuite dans un sac en tissu ?",
+      "choix": ["Le kig ha farz", "La cotriade", "Le kouign-amann", "Le far breton"],
+      "fiche": {
+        "titre": "Kig ha farz",
+        "texte": "Le kig ha farz est un plat traditionnel du pays de Léon, dans le nord du Finistère. Son nom signifie « viande et farce » en breton. Il s'agit d'une sorte de pot-au-feu où différentes viandes, comme le jarret de porc, le lard et le plat de côtes de bœuf, cuisent avec des légumes en même temps qu'un « farz », une pâte à base de farine de sarrasin enfermée dans un sac en tissu. Une fois cuit, le farz est émietté et servi avec le bouillon, les viandes et un beurre fondu aux échalotes.",
+        "wiki": "Kig ha farz"
+      }
+    },
+    {
+      "q": "De quelle région le hochepot, ragoût de plusieurs viandes et légumes, est-il originaire ?",
+      "choix": ["La Flandre", "La Lorraine", "L'Auvergne", "La Savoie"],
+      "fiche": {
+        "titre": "Hochepot",
+        "texte": "Le hochepot est un ragoût traditionnel de la cuisine flamande, répandu dans le nord de la France et en Belgique, où il est appelé « hutsepot ». Il réunit plusieurs viandes, comme la queue de bœuf, la poitrine de porc, l'oreille de porc ou le mouton, cuites longuement avec des légumes d'hiver : chou, carottes, poireaux, navets et pommes de terre. Son nom viendrait de l'habitude de « hocher le pot », c'est-à-dire de le secouer pendant la cuisson pour éviter que les ingrédients n'attachent.",
+        "wiki": "Hochepot"
+      }
+    },
+    {
+      "q": "De quelle partie du bœuf est fait le « tablier de sapeur » lyonnais ?",
+      "choix": ["La panse", "La joue", "La langue", "La queue"],
+      "fiche": {
+        "titre": "Tablier de sapeur",
+        "texte": "Le tablier de sapeur est une spécialité des bouchons lyonnais, préparée avec du gras-double, c'est-à-dire de la panse de bœuf. Le gras-double est mariné dans du vin blanc et de la moutarde, puis pané et frit ou poêlé. Il est souvent servi avec une sauce gribiche ou tartare. Son nom serait dû au maréchal de Castellane, gouverneur militaire de Lyon sous le Second Empire, à qui ces morceaux auraient rappelé le tablier de cuir porté par les sapeurs du génie.",
+        "wiki": "Tablier de sapeur"
+      }
+    }
+  ]
+}
