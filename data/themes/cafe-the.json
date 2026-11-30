@@ -1,0 +1,99 @@
+{
+  "id": "cafe-the",
+  "titre": "Le café et le thé",
+  "categorie": "Gastronomie",
+  "emoji": "☕",
+  "accroche": "Expresso serré ou Darjeeling délicat : infusez-vous l'histoire des deux boissons qui ont conquis le monde.",
+  "questions": [
+    {
+      "q": "De quel pays le thé est-il originaire ?",
+      "choix": ["La Chine", "L'Inde", "Le Japon", "Le Sri Lanka"],
+      "fiche": {
+        "titre": "Thé",
+        "texte": "Le thé est une boisson obtenue par infusion des feuilles du théier, Camellia sinensis, un arbuste originaire de Chine. Selon la légende, l'empereur mythique Shennong l'aurait découvert vers 2737 av. J.-C., lorsque des feuilles tombèrent dans l'eau qu'il faisait bouillir. Consommé en Chine depuis l'Antiquité, le thé gagne le Japon au Moyen Âge, puis l'Europe au XVIIe siècle grâce aux marchands néerlandais. Thé vert, noir ou oolong proviennent de la même plante, seul le traitement des feuilles diffère.",
+        "wiki": "Thé"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on le café court obtenu en faisant passer de l'eau chaude sous forte pression à travers une mouture fine ?",
+      "choix": ["Un expresso", "Un café filtre", "Un café turc", "Un café allongé"],
+      "fiche": {
+        "titre": "Expresso",
+        "texte": "L'expresso, de l'italien « espresso », est un café court et corsé obtenu en faisant passer rapidement de l'eau à environ 90 °C, sous une pression d'environ 9 bars, à travers du café finement moulu et tassé. L'extraction dure environ 25 secondes et produit une mousse dorée à la surface, la crema. Les premières machines à expresso ont été mises au point en Italie au début du XXe siècle. L'expresso sert de base à de nombreuses autres boissons, comme le cappuccino ou le macchiato.",
+        "wiki": "Expresso"
+      }
+    },
+    {
+      "q": "Quel pays est, de loin, le premier producteur mondial de café ?",
+      "choix": ["Le Brésil", "La Colombie", "L'Éthiopie", "L'Indonésie"],
+      "fiche": {
+        "titre": "Le café au Brésil",
+        "texte": "Le Brésil est le premier producteur mondial de café depuis le milieu du XIXe siècle et assure à lui seul environ un tiers de la production de la planète. Introduit au XVIIIe siècle, le caféier s'est développé dans les grandes plantations des États de São Paulo, du Minas Gerais et de l'Espírito Santo. Le café a fait la fortune de grands propriétaires terriens et a longtemps été le premier produit d'exportation du pays. Le Brésil est également l'un des plus grands consommateurs de café au monde.",
+        "wiki": "Café"
+      }
+    },
+    {
+      "q": "Dans quel port américain des colons jetèrent-ils une cargaison de thé à la mer en 1773 ?",
+      "choix": ["Boston", "New York", "Philadelphie", "Baltimore"],
+      "fiche": {
+        "titre": "Boston Tea Party",
+        "texte": "La Boston Tea Party est une révolte survenue le 16 décembre 1773 dans le port de Boston, dans la colonie du Massachusetts. Pour protester contre le Tea Act, qui accordait des privilèges à la Compagnie anglaise des Indes orientales, et contre les taxes imposées sans leur consentement, des colons membres des Fils de la Liberté, déguisés en Amérindiens, montent à bord de trois navires et jettent à l'eau 342 caisses de thé. La répression britannique qui suit contribue au déclenchement de la guerre d'indépendance américaine.",
+        "wiki": "Boston Tea Party"
+      }
+    },
+    {
+      "q": "Selon la légende, un berger de quel pays aurait découvert le café en voyant ses chèvres s'agiter ?",
+      "choix": ["L'Éthiopie", "Le Yémen", "La Turquie", "L'Égypte"],
+      "fiche": {
+        "titre": "La légende de Kaldi",
+        "texte": "Selon une légende popularisée au XVIIe siècle, un jeune berger d'Éthiopie nommé Kaldi aurait remarqué que ses chèvres devenaient étrangement agitées après avoir brouté les baies rouges d'un arbuste. Intrigué, il aurait goûté les fruits à son tour, avant que des moines n'en tirent une boisson pour rester éveillés pendant leurs prières. L'Éthiopie est bien le berceau du caféier arabica, qui pousse à l'état sauvage sur ses hauts plateaux. La culture du café s'est ensuite développée au Yémen, d'où il s'est répandu dans le monde musulman.",
+        "wiki": "Histoire du café"
+      }
+    },
+    {
+      "q": "Quel thé noir parfumé à la bergamote porte le nom d'un Premier ministre britannique ?",
+      "choix": ["L'Earl Grey", "Le Darjeeling", "Le Lapsang souchong", "L'English Breakfast"],
+      "fiche": {
+        "titre": "Earl Grey",
+        "texte": "L'Earl Grey est un thé noir aromatisé à l'huile essentielle de bergamote, un agrume cultivé notamment en Calabre, dans le sud de l'Italie. Il doit son nom à Charles Grey, deuxième comte Grey, Premier ministre du Royaume-Uni de 1830 à 1834, sous le gouvernement duquel fut votée la grande réforme électorale de 1832. Selon la légende, la recette lui aurait été offerte par un mandarin chinois, mais cette origine n'est pas attestée. Il compte aujourd'hui parmi les thés aromatisés les plus consommés au monde.",
+        "wiki": "Earl Grey"
+      }
+    },
+    {
+      "q": "Quelle espèce de caféier, plus riche en caféine et plus amère, est la grande rivale de l'arabica ?",
+      "choix": ["Le robusta", "Le moka", "Le bourbon", "Le kona"],
+      "fiche": {
+        "titre": "Robusta",
+        "texte": "Le robusta est le nom courant du caféier Coffea canephora, originaire d'Afrique centrale et occidentale. Avec l'arabica, il fournit l'essentiel du café consommé dans le monde. Plus résistant aux maladies et à la chaleur, il pousse à plus basse altitude et offre de meilleurs rendements. Ses grains, plus ronds, contiennent environ deux fois plus de caféine que ceux de l'arabica et donnent un café plus corsé et plus amer. Il est très utilisé pour le café soluble et dans certains mélanges pour expresso.",
+        "wiki": "Coffea canephora"
+      }
+    },
+    {
+      "q": "Quelle région de l'Inde, au pied de l'Himalaya, a donné son nom au thé surnommé le « champagne des thés » ?",
+      "choix": ["Darjeeling", "L'Assam", "Le Kerala", "Les Nilgiris"],
+      "fiche": {
+        "titre": "Darjeeling",
+        "texte": "Le darjeeling est un thé produit dans le district de Darjeeling, dans l'État indien du Bengale-Occidental, sur les contreforts de l'Himalaya. Les premières plantations y sont créées par les Britanniques au milieu du XIXe siècle, à partir de théiers chinois. Cultivé en altitude, il est réputé pour ses arômes délicats et fruités, qui lui valent le surnom de « champagne des thés ». On distingue plusieurs récoltes, dont la première, au printemps, appelée « first flush », est la plus recherchée.",
+        "wiki": "Darjeeling (thé)"
+      }
+    },
+    {
+      "q": "Quel café parisien, fondé en 1686 par un Sicilien, aurait été fréquenté par Voltaire et Diderot ?",
+      "choix": ["Le Procope", "Les Deux Magots", "Le Café de Flore", "La Rotonde"],
+      "fiche": {
+        "titre": "Le Procope",
+        "texte": "Le Procope est un café-restaurant parisien fondé en 1686 par le Sicilien Francesco Procopio dei Coltelli, rue des Fossés-Saint-Germain, l'actuelle rue de l'Ancienne-Comédie. Il se présente comme le plus ancien café de Paris. L'installation de la Comédie-Française en face, en 1689, en fait le rendez-vous des comédiens et des auteurs. Au XVIIIe siècle, il aurait accueilli les philosophes des Lumières, comme Voltaire, Diderot et d'Alembert, puis les révolutionnaires, dont Danton et Marat. Il était aussi réputé pour ses sorbets et ses glaces.",
+        "wiki": "Le Procope"
+      }
+    },
+    {
+      "q": "Quel officier de marine français aurait introduit le caféier en Martinique vers 1720 ?",
+      "choix": ["Gabriel de Clieu", "Pierre Poivre", "Louis-Antoine de Bougainville", "Jean-François de La Pérouse"],
+      "fiche": {
+        "titre": "Gabriel de Clieu",
+        "texte": "Gabriel de Clieu est un officier de marine français à qui l'on attribue l'introduction du caféier aux Antilles. Vers 1720, il aurait emporté vers la Martinique un jeune plant issu des serres du Jardin du roi, à Paris, descendant d'un caféier offert à Louis XIV par la ville d'Amsterdam. Selon le récit qu'il en fit, il aurait partagé sa maigre ration d'eau avec la plante pendant une traversée difficile. Ce plant serait à l'origine d'une grande partie des caféiers cultivés ensuite aux Antilles et en Amérique.",
+        "wiki": "Gabriel de Clieu"
+      }
+    }
+  ]
+}

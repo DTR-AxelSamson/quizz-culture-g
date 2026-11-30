@@ -1,0 +1,99 @@
+{
+  "id": "pixar",
+  "titre": "Les films Pixar",
+  "categorie": "Cinéma",
+  "emoji": "💡",
+  "accroche": "Jouets vivants, poissons-clowns et robots amoureux : testez vos connaissances sur le studio qui a réinventé l'animation.",
+  "questions": [
+    {
+      "q": "Quel est le premier long métrage entièrement réalisé en images de synthèse, sorti en 1995 ?",
+      "choix": ["Toy Story", "Shrek", "Fourmiz", "1001 pattes"],
+      "fiche": {
+        "titre": "Toy Story",
+        "texte": "« Toy Story », sorti en 1995, est le premier long métrage d'animation entièrement réalisé en images de synthèse. Produit par Pixar et distribué par Disney, il raconte la rivalité entre Woody, un cow-boy en tissu, jouet préféré du petit Andy, et Buzz l'Éclair, un ranger de l'espace flambant neuf persuadé d'être un véritable héros galactique. Immense succès critique et public, le film inaugure une nouvelle ère du cinéma d'animation et donne naissance à une longue saga.",
+        "wiki": "Toy Story"
+      }
+    },
+    {
+      "q": "Dans « Le Monde de Nemo » (2003), comment s'appelle le père de Nemo dans la version française ?",
+      "choix": ["Marin", "Gill", "Crush", "Bruce"],
+      "fiche": {
+        "titre": "Le Monde de Nemo",
+        "texte": "« Le Monde de Nemo » est un film d'animation de Pixar sorti en 2003. Marin, un poisson-clown surprotecteur vivant dans la Grande Barrière de corail, part à la recherche de son fils Nemo, capturé par un plongeur et placé dans l'aquarium d'un dentiste de Sydney. Il est aidé par Dory, un poisson chirurgien bleu à la mémoire défaillante, et croise en chemin des requins végétariens et des tortues surfeuses. Le film remporte l'Oscar du meilleur film d'animation.",
+        "wiki": "Le Monde de Nemo"
+      }
+    },
+    {
+      "q": "Dans « Ratatouille » (2007), dans quelle ville le rat Rémy devient-il cuisinier ?",
+      "choix": ["Paris", "Lyon", "Marseille", "Rome"],
+      "fiche": {
+        "titre": "Ratatouille",
+        "texte": "« Ratatouille » est un film d'animation de Pixar réalisé par Brad Bird et sorti en 2007. Rémy, un rat doté d'un odorat exceptionnel, rêve de devenir chef et vénère le défunt Auguste Gusteau, dont la devise est « Tout le monde peut cuisiner ». Arrivé à Paris, il s'associe au jeune commis maladroit Linguini, qu'il guide en se cachant sous sa toque. Le film culmine avec la visite du redoutable critique gastronomique Anton Ego. Il a reçu l'Oscar du meilleur film d'animation.",
+        "wiki": "Ratatouille (film)"
+      }
+    },
+    {
+      "q": "Quel petit robot compacte les déchets sur une Terre désertée dans un film Pixar de 2008 ?",
+      "choix": ["WALL-E", "Baymax", "R2-D2", "Astro"],
+      "fiche": {
+        "titre": "WALL-E",
+        "texte": "« WALL-E » est un film d'animation de Pixar sorti en 2008. Sur une Terre recouverte d'ordures et abandonnée par les humains, un petit robot compacteur de déchets poursuit seul sa mission depuis des siècles, avec un cafard pour unique compagnon. Sa rencontre avec EVE, une sonde ultramoderne venue de l'espace, l'entraîne jusqu'au vaisseau où l'humanité vit dans l'oisiveté. Presque sans dialogues dans sa première partie, le film porte un message écologique et a remporté l'Oscar du meilleur film d'animation.",
+        "wiki": "WALL-E"
+      }
+    },
+    {
+      "q": "Dans « Vice-versa » (2015), quelle émotion est représentée par un petit personnage bleu à lunettes ?",
+      "choix": ["Tristesse", "Peur", "Dégoût", "Colère"],
+      "fiche": {
+        "titre": "Vice-versa",
+        "texte": "« Vice-versa » est un film d'animation de Pixar réalisé par Pete Docter et sorti en 2015. Il se déroule en grande partie dans la tête de Riley, une fillette de onze ans bouleversée par le déménagement de sa famille à San Francisco. Ses émotions y sont personnifiées : Joie, Tristesse, Peur, Colère et Dégoût. Tristesse, petite et bleue, semble d'abord tout gâcher, avant que Joie ne comprenne son rôle essentiel. Salué pour sa finesse psychologique, le film a reçu l'Oscar du meilleur film d'animation.",
+        "wiki": "Vice-versa (film, 2015)"
+      }
+    },
+    {
+      "q": "Comment s'appelle le grand monstre bleu à taches violettes de « Monstres et Cie » (2001) ?",
+      "choix": ["Sulli", "Bob", "Léon", "Bouh"],
+      "fiche": {
+        "titre": "Monstres et Cie",
+        "texte": "« Monstres et Cie » est un film d'animation de Pixar sorti en 2001. À Monstropolis, l'énergie est produite grâce aux cris des enfants que les monstres vont effrayer la nuit en passant par les portes de leurs placards. Jacques Sullivan, dit Sulli, une grosse peluche bleue à taches violettes, est la terreur numéro un de l'usine, épaulé par son ami Bob, petit monstre vert à un seul œil. Leur vie bascule lorsqu'une fillette, qu'ils surnomment Bouh, pénètre dans leur monde.",
+        "wiki": "Monstres et Cie"
+      }
+    },
+    {
+      "q": "Comment s'appelle la petite lampe de bureau sautillante devenue la mascotte de Pixar ?",
+      "choix": ["Luxo Jr.", "Lumière", "Pixie", "Lampy"],
+      "fiche": {
+        "titre": "Luxo Jr.",
+        "texte": "« Luxo Jr. » est un court-métrage en images de synthèse réalisé par Pixar en 1986, qui met en scène deux lampes de bureau, un parent et son petit, jouant avec un ballon. Malgré sa durée d'à peine plus de deux minutes, il impressionne par l'expressivité qu'il donne à des objets sans visage. Il devient le premier film en images de synthèse nommé à l'Oscar du meilleur court-métrage d'animation. La petite lampe est restée l'emblème du studio : elle sautille dans le logo animé qui ouvre les films du studio, en écrasant la lettre I.",
+        "wiki": "Luxo Jr."
+      }
+    },
+    {
+      "q": "Quel cofondateur d'Apple rachète en 1986 à George Lucas la division informatique qui devient Pixar ?",
+      "choix": ["Steve Jobs", "Steve Wozniak", "Bill Gates", "Larry Ellison"],
+      "fiche": {
+        "titre": "Steve Jobs et Pixar",
+        "texte": "En 1986, Steve Jobs, alors évincé d'Apple, rachète à George Lucas la division d'infographie de Lucasfilm pour quelques millions de dollars et la rebaptise Pixar. L'entreprise vend d'abord des ordinateurs spécialisés et réalise des publicités, avant de signer avec Disney un contrat pour produire des longs métrages. Après le succès de « Toy Story », Pixar entre en Bourse. En 2006, Disney rachète le studio pour environ 7,4 milliards de dollars, et Jobs devient le premier actionnaire individuel de Disney.",
+        "wiki": "Steve Jobs"
+      }
+    },
+    {
+      "q": "Quel réalisateur a signé « Toy Story » avant de diriger la création chez Pixar et chez Disney ?",
+      "choix": ["John Lasseter", "Brad Bird", "Pete Docter", "Andrew Stanton"],
+      "fiche": {
+        "titre": "John Lasseter",
+        "texte": "John Lasseter est un animateur et réalisateur américain, passé par les studios Disney avant de rejoindre en 1984 l'équipe d'infographie de Lucasfilm qui allait devenir Pixar. Pionnier de l'animation par ordinateur, il réalise « Toy Story » (1995), « 1001 pattes », « Toy Story 2 » et « Cars ». Après le rachat de Pixar par Disney en 2006, il devient directeur de la création des deux studios. Il quitte le groupe Disney en 2018, à la suite d'accusations de comportements déplacés.",
+        "wiki": "John Lasseter"
+      }
+    },
+    {
+      "q": "Quel code, clin d'œil à une salle de cours d'une école d'art californienne, se cache dans de nombreux films Pixar ?",
+      "choix": ["A113", "THX 1138", "B612", "LV-426"],
+      "fiche": {
+        "titre": "A113",
+        "texte": "A113 est le numéro d'une salle de classe du California Institute of the Arts, ou CalArts, où étudiaient les élèves du cursus d'animation de personnages, dont plusieurs futurs piliers de Pixar. Par clin d'œil, ce code apparaît dans de nombreux films du studio : il figure par exemple sur la plaque d'immatriculation de la voiture de la mère d'Andy dans « Toy Story » et désigne une directive secrète dans « WALL-E ». D'anciens élèves l'ont aussi glissé dans des séries et des films d'autres studios.",
+        "wiki": "California Institute of the Arts"
+      }
+    }
+  ]
+}

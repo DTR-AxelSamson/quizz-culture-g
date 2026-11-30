@@ -1,0 +1,99 @@
+{
+  "id": "onu",
+  "titre": "L'ONU et les organisations internationales",
+  "categorie": "Société",
+  "emoji": "🌐",
+  "accroche": "Conseil de sécurité, Unesco, Cour de La Haye : explorez les coulisses de la diplomatie mondiale.",
+  "questions": [
+    {
+      "q": "Dans quelle ville se trouve le siège de l'Organisation des Nations unies ?",
+      "choix": ["New York", "Washington", "Paris", "Londres"],
+      "fiche": {
+        "titre": "Siège des Nations unies",
+        "texte": "Le siège de l'Organisation des Nations unies se trouve à New York, dans le quartier de Manhattan, au bord de l'East River. Le terrain a été acquis grâce à un don du milliardaire John D. Rockefeller Jr. Le complexe, dont la célèbre tour du Secrétariat achevée au début des années 1950, a été conçu par une équipe internationale d'architectes, parmi lesquels le Français Le Corbusier et le Brésilien Oscar Niemeyer. C'est là que se réunit chaque année l'Assemblée générale, où siègent tous les États membres.",
+        "wiki": "Organisation des Nations unies"
+      }
+    },
+    {
+      "q": "En quelle année l'Organisation des Nations unies a-t-elle été fondée ?",
+      "choix": ["1945", "1919", "1948", "1950"],
+      "fiche": {
+        "titre": "Charte des Nations unies",
+        "texte": "L'Organisation des Nations unies a été fondée en 1945, au sortir de la Seconde Guerre mondiale. Sa charte fondatrice est signée le 26 juin 1945 à San Francisco par les représentants de cinquante pays, et entre en vigueur le 24 octobre 1945, date désormais célébrée comme la Journée des Nations unies. Elle fixe les buts de l'organisation : maintenir la paix et la sécurité internationales, développer des relations amicales entre les nations et promouvoir les droits de l'homme. L'ONU compte 51 membres fondateurs, dont la France, qui obtient un siège permanent au Conseil de sécurité.",
+        "wiki": "Charte des Nations unies"
+      }
+    },
+    {
+      "q": "Combien de membres permanents compte le Conseil de sécurité de l'ONU ?",
+      "choix": ["5", "4", "7", "10"],
+      "fiche": {
+        "titre": "Conseil de sécurité des Nations unies",
+        "texte": "Le Conseil de sécurité est l'organe de l'ONU chargé du maintien de la paix et de la sécurité internationales ; ses décisions s'imposent aux États membres. Il compte cinq membres permanents, vainqueurs de la Seconde Guerre mondiale : la Chine, les États-Unis, la France, le Royaume-Uni et la Russie, qui a succédé à l'Union soviétique. Chacun d'eux dispose d'un droit de veto. Ils siègent aux côtés de dix membres non permanents, élus pour deux ans par l'Assemblée générale.",
+        "wiki": "Conseil de sécurité des Nations unies"
+      }
+    },
+    {
+      "q": "Quelle institution spécialisée de l'ONU, dont le siège est à Paris, est chargée de l'éducation, de la science et de la culture ?",
+      "choix": ["L'Unesco", "L'Unicef", "L'OMS", "La FAO"],
+      "fiche": {
+        "titre": "Unesco",
+        "texte": "L'Unesco, Organisation des Nations unies pour l'éducation, la science et la culture, est une institution spécialisée de l'ONU dont l'acte constitutif a été signé à Londres en novembre 1945. Son siège est installé à Paris, place de Fontenoy, dans un bâtiment en forme d'Y inauguré en 1958. Elle œuvre pour l'éducation pour tous, la coopération scientifique et la protection du patrimoine. Elle est notamment chargée d'établir la liste du patrimoine mondial, créée par une convention adoptée en 1972.",
+        "wiki": "Organisation des Nations unies pour l'éducation, la science et la culture"
+      }
+    },
+    {
+      "q": "Dans quelle ville suisse siège l'Organisation mondiale de la santé ?",
+      "choix": ["Genève", "Berne", "Lausanne", "Zurich"],
+      "fiche": {
+        "titre": "Organisation mondiale de la santé",
+        "texte": "L'Organisation mondiale de la santé, ou OMS, est l'institution spécialisée de l'ONU chargée de la santé publique internationale. Elle a été créée le 7 avril 1948, date célébrée chaque année lors de la Journée mondiale de la santé, et son siège est installé à Genève, en Suisse. Elle coordonne la lutte contre les épidémies, fixe des normes sanitaires et mène des campagnes de vaccination. L'un de ses plus grands succès reste l'éradication de la variole, officiellement proclamée en 1980.",
+        "wiki": "Organisation mondiale de la santé"
+      }
+    },
+    {
+      "q": "Quelle organisation, créée après la Première Guerre mondiale, a précédé l'ONU ?",
+      "choix": ["La Société des Nations", "La Sainte-Alliance", "L'Entente cordiale", "Le Concert européen"],
+      "fiche": {
+        "titre": "Société des Nations",
+        "texte": "La Société des Nations, ou SDN, est une organisation internationale créée en 1919 par le traité de Versailles, à l'initiative notamment du président américain Woodrow Wilson. Installée à Genève, elle avait pour mission de préserver la paix par la sécurité collective et l'arbitrage des conflits. Affaiblie par l'absence des États-Unis, dont le Sénat refusa la ratification du traité, puis par le départ de l'Allemagne, du Japon et de l'Italie, elle ne put empêcher la Seconde Guerre mondiale. Elle est officiellement dissoute en 1946.",
+        "wiki": "Société des Nations"
+      }
+    },
+    {
+      "q": "Quel texte l'Assemblée générale des Nations unies a-t-elle adopté à Paris le 10 décembre 1948 ?",
+      "choix": ["La Déclaration universelle des droits de l'homme", "La Charte des Nations unies", "La Convention de Genève", "La Convention des droits de l'enfant"],
+      "fiche": {
+        "titre": "Déclaration universelle des droits de l'homme",
+        "texte": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre 1948 par l'Assemblée générale des Nations unies, réunie au palais de Chaillot, à Paris. Rédigée sous la présidence de l'Américaine Eleanor Roosevelt, avec une contribution majeure du juriste français René Cassin, elle énonce en trente articles les droits fondamentaux de tout être humain. Adoptée sans aucune voix contre, avec huit abstentions, elle n'a pas de valeur juridique contraignante, mais a inspiré de nombreux traités et constitutions. Le 10 décembre est devenu la Journée des droits de l'homme.",
+        "wiki": "Déclaration universelle des droits de l'homme"
+      }
+    },
+    {
+      "q": "Dans quelle ville siège la Cour internationale de justice, principal organe judiciaire de l'ONU ?",
+      "choix": ["La Haye", "Strasbourg", "Luxembourg", "Bruxelles"],
+      "fiche": {
+        "titre": "Cour internationale de justice",
+        "texte": "La Cour internationale de justice est le principal organe judiciaire des Nations unies. Instituée par la Charte de 1945, elle a succédé à la Cour permanente de justice internationale, créée à l'époque de la Société des Nations. Elle siège à La Haye, aux Pays-Bas, au palais de la Paix. Composée de quinze juges élus pour neuf ans, elle tranche les différends juridiques entre États et rend des avis consultatifs. Elle ne doit pas être confondue avec la Cour pénale internationale, qui juge des individus.",
+        "wiki": "Cour internationale de justice"
+      }
+    },
+    {
+      "q": "Quel secrétaire général suédois de l'ONU est mort dans un accident d'avion en Afrique en 1961 ?",
+      "choix": ["Dag Hammarskjöld", "Trygve Lie", "U Thant", "Kurt Waldheim"],
+      "fiche": {
+        "titre": "Dag Hammarskjöld",
+        "texte": "Dag Hammarskjöld est un diplomate suédois, deuxième secrétaire général des Nations unies, de 1953 à 1961. Il renforce considérablement le rôle de l'organisation, notamment lors de la crise de Suez en 1956, avec la création de la première grande force de maintien de la paix. Le 18 septembre 1961, alors qu'il tente une médiation dans la crise du Congo, son avion s'écrase près de Ndola, en Rhodésie du Nord, l'actuelle Zambie. Il reçoit à titre posthume le prix Nobel de la paix en 1961.",
+        "wiki": "Dag Hammarskjöld"
+      }
+    },
+    {
+      "q": "Lors de quelle conférence tenue à Washington en 1944 les Alliés ont-ils élaboré le projet de l'ONU ?",
+      "choix": ["Dumbarton Oaks", "Bretton Woods", "Yalta", "Potsdam"],
+      "fiche": {
+        "titre": "Conférence de Dumbarton Oaks",
+        "texte": "La conférence de Dumbarton Oaks se tient d'août à octobre 1944 dans une demeure de ce nom, située dans le quartier de Georgetown, à Washington. Les délégués des États-Unis, du Royaume-Uni, de l'Union soviétique et de la Chine y élaborent les grandes lignes de la future Organisation des Nations unies : Assemblée générale, Conseil de sécurité, Secrétariat et Cour de justice. La question du droit de vote au Conseil, restée en suspens, est réglée quelques mois plus tard, lors de la conférence de Yalta.",
+        "wiki": "Conférence de Dumbarton Oaks"
+      }
+    }
+  ]
+}
