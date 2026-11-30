@@ -1,0 +1,99 @@
+{
+  "id": "grandes-decouvertes",
+  "titre": "Christophe Colomb et les grandes découvertes",
+  "categorie": "Histoire",
+  "emoji": "🧭",
+  "accroche": "Caravelles, épices et terres inconnues : embarquez avec les navigateurs qui ont redessiné la carte du monde.",
+  "questions": [
+    {
+      "q": "En quelle année Christophe Colomb atteint-il pour la première fois l'Amérique ?",
+      "choix": ["1492", "1453", "1488", "1515"],
+      "fiche": {
+        "titre": "Christophe Colomb",
+        "texte": "Christophe Colomb est un navigateur probablement né à Gênes vers 1451. Convaincu de pouvoir atteindre l'Asie en naviguant vers l'ouest, il obtient le soutien de la couronne espagnole et quitte le port de Palos le 3 août 1492 avec trois navires. Le 12 octobre 1492, il aborde une île des Bahamas, ouvrant la voie à la colonisation européenne du continent américain. Il effectue quatre voyages au total et meurt à Valladolid en 1506, persuadé d'avoir atteint les côtes asiatiques.",
+        "wiki": "Christophe Colomb"
+      }
+    },
+    {
+      "q": "Quels souverains financent l'expédition de Christophe Colomb en 1492 ?",
+      "choix": ["Isabelle et Ferdinand", "Charles VIII et Anne", "Henri VII et Élisabeth", "Jean II et Éléonore"],
+      "fiche": {
+        "titre": "Rois catholiques",
+        "texte": "Les Rois catholiques sont Isabelle Ire de Castille et Ferdinand II d'Aragon, dont le mariage en 1469 prépare l'unification de l'Espagne. En janvier 1492, ils achèvent la Reconquista en prenant Grenade, dernier royaume musulman de la péninsule Ibérique. Quelques mois plus tard, par les capitulations de Santa Fe, ils acceptent de financer le projet de Christophe Colomb, longtemps repoussé, et lui promettent les titres d'amiral et de vice-roi des terres qu'il découvrira. Le pape Alexandre VI leur décerne le titre de « Rois catholiques » en 1496.",
+        "wiki": "Rois catholiques"
+      }
+    },
+    {
+      "q": "Quel était le navire amiral de Christophe Colomb lors de son premier voyage ?",
+      "choix": ["La Santa María", "La Pinta", "La Niña", "Le San Gabriel"],
+      "fiche": {
+        "titre": "Santa María",
+        "texte": "La Santa María est le plus grand des trois navires de la première expédition de Christophe Colomb, en 1492, et celui à bord duquel l'amiral prend place. Plus lourde que les deux caravelles qui l'accompagnent, la Pinta et la Niña, c'est une nef, ou caraque, dont le propriétaire, Juan de la Cosa, fait partie de l'équipage. Le navire s'échoue le 25 décembre 1492 sur la côte de l'île d'Hispaniola. Ses débris servent à construire le fortin de La Navidad, premier établissement européen dans le Nouveau Monde.",
+        "wiki": "Christophe Colomb"
+      }
+    },
+    {
+      "q": "Quel navigateur portugais ouvre la route maritime vers l'Inde en 1498 ?",
+      "choix": ["Vasco de Gama", "Bartolomeu Dias", "Pedro Álvares Cabral", "Fernand de Magellan"],
+      "fiche": {
+        "titre": "Vasco de Gama",
+        "texte": "Vasco de Gama est un navigateur portugais chargé par le roi Manuel Ier de trouver une route maritime vers l'Inde. Parti de Lisbonne en juillet 1497, il contourne l'Afrique, remonte la côte orientale du continent puis, guidé par un pilote local, traverse l'océan Indien. Il atteint Calicut, sur la côte de Malabar, en mai 1498. Ce voyage ouvre aux Portugais le lucratif commerce des épices et fonde leur empire en Asie. Vasco de Gama meurt en Inde en 1524, peu après y avoir été nommé vice-roi.",
+        "wiki": "Vasco de Gama"
+      }
+    },
+    {
+      "q": "Quel navigateur florentin a donné son prénom au continent américain ?",
+      "choix": ["Amerigo Vespucci", "Giovanni da Verrazzano", "Jean Cabot", "Sébastien Cabot"],
+      "fiche": {
+        "titre": "Amerigo Vespucci",
+        "texte": "Amerigo Vespucci est un navigateur et marchand florentin qui participe, à la fin du XVe et au début du XVIe siècle, à plusieurs expéditions le long des côtes de l'Amérique du Sud. Dans des récits largement diffusés, il affirme que ces terres forment un « Nouveau Monde » distinct de l'Asie. En 1507, le cartographe Martin Waldseemüller, travaillant à Saint-Dié dans les Vosges, nomme ce continent « America » en son honneur sur une carte du monde. Le nom s'impose ensuite pour l'ensemble du continent.",
+        "wiki": "Amerigo Vespucci"
+      }
+    },
+    {
+      "q": "Quel nom Colomb donna-t-il aux habitants des terres qu'il découvrit, croyant avoir atteint l'Asie ?",
+      "choix": ["Indiens", "Chinois", "Américains", "Japonais"],
+      "fiche": {
+        "titre": "Amérindiens",
+        "texte": "Persuadé d'avoir atteint les « Indes », terme qui désignait alors l'Asie orientale, Christophe Colomb appelle « Indiens » les habitants des îles qu'il découvre en 1492, notamment les Taïnos. Ce nom, issu d'une erreur géographique, s'est étendu à l'ensemble des peuples autochtones du continent américain. Pour lever la confusion avec les habitants de l'Inde, on parle aujourd'hui d'Amérindiens ou de peuples autochtones. De la même erreur vient l'expression « Indes occidentales », qui désigna longtemps les Antilles.",
+        "wiki": "Amérindiens"
+      }
+    },
+    {
+      "q": "Quel cap Bartolomeu Dias est-il le premier Européen à franchir, en 1488 ?",
+      "choix": ["Le cap de Bonne-Espérance", "Le cap Horn", "Le cap Vert", "Le cap Bojador"],
+      "fiche": {
+        "titre": "Cap de Bonne-Espérance",
+        "texte": "Le cap de Bonne-Espérance est un promontoire rocheux situé à la pointe sud-ouest de l'Afrique, dans l'actuelle Afrique du Sud. Le navigateur portugais Bartolomeu Dias le double en 1488, prouvant qu'il est possible de passer de l'Atlantique à l'océan Indien par le sud de l'Afrique. Il l'aurait d'abord baptisé « cap des Tempêtes », avant que le roi Jean II ne le renomme « cap de Bonne-Espérance », en raison de l'espoir qu'il faisait naître d'atteindre les Indes par la mer.",
+        "wiki": "Cap de Bonne-Espérance"
+      }
+    },
+    {
+      "q": "Quel traité de 1494 partage entre l'Espagne et le Portugal les terres découvertes hors d'Europe ?",
+      "choix": ["Le traité de Tordesillas", "Le traité de Saragosse", "Le traité d'Utrecht", "Le traité des Pyrénées"],
+      "fiche": {
+        "titre": "Traité de Tordesillas",
+        "texte": "Le traité de Tordesillas est signé le 7 juin 1494 entre la Castille et le Portugal, après le retour du premier voyage de Christophe Colomb. Il fixe une ligne de partage nord-sud située à 370 lieues à l'ouest des îles du Cap-Vert : les terres découvertes ou à découvrir à l'ouest de cette ligne reviennent à l'Espagne, celles situées à l'est au Portugal. Ce tracé explique que le Brésil, dont la pointe orientale se trouve à l'est de la ligne, soit devenu une colonie portugaise et parle aujourd'hui portugais.",
+        "wiki": "Traité de Tordesillas"
+      }
+    },
+    {
+      "q": "Quel navigateur portugais, commandant une flotte en route vers l'Inde, aborde le Brésil en 1500 ?",
+      "choix": ["Pedro Álvares Cabral", "Diogo Cão", "Gil Eanes", "Francisco de Almeida"],
+      "fiche": {
+        "titre": "Pedro Álvares Cabral",
+        "texte": "Pedro Álvares Cabral est un navigateur portugais à qui le roi Manuel Ier confie en 1500 une flotte de treize navires à destination de l'Inde. En s'écartant largement vers l'ouest pour contourner les calmes du golfe de Guinée, l'expédition aperçoit le 22 avril 1500 une terre inconnue, que Cabral revendique au nom du Portugal. Il s'agit de la côte de l'actuel Brésil. Après une courte escale, la flotte reprend sa route vers l'Inde, où elle parvient malgré la perte de plusieurs navires.",
+        "wiki": "Pedro Álvares Cabral"
+      }
+    },
+    {
+      "q": "Quel navigateur ramène en Espagne, en 1522, le dernier navire de l'expédition de Magellan, bouclant le premier tour du monde ?",
+      "choix": ["Juan Sebastián Elcano", "Andrés de Urdaneta", "Juan Díaz de Solís", "Álvaro de Mendaña"],
+      "fiche": {
+        "titre": "Juan Sebastián Elcano",
+        "texte": "Juan Sebastián Elcano est un navigateur basque né à Getaria, embarqué en 1519 dans l'expédition de Magellan, partie d'Espagne avec cinq navires pour atteindre les îles aux épices par l'ouest. Après la mort de Magellan, tué aux Philippines en 1521, Elcano prend le commandement de la Victoria. Il traverse l'océan Indien et contourne l'Afrique avant de regagner l'Espagne en septembre 1522 avec dix-huit survivants seulement. Il achève ainsi la première circumnavigation de l'histoire.",
+        "wiki": "Juan Sebastián Elcano"
+      }
+    }
+  ]
+}

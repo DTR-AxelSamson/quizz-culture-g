@@ -1,0 +1,99 @@
+{
+  "id": "revolution-russe",
+  "titre": "La révolution russe de 1917",
+  "categorie": "Histoire",
+  "emoji": "🚩",
+  "accroche": "De la chute du tsar à la prise du pouvoir par les bolcheviks : une année qui a bouleversé le XXe siècle.",
+  "questions": [
+    {
+      "q": "Quel tsar abdique en mars 1917, mettant fin à la dynastie des Romanov ?",
+      "choix": ["Nicolas II", "Alexandre III", "Alexandre II", "Paul Ier"],
+      "fiche": {
+        "titre": "Nicolas II",
+        "texte": "Nicolas II est le dernier empereur de Russie, monté sur le trône en 1894 à la mort de son père Alexandre III. Son règne est marqué par la défaite face au Japon, la révolution de 1905, puis l'entrée en guerre contre l'Allemagne en 1914. Les revers militaires, les pénuries et l'impopularité de la cour, où le mystérieux Raspoutine exerce une influence troublante, provoquent une vague d'émeutes et de grèves. Lâché par l'armée, Nicolas II abdique le 15 mars 1917, mettant fin à trois siècles de règne des Romanov.",
+        "wiki": "Nicolas II"
+      }
+    },
+    {
+      "q": "Quel chef bolchevik prend la tête du gouvernement issu de la révolution d'Octobre ?",
+      "choix": ["Lénine", "Joseph Staline", "Léon Trotski", "Nikolaï Boukharine"],
+      "fiche": {
+        "titre": "Lénine",
+        "texte": "Lénine, de son vrai nom Vladimir Ilitch Oulianov, est un révolutionnaire marxiste, fondateur du parti bolchevik. Exilé en Europe pendant de longues années, il rentre en Russie en avril 1917 après la chute du tsar et prône la prise du pouvoir par la force. Après la révolution d'Octobre, il devient président du Conseil des commissaires du peuple, c'est-à-dire chef du nouveau gouvernement. Fondateur de l'Union soviétique en 1922, il meurt en 1924 et son corps embaumé repose depuis dans un mausolée sur la place Rouge, à Moscou.",
+        "wiki": "Lénine"
+      }
+    },
+    {
+      "q": "Dans quelle ville, alors capitale de la Russie, éclate la révolution de 1917 ?",
+      "choix": ["Petrograd", "Moscou", "Kiev", "Novgorod"],
+      "fiche": {
+        "titre": "Petrograd",
+        "texte": "Petrograd est le nom porté de 1914 à 1924 par Saint-Pétersbourg, rebaptisée au début de la guerre pour effacer la consonance allemande de son nom d'origine. Fondée par Pierre le Grand en 1703, la ville est alors la capitale de l'Empire russe et un grand centre industriel. C'est là qu'éclatent les deux révolutions de 1917, en février puis en octobre. En mars 1918, les bolcheviks transfèrent la capitale à Moscou. La ville prend le nom de Leningrad à la mort de Lénine, puis retrouve son nom d'origine en 1991.",
+        "wiki": "Saint-Pétersbourg"
+      }
+    },
+    {
+      "q": "Quel palais, siège du gouvernement provisoire, est pris par les bolcheviks dans la nuit du 25 au 26 octobre 1917 ?",
+      "choix": ["Le palais d'Hiver", "Le Kremlin", "Le palais de Peterhof", "Le palais Catherine"],
+      "fiche": {
+        "titre": "Palais d'Hiver",
+        "texte": "Le palais d'Hiver est l'ancienne résidence officielle des tsars à Saint-Pétersbourg, construit au XVIIIe siècle par l'architecte Rastrelli au bord de la Neva. Depuis l'été 1917, il abrite le gouvernement provisoire. Dans la nuit du 25 au 26 octobre 1917 selon le calendrier alors en vigueur, les gardes rouges et les soldats ralliés aux bolcheviks y pénètrent et arrêtent les ministres. Cet épisode, magnifié plus tard par la propagande et le cinéma soviétiques, symbolise la révolution d'Octobre. Le palais fait aujourd'hui partie du musée de l'Ermitage.",
+        "wiki": "Palais d'Hiver"
+      }
+    },
+    {
+      "q": "Comment appelait-on les conseils d'ouvriers et de soldats qui rivalisaient avec le gouvernement provisoire ?",
+      "choix": ["Les soviets", "Les doumas", "Les zemstvos", "Les kolkhozes"],
+      "fiche": {
+        "titre": "Soviet",
+        "texte": "Un soviet, mot russe signifiant « conseil », est une assemblée de délégués élus par les ouvriers, les soldats ou les paysans. Apparus lors de la révolution de 1905, les soviets renaissent en février 1917, à commencer par celui de la capitale. Pendant plusieurs mois, ils partagent de fait le pouvoir avec le gouvernement provisoire : c'est la « dualité des pouvoirs ». Les bolcheviks, devenus majoritaires à l'automne, lancent le mot d'ordre « Tout le pouvoir aux soviets ». Le terme a ensuite donné son nom à l'Union soviétique.",
+        "wiki": "Soviet"
+      }
+    },
+    {
+      "q": "Quel croiseur aurait donné le signal de l'assaut d'Octobre par un coup de canon à blanc ?",
+      "choix": ["L'Aurore", "Le Potemkine", "Le Variag", "Le Novik"],
+      "fiche": {
+        "titre": "Croiseur Aurore",
+        "texte": "L'Aurore est un croiseur de la marine impériale russe, lancé en 1900, qui participa à la bataille de Tsushima contre le Japon en 1905. En octobre 1917, son équipage rallié aux bolcheviks l'amène sur la Neva, face au palais d'Hiver. Le soir du 25 octobre, il tire un coup de canon à blanc qui aurait servi de signal à l'assaut du palais. Devenu un symbole de la révolution, le navire est aujourd'hui un musée amarré à Saint-Pétersbourg.",
+        "wiki": "Aurore (croiseur)"
+      }
+    },
+    {
+      "q": "Quel calendrier, alors en usage en Russie, explique que la révolution d'Octobre ait eu lieu en novembre selon le nôtre ?",
+      "choix": ["Le calendrier julien", "Le calendrier républicain", "Le calendrier hébraïque", "Le calendrier lunaire"],
+      "fiche": {
+        "titre": "Calendrier julien",
+        "texte": "Le calendrier julien, instauré par Jules César en 46 av. J.-C., est resté en usage en Russie jusqu'en 1918, alors que la plupart des pays européens avaient adopté le calendrier grégorien depuis plusieurs siècles. En 1917, le décalage entre les deux calendriers atteignait treize jours. Ainsi, la révolution d'Octobre, survenue le 25 octobre selon le calendrier julien, correspond au 7 novembre dans le calendrier grégorien, de même que la révolution de Février a eu lieu en mars. Les bolcheviks adoptent le calendrier grégorien en février 1918.",
+        "wiki": "Calendrier julien"
+      }
+    },
+    {
+      "q": "Par quel traité, signé en mars 1918, la Russie bolchevique se retire-t-elle de la Première Guerre mondiale ?",
+      "choix": ["Le traité de Brest-Litovsk", "Le traité de Versailles", "Le traité de Rapallo", "Le traité de Riga"],
+      "fiche": {
+        "titre": "Traité de Brest-Litovsk",
+        "texte": "Le traité de Brest-Litovsk est signé le 3 mars 1918 entre la Russie bolchevique et les puissances centrales, dont l'Allemagne et l'Autriche-Hongrie. Lénine, qui avait promis la paix au peuple, l'impose à ses camarades malgré des conditions très dures : la Russie renonce à la Pologne, aux pays baltes, à la Finlande et reconnaît l'indépendance de l'Ukraine, perdant une part considérable de sa population et de ses ressources. Le traité est annulé après la défaite allemande de novembre 1918.",
+        "wiki": "Révolution russe"
+      }
+    },
+    {
+      "q": "Quel chef du gouvernement provisoire est renversé par les bolcheviks en octobre 1917 ?",
+      "choix": ["Alexandre Kerenski", "Gueorgui Lvov", "Pavel Milioukov", "Lavr Kornilov"],
+      "fiche": {
+        "titre": "Alexandre Kerenski",
+        "texte": "Alexandre Kerenski est un avocat et homme politique socialiste modéré. Ministre de la Justice puis de la Guerre dans le gouvernement provisoire formé après l'abdication du tsar, il en prend la tête en juillet 1917, succédant au prince Lvov. Il choisit de poursuivre la guerre aux côtés des Alliés, ce qui le rend de plus en plus impopulaire. Renversé par la révolution d'Octobre, il quitte Petrograd et parvient à fuir à l'étranger. Il vit en exil en France puis aux États-Unis, où il meurt en 1970.",
+        "wiki": "Alexandre Kerenski"
+      }
+    },
+    {
+      "q": "Dans quelle ville de l'Oural la famille impériale est-elle exécutée en juillet 1918 ?",
+      "choix": ["Iekaterinbourg", "Tobolsk", "Perm", "Omsk"],
+      "fiche": {
+        "titre": "Exécution des Romanov",
+        "texte": "Iekaterinbourg est une grande ville de l'Oural où la famille impériale est transférée au printemps 1918, après une captivité à Tsarskoïe Selo puis à Tobolsk. Enfermés dans la maison Ipatiev, l'ancien tsar, son épouse Alexandra, leurs cinq enfants et quatre serviteurs y sont exécutés par les bolcheviks dans la nuit du 16 au 17 juillet 1918. Les corps sont dissimulés dans une forêt voisine. Retrouvés à partir de la fin des années 1970, la plupart des restes de la famille ont été inhumés à Saint-Pétersbourg en 1998.",
+        "wiki": "Iekaterinbourg"
+      }
+    }
+  ]
+}

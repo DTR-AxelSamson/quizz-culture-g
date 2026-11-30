@@ -1,0 +1,99 @@
+{
+  "id": "roland-garros",
+  "titre": "Roland-Garros",
+  "categorie": "Sport",
+  "emoji": "🎾",
+  "accroche": "Terre battue, Mousquetaires et légendes de la Porte d'Auteuil : servez-vous une balle de match sur l'ocre parisienne.",
+  "questions": [
+    {
+      "q": "Sur quelle surface se disputent les matchs du tournoi de Roland-Garros ?",
+      "choix": ["La terre battue", "Le gazon", "Le dur", "La moquette"],
+      "fiche": {
+        "titre": "Terre battue",
+        "texte": "La terre battue est une surface de tennis composée d'une fine couche de brique pilée, de couleur ocre, posée sur des couches de calcaire et de mâchefer. Elle ralentit la balle et la fait rebondir plus haut que sur les autres surfaces, ce qui favorise les longs échanges et les joueurs endurants. Roland-Garros est le seul des quatre tournois du Grand Chelem à se disputer sur terre battue, face au gazon de Wimbledon et aux surfaces dures de Melbourne et de New York.",
+        "wiki": "Terre battue"
+      }
+    },
+    {
+      "q": "Qui était Roland Garros, dont le stade porte le nom ?",
+      "choix": ["Un aviateur", "Un joueur de tennis", "Un architecte", "Un ministre des Sports"],
+      "fiche": {
+        "titre": "Roland Garros",
+        "texte": "Roland Garros est un aviateur français né en 1888 à Saint-Denis de La Réunion. Pionnier de l'aviation, il réalise le 23 septembre 1913 la première traversée de la Méditerranée en avion, entre Fréjus et Bizerte, en Tunisie. Pilote de chasse pendant la Première Guerre mondiale, il est abattu en combat aérien en octobre 1918, quelques semaines avant l'armistice. Le stade de la Porte d'Auteuil reçoit son nom à la demande d'Émile Lesieur, président du Stade français et ancien camarade de l'aviateur.",
+        "wiki": "Roland Garros (aviateur)"
+      }
+    },
+    {
+      "q": "Quel joueur espagnol a remporté quatorze fois le simple messieurs à Roland-Garros ?",
+      "choix": ["Rafael Nadal", "Carlos Alcaraz", "Carlos Moyà", "David Ferrer"],
+      "fiche": {
+        "titre": "Rafael Nadal",
+        "texte": "Rafael Nadal est un joueur de tennis espagnol né en 1986 à Manacor, sur l'île de Majorque. Surnommé « le roi de la terre battue », il a remporté quatorze fois le simple messieurs de Roland-Garros entre 2005 et 2022, un record absolu pour un même tournoi du Grand Chelem. Gaucher au lift redoutable, il n'a perdu que quatre matchs sur l'ocre parisienne. Une statue à son effigie a été inaugurée dans l'enceinte du stade en 2021. Il a pris sa retraite sportive en 2024.",
+        "wiki": "Rafael Nadal"
+      }
+    },
+    {
+      "q": "Quel nom porte le court central du stade Roland-Garros ?",
+      "choix": ["Court Philippe-Chatrier", "Court Yannick-Noah", "Court Jean-Borotra", "Court Henri-Cochet"],
+      "fiche": {
+        "titre": "Court Philippe-Chatrier",
+        "texte": "Le court Philippe-Chatrier est le court central du stade Roland-Garros, où se disputent les finales du tournoi. Il porte le nom de Philippe Chatrier, ancien joueur et journaliste, président de la Fédération française de tennis de 1973 à 1993 et artisan du retour du tennis aux Jeux olympiques. Entièrement reconstruit à la fin des années 2010, il accueille environ 15 000 spectateurs et dispose depuis l'édition 2020 d'un toit rétractable permettant de jouer par temps de pluie.",
+        "wiki": "Court Philippe-Chatrier"
+      }
+    },
+    {
+      "q": "Quel Français a remporté le simple messieurs de Roland-Garros en 1983 ?",
+      "choix": ["Yannick Noah", "Henri Leconte", "Guy Forget", "Cédric Pioline"],
+      "fiche": {
+        "titre": "Yannick Noah",
+        "texte": "Yannick Noah est un joueur de tennis français né en 1960 à Sedan, qui a grandi en partie au Cameroun. Le 5 juin 1983, il remporte Roland-Garros en battant en finale le Suédois Mats Wilander, tenant du titre, avant de tomber dans les bras de son père Zacharie. Ce sacre met fin à une longue attente : aucun Français n'avait gagné le tournoi depuis Marcel Bernard en 1946. Il devient ensuite capitaine des équipes de France de tennis et mène en parallèle une carrière de chanteur à succès.",
+        "wiki": "Yannick Noah"
+      }
+    },
+    {
+      "q": "Quelle joueuse française a remporté le simple dames de Roland-Garros en 2000 ?",
+      "choix": ["Mary Pierce", "Amélie Mauresmo", "Marion Bartoli", "Nathalie Tauziat"],
+      "fiche": {
+        "titre": "Mary Pierce",
+        "texte": "Mary Pierce est une joueuse de tennis française née en 1975 à Montréal, d'un père américain et d'une mère française. En 2000, elle remporte le simple dames de Roland-Garros en battant l'Espagnole Conchita Martínez en finale, et s'impose la même année en double aux côtés de la Suissesse Martina Hingis. Elle avait déjà gagné l'Open d'Australie en 1995. Réputée pour la puissance de sa frappe, elle a été la première Française à remporter le tournoi parisien depuis Françoise Dürr en 1967.",
+        "wiki": "Mary Pierce"
+      }
+    },
+    {
+      "q": "Pour accueillir quelle compétition le stade Roland-Garros a-t-il été construit en 1928 ?",
+      "choix": ["La Coupe Davis", "Les Jeux olympiques", "La Coupe Hopman", "Le Masters"],
+      "fiche": {
+        "titre": "Stade Roland-Garros",
+        "texte": "Le stade Roland-Garros a été construit en 1928 à la Porte d'Auteuil, à Paris, pour accueillir la finale de la Coupe Davis. L'année précédente, les « Mousquetaires » Jean Borotra, Jacques Brugnon, Henri Cochet et René Lacoste avaient ravi le trophée aux États-Unis, à Philadelphie ; la France devait donc organiser la rencontre suivante. Les Mousquetaires conservent le saladier d'argent jusqu'en 1932. Le stade accueille également, dès 1928, les Internationaux de France, devenus le tournoi de Roland-Garros.",
+        "wiki": "Stade Roland-Garros"
+      }
+    },
+    {
+      "q": "Quelle championne française, surnommée « la Divine », a donné son nom au deuxième court du stade ?",
+      "choix": ["Suzanne Lenglen", "Simonne Mathieu", "Françoise Dürr", "Marguerite Broquedis"],
+      "fiche": {
+        "titre": "Suzanne Lenglen",
+        "texte": "Suzanne Lenglen est une joueuse de tennis française née en 1899 et morte en 1938, surnommée « la Divine ». Première star internationale du tennis féminin, elle remporte six fois Wimbledon entre 1919 et 1925, plusieurs titres aux championnats de France et la médaille d'or olympique à Anvers en 1920. Elle bouscule aussi les codes vestimentaires en jouant en jupe courte et bras nus. Le deuxième court du stade Roland-Garros porte son nom, tout comme la coupe remise à la gagnante du simple dames.",
+        "wiki": "Suzanne Lenglen"
+      }
+    },
+    {
+      "q": "Quelle joueuse américaine a remporté sept fois le simple dames de Roland-Garros, entre 1974 et 1986 ?",
+      "choix": ["Chris Evert", "Martina Navratilova", "Monica Seles", "Serena Williams"],
+      "fiche": {
+        "titre": "Chris Evert",
+        "texte": "Chris Evert est une joueuse de tennis américaine née en 1954 en Floride. Spécialiste de la terre battue grâce à la régularité de son jeu de fond de court et à son revers à deux mains, elle remporte sept fois le simple dames de Roland-Garros entre 1974 et 1986, un record chez les femmes. Elle totalise dix-huit titres du Grand Chelem en simple. Sa longue rivalité avec Martina Navratilova, qu'elle affronte à quatre-vingts reprises, a marqué l'histoire du tennis féminin.",
+        "wiki": "Chris Evert"
+      }
+    },
+    {
+      "q": "En quelle année Roland-Garros est-il devenu le premier tournoi du Grand Chelem ouvert aux professionnels ?",
+      "choix": ["1968", "1972", "1925", "1978"],
+      "fiche": {
+        "titre": "Roland-Garros 1968 et l'ère Open",
+        "texte": "En 1968, les Internationaux de France deviennent le premier tournoi du Grand Chelem ouvert à la fois aux joueurs amateurs et professionnels, ouvrant ainsi l'« ère Open » du tennis. Jusque-là, les meilleurs joueurs passés professionnels étaient exclus des grands tournois. Disputée en pleine période des événements de Mai 68, cette édition historique voit la victoire de l'Australien Ken Rosewall chez les hommes, face à son compatriote Rod Laver, et de l'Américaine Nancy Richey chez les femmes.",
+        "wiki": "Internationaux de France de tennis 1968"
+      }
+    }
+  ]
+}

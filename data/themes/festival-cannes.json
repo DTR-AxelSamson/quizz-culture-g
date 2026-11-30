@@ -1,0 +1,99 @@
+{
+  "id": "festival-cannes",
+  "titre": "Le Festival de Cannes",
+  "categorie": "Cinéma",
+  "emoji": "🌴",
+  "accroche": "Tapis rouge, montée des marches et palmarès très attendus : testez votre culture du plus prestigieux des festivals de cinéma.",
+  "questions": [
+    {
+      "q": "Comment s'appelle la récompense suprême du Festival de Cannes ?",
+      "choix": ["La Palme d'or", "Le Lion d'or", "L'Ours d'or", "Le Léopard d'or"],
+      "fiche": {
+        "titre": "Palme d'or",
+        "texte": "La Palme d'or est la plus haute récompense du Festival de Cannes, décernée au meilleur film de la compétition officielle par un jury de personnalités du cinéma. Inspirée des palmiers de la ville et de ses armoiries, elle est créée en 1955 pour remplacer le Grand Prix du Festival, qui fait toutefois son retour entre 1964 et 1974. Elle est considérée comme l'une des distinctions les plus prestigieuses du cinéma mondial, aux côtés du Lion d'or de Venise et de l'Ours d'or de Berlin.",
+        "wiki": "Palme d'or"
+      }
+    },
+    {
+      "q": "Quel célèbre boulevard longe la mer à Cannes, au bout duquel se dresse le Palais des festivals ?",
+      "choix": ["La Croisette", "La promenade des Anglais", "La Canebière", "Le cours Mirabeau"],
+      "fiche": {
+        "titre": "La Croisette",
+        "texte": "Le boulevard de la Croisette est la célèbre promenade de Cannes qui longe la baie, bordée de palmiers, de plages privées et de palaces comme le Carlton, le Martinez ou le Majestic. Le Palais des festivals et des congrès, inauguré en 1982 à son extrémité ouest, accueille les projections officielles et la montée des marches. Pendant le Festival, la Croisette est envahie par les photographes, les badauds et les professionnels, au point que son nom désigne souvent le Festival lui-même.",
+        "wiki": "Boulevard de la Croisette"
+      }
+    },
+    {
+      "q": "Dans quel département se trouve la ville de Cannes ?",
+      "choix": ["Les Alpes-Maritimes", "Le Var", "Les Bouches-du-Rhône", "Les Alpes-de-Haute-Provence"],
+      "fiche": {
+        "titre": "Cannes",
+        "texte": "Cannes est une ville de la Côte d'Azur située dans le département des Alpes-Maritimes, à une trentaine de kilomètres à l'ouest de Nice, face aux îles de Lérins. Ancien village de pêcheurs, elle devient une station de villégiature prisée au XIXe siècle, après l'installation du lord britannique Henry Brougham dans les années 1830. Son climat doux et ses plages attirent l'aristocratie européenne, puis les vedettes. Le Festival international du film, qu'elle accueille chaque année, lui assure une renommée mondiale.",
+        "wiki": "Cannes"
+      }
+    },
+    {
+      "q": "Quel film de Quentin Tarantino a remporté la Palme d'or en 1994 ?",
+      "choix": ["Pulp Fiction", "Reservoir Dogs", "Jackie Brown", "Kill Bill"],
+      "fiche": {
+        "titre": "Pulp Fiction",
+        "texte": "« Pulp Fiction » est un film de Quentin Tarantino qui remporte la Palme d'or en 1994, décernée par un jury présidé par Clint Eastwood. Il entrecroise, dans un ordre non chronologique, plusieurs histoires de gangsters de Los Angeles, avec John Travolta, Samuel L. Jackson, Uma Thurman et Bruce Willis. Dialogues décalés, violence stylisée et bande originale rétro en font un film culte des années 1990. Il obtient également l'Oscar du meilleur scénario original et relance la carrière de John Travolta.",
+        "wiki": "Pulp Fiction"
+      }
+    },
+    {
+      "q": "En quelle année s'est tenue la première édition effective du Festival de Cannes ?",
+      "choix": ["1946", "1939", "1952", "1959"],
+      "fiche": {
+        "titre": "Festival de Cannes 1946",
+        "texte": "La première édition du Festival international du film se déroule à Cannes du 20 septembre au 5 octobre 1946, dans l'ancien casino municipal. Une première session avait été prévue en septembre 1939, mais elle fut annulée en raison du déclenchement de la Seconde Guerre mondiale. En 1946, le jury distingue de nombreux films à la fois, dont « La Bataille du rail » de René Clément, hommage aux cheminots résistants. Le Festival s'impose dès lors comme un rendez-vous majeur du cinéma international.",
+        "wiki": "Festival de Cannes 1946"
+      }
+    },
+    {
+      "q": "Quel commandant-océanographe a remporté la Palme d'or en 1956 avec « Le Monde du silence » ?",
+      "choix": ["Jacques-Yves Cousteau", "Haroun Tazieff", "Paul-Émile Victor", "Alain Bombard"],
+      "fiche": {
+        "titre": "Le Monde du silence",
+        "texte": "« Le Monde du silence » est un film documentaire réalisé par Jacques-Yves Cousteau et le jeune Louis Malle, sorti en 1956. Tourné à bord de la Calypso, en Méditerranée, en mer Rouge et dans l'océan Indien, il révèle au grand public la beauté des fonds marins grâce aux techniques de plongée autonome et de prise de vue sous-marine en couleur. Il remporte la Palme d'or en 1956, fait rare pour un documentaire, puis l'Oscar du meilleur film documentaire l'année suivante.",
+        "wiki": "Le Monde du silence"
+      }
+    },
+    {
+      "q": "Quels événements entraînent l'interruption du Festival avant la remise des prix en 1968 ?",
+      "choix": ["Les événements de Mai 68", "La guerre d'Algérie", "Le premier choc pétrolier", "La mort du général de Gaulle"],
+      "fiche": {
+        "titre": "Festival de Cannes 1968",
+        "texte": "L'édition 1968 du Festival de Cannes est interrompue le 19 mai, en pleine crise de Mai 68, alors que la France est paralysée par les grèves. Plusieurs cinéastes, dont François Truffaut, Jean-Luc Godard et Claude Lelouch, réclament l'arrêt du Festival par solidarité avec les étudiants et les ouvriers. Des membres du jury démissionnent et certains réalisateurs retirent leurs films de la compétition. Aucun prix n'est décerné cette année-là. L'année suivante voit la création d'une nouvelle section parallèle, la Quinzaine des réalisateurs.",
+        "wiki": "Festival de Cannes 1968"
+      }
+    },
+    {
+      "q": "Quel prix cannois récompense le meilleur premier film, toutes sections confondues ?",
+      "choix": ["La Caméra d'or", "Le Grand Prix", "Le Prix du jury", "Le Prix de la mise en scène"],
+      "fiche": {
+        "titre": "Caméra d'or",
+        "texte": "La Caméra d'or est un prix du Festival de Cannes créé en 1978, qui distingue le meilleur premier long métrage présenté dans la Sélection officielle ou dans les sections parallèles. Elle est attribuée par un jury spécifique, distinct de celui de la compétition. Ce prix a révélé de nombreux cinéastes au début de leur carrière, comme Jim Jarmusch, Mira Nair ou Naomi Kawase. Il offre une visibilité internationale précieuse à des réalisateurs encore inconnus du grand public.",
+        "wiki": "Caméra d'or"
+      }
+    },
+    {
+      "q": "Quel film américain a été le premier à recevoir la Palme d'or, en 1955 ?",
+      "choix": ["Marty", "À l'est d'Éden", "La Fureur de vivre", "Sur les quais"],
+      "fiche": {
+        "titre": "Marty",
+        "texte": "« Marty » est un film américain de Delbert Mann, sorti en 1955 et adapté d'une dramatique télévisée de Paddy Chayefsky. Ernest Borgnine y incarne un boucher du Bronx, célibataire timide et complexé par son physique, qui rencontre une institutrice aussi solitaire que lui. Premier lauréat de la toute nouvelle Palme d'or en 1955, il remporte aussi l'Oscar du meilleur film l'année suivante, ainsi que l'Oscar du meilleur acteur pour Borgnine. Il fait partie des rares films couronnés à la fois à Cannes et à Hollywood.",
+        "wiki": "Festival de Cannes 1955"
+      }
+    },
+    {
+      "q": "Quel ministre du Front populaire est à l'origine du projet de festival du film à Cannes, en 1939 ?",
+      "choix": ["Jean Zay", "Léon Blum", "André Malraux", "Jean Moulin"],
+      "fiche": {
+        "titre": "Jean Zay",
+        "texte": "Jean Zay est ministre de l'Éducation nationale et des Beaux-Arts de 1936 à 1939, sous le Front populaire. Inquiet de l'emprise des régimes fasciste et nazi sur la Mostra de Venise, il soutient avec le haut fonctionnaire Philippe Erlanger le projet d'un festival international du cinéma en France, finalement fixé à Cannes pour septembre 1939. Emprisonné sous le régime de Vichy, Jean Zay est assassiné par des miliciens en 1944. Ses cendres sont transférées au Panthéon en 2015.",
+        "wiki": "Jean Zay"
+      }
+    }
+  ]
+}

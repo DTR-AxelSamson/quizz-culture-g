@@ -2,7 +2,7 @@
 // - coquille de l'app pré-cachée ;
 // - fichiers de thèmes mis en cache à la demande (quelques Ko chacun) ;
 // - Wikipédia jamais mis en cache (pour ne pas consommer de stockage).
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const FONTS = 'fonts';

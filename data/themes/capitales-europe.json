@@ -1,0 +1,99 @@
+{
+  "id": "capitales-europe",
+  "titre": "Les capitales européennes",
+  "categorie": "Géographie",
+  "emoji": "🇪🇺",
+  "accroche": "De Lisbonne à Reykjavik, partez pour un tour d'Europe de ses capitales, des plus célèbres aux plus discrètes.",
+  "questions": [
+    {
+      "q": "Quelle est la capitale de l'Espagne ?",
+      "choix": ["Madrid", "Barcelone", "Séville", "Valence"],
+      "fiche": {
+        "titre": "Madrid",
+        "texte": "Madrid est la capitale et la plus grande ville d'Espagne, située au centre de la péninsule Ibérique, sur le plateau de la Meseta. Le roi Philippe II y installe sa cour en 1561, faisant de cette ville modeste le cœur politique du royaume. Elle abrite le Palais royal, le musée du Prado, l'un des plus riches du monde en peinture européenne, et la Puerta del Sol, d'où partent symboliquement les routes nationales espagnoles, à partir du « kilomètre zéro ».",
+        "wiki": "Madrid"
+      }
+    },
+    {
+      "q": "Quelle ville est la capitale du Portugal ?",
+      "choix": ["Lisbonne", "Porto", "Coimbra", "Braga"],
+      "fiche": {
+        "titre": "Lisbonne",
+        "texte": "Lisbonne est la capitale du Portugal, bâtie sur des collines dominant l'estuaire du Tage, près de l'océan Atlantique. Point de départ des grandes expéditions maritimes portugaises aux XVe et XVIe siècles, elle conserve de cette époque la tour de Belém et le monastère des Hiéronymites. Le 1er novembre 1755, un violent séisme suivi d'un tsunami et d'incendies détruit une grande partie de la ville, reconstruite ensuite selon un plan régulier par le marquis de Pombal. Ses tramways jaunes en sont devenus un symbole.",
+        "wiki": "Lisbonne"
+      }
+    },
+    {
+      "q": "Au pied de quelle célèbre colline se trouve la capitale grecque, Athènes ?",
+      "choix": ["L'Acropole", "Le Palatin", "Le Golgotha", "Le mont Olympe"],
+      "fiche": {
+        "titre": "Acropole d'Athènes",
+        "texte": "L'Acropole d'Athènes est un plateau rocheux qui domine la capitale de la Grèce. Au Ve siècle av. J.-C., à l'initiative de Périclès, on y édifie plusieurs temples de marbre, dont le Parthénon, dédié à la déesse Athéna, protectrice de la cité, ainsi que l'Érechthéion et ses célèbres cariatides. Le site est inscrit au patrimoine mondial de l'UNESCO depuis 1987. Athènes, berceau de la démocratie antique, est devenue la capitale du royaume de Grèce indépendant en 1834.",
+        "wiki": "Acropole d'Athènes"
+      }
+    },
+    {
+      "q": "Quelle ville suisse est le siège du gouvernement et du Parlement fédéraux ?",
+      "choix": ["Berne", "Zurich", "Genève", "Lausanne"],
+      "fiche": {
+        "titre": "Berne",
+        "texte": "Berne est le siège des autorités fédérales suisses depuis 1848 : le Conseil fédéral et l'Assemblée fédérale y siègent, au Palais fédéral. Curiosité institutionnelle, la Constitution suisse ne désigne aucune capitale, et Berne porte officiellement le titre de « ville fédérale ». Nichée dans une boucle de l'Aar, sa vieille ville médiévale, avec ses arcades et sa tour de l'horloge, la Zytglogge, est inscrite au patrimoine mondial de l'UNESCO. Elle est bien moins peuplée que Zurich ou Genève.",
+        "wiki": "Berne"
+      }
+    },
+    {
+      "q": "Quelle capitale est traversée par la Vltava et son célèbre pont Charles ?",
+      "choix": ["Prague", "Vienne", "Bratislava", "Cracovie"],
+      "fiche": {
+        "titre": "Prague",
+        "texte": "Prague est la capitale de la Tchéquie, traversée par la Vltava, appelée Moldau en allemand. Son pont Charles, bâti à partir de 1357 sous l'empereur Charles IV et orné de statues baroques, relie la vieille ville au quartier de Malá Strana, que domine le château de Prague, l'un des plus vastes ensembles castraux du monde. Surnommée « la ville aux cent clochers », Prague possède aussi une célèbre horloge astronomique médiévale. Son centre historique est inscrit au patrimoine mondial de l'UNESCO.",
+        "wiki": "Prague"
+      }
+    },
+    {
+      "q": "Quelle capitale traversée par le Danube est née en 1873 de la fusion de trois villes ?",
+      "choix": ["Budapest", "Vienne", "Belgrade", "Bratislava"],
+      "fiche": {
+        "titre": "Budapest",
+        "texte": "Budapest, capitale de la Hongrie, est née en 1873 de la réunion de trois villes : Buda et Óbuda, sur la rive droite et vallonnée du Danube, et Pest, sur la rive gauche et plate. Le fleuve y est enjambé par plusieurs ponts, dont le pont des Chaînes, premier pont permanent entre les deux rives. La ville est réputée pour son immense Parlement néogothique, le château de Buda et ses nombreux bains thermaux, alimentés par des sources chaudes.",
+        "wiki": "Budapest"
+      }
+    },
+    {
+      "q": "Quelle est la capitale de la Slovénie ?",
+      "choix": ["Ljubljana", "Zagreb", "Bratislava", "Skopje"],
+      "fiche": {
+        "titre": "Ljubljana",
+        "texte": "Ljubljana est la capitale de la Slovénie, pays indépendant depuis 1991 après l'éclatement de la Yougoslavie. Traversée par la petite rivière Ljubljanica et dominée par un château perché sur une colline, elle a pour emblème un dragon, que l'on retrouve sur le pont qui porte son nom. Une grande partie de son visage actuel est due à l'architecte Jože Plečnik, qui l'a profondément remodelée dans l'entre-deux-guerres. On la confond souvent avec Bratislava, capitale de la Slovaquie voisine.",
+        "wiki": "Ljubljana"
+      }
+    },
+    {
+      "q": "Quelle est la capitale d'État souverain la plus septentrionale du monde ?",
+      "choix": ["Reykjavik", "Helsinki", "Tallinn", "Stockholm"],
+      "fiche": {
+        "titre": "Reykjavik",
+        "texte": "Reykjavik, capitale de l'Islande, est la capitale d'État souverain la plus septentrionale du monde, située à environ 64 degrés de latitude nord. Selon la tradition rapportée par les sagas, elle aurait été fondée vers 874 par le Norvégien Ingólfr Arnarson, premier colon permanent de l'île. Son nom signifie « baie des fumées », en référence aux vapeurs des sources chaudes. La ville est dominée par la silhouette élancée de l'église Hallgrímskirkja et regroupe, avec son agglomération, la majorité de la population islandaise.",
+        "wiki": "Reykjavik"
+      }
+    },
+    {
+      "q": "Quelle capitale portait le nom de Kristiania avant de reprendre son nom actuel en 1925 ?",
+      "choix": ["Oslo", "Copenhague", "Stockholm", "Helsinki"],
+      "fiche": {
+        "titre": "Oslo",
+        "texte": "Oslo, capitale de la Norvège, est située au fond d'un long fjord. Après un incendie dévastateur en 1624, le roi Christian IV de Danemark-Norvège fait reconstruire la ville un peu plus loin et lui donne son propre nom : Christiania, orthographié Kristiania à partir de la fin du XIXe siècle. Le 1er janvier 1925, la ville reprend son nom médiéval d'Oslo. Elle est notamment connue pour la mairie où est remis chaque année le prix Nobel de la paix.",
+        "wiki": "Oslo"
+      }
+    },
+    {
+      "q": "Quelle capitale fut fondée par les chevaliers de Saint-Jean après le Grand Siège de 1565 ?",
+      "choix": ["La Valette", "Mdina", "Nicosie", "Andorre-la-Vieille"],
+      "fiche": {
+        "titre": "La Valette",
+        "texte": "La Valette est la capitale de Malte. Elle doit son nom au grand maître de l'ordre de Saint-Jean de Jérusalem, Jean de Valette, qui en pose la première pierre en 1566, au lendemain du Grand Siège de 1565, lors duquel les chevaliers ont repoussé l'armée ottomane. Bâtie selon un plan en damier sur une péninsule fortifiée, elle remplace l'ancienne capitale intérieure, Mdina. Plus petite capitale de l'Union européenne par sa superficie, elle est inscrite au patrimoine mondial de l'UNESCO depuis 1980.",
+        "wiki": "La Valette"
+      }
+    }
+  ]
+}

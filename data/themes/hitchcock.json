@@ -1,0 +1,99 @@
+{
+  "id": "hitchcock",
+  "titre": "Alfred Hitchcock",
+  "categorie": "Cinéma",
+  "emoji": "🎬",
+  "accroche": "Meurtres inattendus, faux coupables en cavale et blondes mystérieuses : entrez dans l'univers du plus célèbre des cinéastes britanniques.",
+  "questions": [
+    {
+      "q": "Quel surnom donne-t-on traditionnellement à Alfred Hitchcock ?",
+      "choix": ["Le maître du suspense", "Le roi de la série B", "Le pape de l'horreur", "Le magicien d'Hollywood"],
+      "fiche": {
+        "titre": "Alfred Hitchcock",
+        "texte": "Alfred Hitchcock, né le 13 août 1899 à Londres et mort en 1980 à Los Angeles, est un réalisateur britannique naturalisé américain, surnommé « le maître du suspense ». Après une première carrière en Angleterre, marquée par « Les 39 Marches » (1935), il s'installe à Hollywood en 1939. Il y tourne une longue série de thrillers qui jouent avec l'angoisse du spectateur et explorent la culpabilité, le voyeurisme et la peur. Il a aussi présenté à la télévision la série « Alfred Hitchcock présente ».",
+        "wiki": "Alfred Hitchcock"
+      }
+    },
+    {
+      "q": "Dans quel film de 1960 une scène de meurtre devenue mythique se déroule-t-elle sous une douche ?",
+      "choix": ["Psychose", "Sueurs froides", "Fenêtre sur cour", "Les Enchaînés"],
+      "fiche": {
+        "titre": "Psychose",
+        "texte": "« Psychose » est un film d'Alfred Hitchcock sorti en 1960, adapté d'un roman de Robert Bloch. Une secrétaire en fuite, incarnée par Janet Leigh, s'arrête dans un motel isolé tenu par le timide Norman Bates, joué par Anthony Perkins. La scène du meurtre sous la douche, qui ne dure que quelques dizaines de secondes, a nécessité une semaine de tournage et des dizaines de plans. Les violons stridents de Bernard Herrmann ont contribué à en faire l'une des séquences les plus célèbres du cinéma.",
+        "wiki": "Psychose (film)"
+      }
+    },
+    {
+      "q": "Dans quel film de 1963 la petite ville de Bodega Bay est-elle attaquée par des volatiles ?",
+      "choix": ["Les Oiseaux", "Pas de printemps pour Marnie", "L'Ombre d'un doute", "Frenzy"],
+      "fiche": {
+        "titre": "Les Oiseaux",
+        "texte": "« Les Oiseaux » est un film d'Alfred Hitchcock sorti en 1963. Une jeune femme de San Francisco, jouée par Tippi Hedren, se rend à Bodega Bay, petit port de la côte californienne, où les oiseaux se mettent soudain à attaquer les habitants sans explication. Le film ne comporte pas de musique d'accompagnement traditionnelle : la bande sonore repose sur des cris d'oiseaux produits électroniquement. Ses effets spéciaux, très ambitieux pour l'époque, mêlent oiseaux réels, dressés ou mécaniques et trucages optiques.",
+        "wiki": "Les Oiseaux (film)"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on les brèves apparitions qu'Hitchcock faisait dans ses propres films ?",
+      "choix": ["Des caméos", "Des inserts", "Des contrechamps", "Des fondus"],
+      "fiche": {
+        "titre": "Les caméos d'Hitchcock",
+        "texte": "Un caméo est l'apparition fugace d'une personnalité dans un film, souvent sans dialogue. Alfred Hitchcock en a fait sa signature : on l'aperçoit furtivement dans la plupart de ses films, en passant, en montant dans un bus ou en promenant ses chiens. Dans « Lifeboat » (1944), qui se déroule entièrement sur un canot de sauvetage, il apparaît sur une publicité pour un régime amaigrissant imprimée dans un journal. Pour ne pas distraire le public, il prit l'habitude d'apparaître dès les premières minutes.",
+        "wiki": "Caméo"
+      }
+    },
+    {
+      "q": "Quelle actrice, future princesse de Monaco, joue aux côtés de James Stewart dans « Fenêtre sur cour » ?",
+      "choix": ["Grace Kelly", "Tippi Hedren", "Kim Novak", "Ingrid Bergman"],
+      "fiche": {
+        "titre": "Grace Kelly",
+        "texte": "Grace Kelly (1929-1982) est une actrice américaine qui fut l'une des blondes favorites d'Alfred Hitchcock. Elle tourne pour lui trois films : « Le crime était presque parfait » (1954), « Fenêtre sur cour » (1954), où elle incarne la fiancée d'un photographe immobilisé qui épie ses voisins, et « La Main au collet » (1955), tourné sur la Côte d'Azur. Oscarisée en 1955 pour « Une fille de la province », elle met fin à sa carrière en épousant en 1956 le prince Rainier III de Monaco.",
+        "wiki": "Grace Kelly"
+      }
+    },
+    {
+      "q": "Quel acteur est pourchassé par un avion dans un champ de maïs dans « La Mort aux trousses » (1959) ?",
+      "choix": ["Cary Grant", "James Stewart", "Gregory Peck", "Gary Cooper"],
+      "fiche": {
+        "titre": "La Mort aux trousses",
+        "texte": "« La Mort aux trousses » est un film d'espionnage d'Alfred Hitchcock sorti en 1959. Cary Grant y incarne Roger Thornhill, un publicitaire new-yorkais pris par erreur pour un agent secret, qui doit fuir à travers les États-Unis. La scène où il est attaqué par un avion d'épandage au milieu des champs déserts compte parmi les plus célèbres du cinéma. Le film culmine avec une poursuite sur les visages géants des présidents sculptés du mont Rushmore, aux côtés d'Eva Marie Saint.",
+        "wiki": "La Mort aux trousses"
+      }
+    },
+    {
+      "q": "Avec quel cinéaste français Hitchcock a-t-il réalisé un célèbre livre d'entretiens publié en 1966 ?",
+      "choix": ["François Truffaut", "Jean-Luc Godard", "Jean-Pierre Melville", "Louis Malle"],
+      "fiche": {
+        "titre": "Hitchcock/Truffaut",
+        "texte": "En 1962, François Truffaut, critique devenu réalisateur des « Quatre Cents Coups », obtient d'Alfred Hitchcock une série d'entretiens enregistrés pendant une semaine dans les studios Universal, avec l'aide de l'interprète Helen Scott. Le cinéaste anglais y passe en revue toute sa carrière, film par film. Publié en 1966 sous le titre « Le Cinéma selon Alfred Hitchcock », l'ouvrage a contribué à faire reconnaître Hitchcock comme un auteur à part entière. Il reste une référence pour les cinéphiles et les étudiants en cinéma.",
+        "wiki": "François Truffaut"
+      }
+    },
+    {
+      "q": "Comment Hitchcock appelait-il le prétexte qui lance l'intrigue mais n'a en lui-même aucune importance ?",
+      "choix": ["Le MacGuffin", "Le cliffhanger", "Le fusil de Tchekhov", "Le deus ex machina"],
+      "fiche": {
+        "titre": "MacGuffin",
+        "texte": "Le MacGuffin est un élément de scénario qui motive les personnages et fait avancer l'intrigue, mais dont la nature précise importe peu au spectateur. Le terme a été popularisé par Alfred Hitchcock, qui l'expliquait par une histoire absurde de deux voyageurs dans un train écossais. Il peut s'agir de documents secrets, de plans militaires ou d'une substance mystérieuse, comme l'uranium caché dans des bouteilles de vin dans « Les Enchaînés » (1946). Le procédé est depuis largement repris dans les films d'aventure.",
+        "wiki": "MacGuffin"
+      }
+    },
+    {
+      "q": "Quel film, le premier tourné par Hitchcock à Hollywood, remporte l'Oscar du meilleur film en 1941 ?",
+      "choix": ["Rebecca", "Soupçons", "L'Ombre d'un doute", "Correspondant 17"],
+      "fiche": {
+        "titre": "Rebecca",
+        "texte": "« Rebecca » est le premier film américain d'Alfred Hitchcock, sorti en 1940 et produit par David O. Selznick. Adapté du roman de Daphne du Maurier, il raconte l'histoire d'une jeune mariée hantée par le souvenir de la première épouse de son mari, dans le manoir de Manderley, sous le regard inquiétant de la gouvernante Mrs Danvers. Avec Laurence Olivier et Joan Fontaine, il remporte l'Oscar du meilleur film, attribué au producteur. Hitchcock, lui, n'a jamais reçu l'Oscar du meilleur réalisateur.",
+        "wiki": "Rebecca (film, 1940)"
+      }
+    },
+    {
+      "q": "Quel film de 1948 donne l'illusion d'avoir été tourné en un seul plan continu ?",
+      "choix": ["La Corde", "L'Inconnu du Nord-Express", "Les 39 Marches", "Le crime était presque parfait"],
+      "fiche": {
+        "titre": "La Corde",
+        "texte": "« La Corde » est un film d'Alfred Hitchcock sorti en 1948, son premier en couleur. Deux jeunes hommes y étranglent un camarade pour prouver leur supériorité intellectuelle, cachent le corps dans un coffre et organisent une réception autour de celui-ci, en présence de leur ancien professeur joué par James Stewart. Le film est composé de longs plans-séquences d'une dizaine de minutes, la durée d'une bobine, dont les raccords sont dissimulés, par exemple derrière le dos d'un personnage, pour donner l'impression d'une action filmée en continu.",
+        "wiki": "Plan-séquence"
+      }
+    }
+  ]
+}

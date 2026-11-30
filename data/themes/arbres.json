@@ -1,0 +1,99 @@
+{
+  "id": "arbres",
+  "titre": "Les arbres de nos forêts",
+  "categorie": "Nature",
+  "emoji": "🌳",
+  "accroche": "Chênes, hêtres et conifères : promenez-vous dans les sous-bois et apprenez à reconnaître leurs habitants.",
+  "questions": [
+    {
+      "q": "Quel arbre produit des glands ?",
+      "choix": ["Le chêne", "Le hêtre", "Le châtaignier", "Le noisetier"],
+      "fiche": {
+        "titre": "Le chêne",
+        "texte": "Le chêne est un arbre du genre Quercus, dont le fruit est le gland, logé dans une petite cupule. En France, les deux espèces les plus répandues sont le chêne pédonculé et le chêne sessile, ou rouvre, qui forment de grandes futaies. Robuste et dense, son bois est utilisé depuis des siècles en charpente, en menuiserie, pour la construction navale et pour la fabrication des tonneaux. Arbre très longévif, il est depuis l'Antiquité un symbole de force et de sagesse, associé à Zeus chez les Grecs et aux druides chez les Gaulois.",
+        "wiki": "Chêne"
+      }
+    },
+    {
+      "q": "Quel arbre se reconnaît à son écorce blanche qui se détache en fines bandes ?",
+      "choix": ["Le bouleau", "Le hêtre", "Le frêne", "L'aulne"],
+      "fiche": {
+        "titre": "Le bouleau",
+        "texte": "Le bouleau est un arbre élancé reconnaissable à son écorce blanche, qui se détache en fines bandes semblables à du papier. Cette couleur est due à la bétuline, une substance qui reflète la lumière. Essence pionnière, il colonise rapidement les terrains dégagés, les landes et les coupes forestières, et supporte très bien le froid : il est l'un des arbres emblématiques des forêts du nord de l'Europe. Son écorce servait autrefois de support d'écriture ou à fabriquer des canots, et sa sève est récoltée au printemps.",
+        "wiki": "Bouleau"
+      }
+    },
+    {
+      "q": "Quel conifère a été massivement planté au XIXe siècle dans la forêt des Landes ?",
+      "choix": ["Le pin maritime", "Le pin sylvestre", "L'épicéa", "Le pin parasol"],
+      "fiche": {
+        "titre": "Le pin maritime",
+        "texte": "Le pin maritime est un conifère du bassin méditerranéen occidental et de la façade atlantique, adapté aux sols sableux et pauvres. Il forme l'essentiel de la forêt des Landes de Gascogne, l'un des plus grands massifs forestiers artificiels d'Europe occidentale. Ces plantations ont été généralisées après une loi de 1857 imposant l'assainissement et la mise en culture des landes marécageuses. Le pin maritime fut longtemps exploité pour sa résine, récoltée par les gemmeurs, avant de l'être surtout pour son bois et la papeterie.",
+        "wiki": "Pin maritime"
+      }
+    },
+    {
+      "q": "Quel arbre forestier produit de petits fruits triangulaires appelés faînes ?",
+      "choix": ["Le hêtre", "Le charme", "Le frêne", "L'érable"],
+      "fiche": {
+        "titre": "Le hêtre commun",
+        "texte": "Le hêtre commun est un grand arbre des forêts tempérées d'Europe, dont les fruits, les faînes, sont de petites noix triangulaires réunies par deux dans une cupule hérissée. Il se reconnaît à son écorce lisse et grise, même chez les vieux sujets, et à ses feuilles ovales au bord ondulé et cilié. Il affectionne les climats humides et forme de belles hêtraies, en plaine comme en montagne. Son bois clair et homogène est très utilisé en ameublement, notamment pour les chaises, ainsi que pour le chauffage.",
+        "wiki": "Hêtre commun"
+      }
+    },
+    {
+      "q": "Quel conifère de nos montagnes perd ses aiguilles en hiver ?",
+      "choix": ["Le mélèze", "Le sapin", "L'épicéa", "Le pin cembro"],
+      "fiche": {
+        "titre": "Le mélèze",
+        "texte": "Le mélèze d'Europe est un conifère des Alpes et des montagnes d'Europe centrale qui a la particularité de perdre ses aiguilles chaque hiver : son feuillage est dit caduc. Ses aiguilles tendres, groupées en bouquets, prennent à l'automne une couleur jaune doré qui illumine les versants. Très résistant au froid, il peut monter jusqu'à la limite supérieure de la forêt. Son bois rougeâtre, riche en résine et très durable, est apprécié pour les charpentes, les bardeaux et les aménagements extérieurs.",
+        "wiki": "Mélèze"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on la méthode qui permet de dater le bois grâce aux cernes de croissance des arbres ?",
+      "choix": ["La dendrochronologie", "La palynologie", "La pédologie", "La sylviculture"],
+      "fiche": {
+        "titre": "La dendrochronologie",
+        "texte": "La dendrochronologie est la méthode de datation fondée sur l'étude des cernes de croissance des arbres. Sous les climats tempérés, un arbre forme en principe un cerne par an, composé d'un bois clair de printemps et d'un bois plus sombre d'été ; sa largeur varie selon le climat de l'année. En comparant ces séquences, les chercheurs construisent des chronologies de référence remontant à plusieurs millénaires. Mise au point au début du XXe siècle par l'astronome américain Andrew Ellicott Douglass, elle sert à dater des charpentes, des œuvres d'art ou des sites archéologiques.",
+        "wiki": "Dendrochronologie"
+      }
+    },
+    {
+      "q": "Quel conifère, toxique dans presque toutes ses parties, peut vivre plus de mille ans ?",
+      "choix": ["L'if", "Le cèdre", "Le genévrier", "Le cyprès"],
+      "fiche": {
+        "titre": "L'if commun",
+        "texte": "L'if commun est un conifère à croissance très lente, aux aiguilles plates vert sombre, capable de vivre plus de mille ans. Presque toutes ses parties, aiguilles, bois et graines, contiennent des alcaloïdes toxiques, les taxines, à l'exception de la chair rouge qui entoure la graine, appelée arille. Souvent planté dans les cimetières, il est associé à l'éternité ; certains ifs des cimetières normands sont réputés millénaires. Son bois souple et résistant servait à fabriquer les grands arcs du Moyen Âge.",
+        "wiki": "If commun"
+      }
+    },
+    {
+      "q": "Chez quel conifère les cônes sont-ils dressés sur les branches et se désagrègent-ils sans tomber entiers ?",
+      "choix": ["Le sapin", "L'épicéa", "Le pin sylvestre", "Le douglas"],
+      "fiche": {
+        "titre": "Le sapin",
+        "texte": "Le sapin est un conifère du genre Abies, dont l'espèce principale en France est le sapin pectiné, très présent dans les Vosges, le Jura et les Pyrénées. Ses cônes, dressés vers le ciel sur les branches hautes, se désagrègent écaille par écaille sur l'arbre et ne laissent qu'un axe central : on ne trouve donc jamais de « pommes » de sapin entières au sol. Ses aiguilles plates, souples et non piquantes, portent deux bandes blanches en dessous. L'épicéa, souvent confondu avec lui, a au contraire des cônes pendants qui tombent entiers.",
+        "wiki": "Sapin"
+      }
+    },
+    {
+      "q": "Quelle forêt de l'Allier est célèbre pour ses chênes plantés à l'initiative de Colbert ?",
+      "choix": ["La forêt de Tronçais", "La forêt de Fontainebleau", "La forêt de Compiègne", "La forêt de Paimpont"],
+      "fiche": {
+        "titre": "La forêt de Tronçais",
+        "texte": "La forêt de Tronçais est une forêt domaniale de plus de 10 000 hectares située dans l'Allier, au cœur du Bourbonnais. Elle est réputée pour être l'une des plus belles chênaies d'Europe, composée surtout de chênes sessiles. Très dégradée au XVIIe siècle, elle fut restaurée à l'initiative de Colbert, qui voulait assurer à la marine royale un approvisionnement en bois de qualité pour la construction des navires. Certains de ses vieux chênes, plusieurs fois centenaires, portent des noms. Son bois est aujourd'hui très recherché pour la fabrication des tonneaux.",
+        "wiki": "Forêt de Tronçais"
+      }
+    },
+    {
+      "q": "Quelle maladie due à un champignon a décimé les ormes d'Europe au XXe siècle ?",
+      "choix": ["La graphiose", "La chalarose", "L'oïdium", "Le chancre coloré"],
+      "fiche": {
+        "titre": "La graphiose de l'orme",
+        "texte": "La graphiose de l'orme est une maladie causée par des champignons microscopiques du genre Ophiostoma, transportés d'arbre en arbre par de petits coléoptères, les scolytes. Le champignon obstrue les vaisseaux qui conduisent la sève, provoquant le flétrissement puis la mort de l'arbre. Identifiée aux Pays-Bas après la Première Guerre mondiale, d'où son nom anglais de « maladie hollandaise de l'orme », elle a connu une seconde vague bien plus virulente à partir des années 1960-1970. Elle a fait disparaître la grande majorité des ormes adultes d'Europe.",
+        "wiki": "Graphiose de l'orme"
+      }
+    }
+  ]
+}

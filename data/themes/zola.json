@@ -1,0 +1,99 @@
+{
+  "id": "zola",
+  "titre": "Émile Zola",
+  "categorie": "Littérature",
+  "emoji": "✒️",
+  "accroche": "Mines du Nord, grands magasins et affaire Dreyfus : suivez le père du naturalisme dans son combat pour la vérité.",
+  "questions": [
+    {
+      "q": "Comment s'intitule le cycle de vingt romans écrit par Émile Zola ?",
+      "choix": ["Les Rougon-Macquart", "La Comédie humaine", "Les Thibault", "Les Hommes de bonne volonté"],
+      "fiche": {
+        "titre": "Les Rougon-Macquart",
+        "texte": "Les Rougon-Macquart est un cycle de vingt romans publiés par Émile Zola entre 1871 et 1893. Sous-titré « Histoire naturelle et sociale d'une famille sous le Second Empire », il suit cinq générations de descendants d'Adélaïde Fouque, dite tante Dide, à travers deux branches : les Rougon, issus de son mariage, et les Macquart, nés de sa liaison avec un contrebandier. Zola veut y montrer le poids de l'hérédité et du milieu sur les destins individuels, des paysans aux financiers.",
+        "wiki": "Les Rougon-Macquart"
+      }
+    },
+    {
+      "q": "Quel roman de Zola raconte une grève de mineurs dans le nord de la France ?",
+      "choix": ["Germinal", "La Terre", "La Bête humaine", "Le Ventre de Paris"],
+      "fiche": {
+        "titre": "Germinal",
+        "texte": "Germinal est le treizième roman des Rougon-Macquart, publié en 1885. Il suit Étienne Lantier, jeune ouvrier sans travail qui se fait embaucher à la mine du Voreux, dans le bassin houiller du Nord, près de la ville imaginaire de Montsou. Révolté par la misère des mineurs, il prend la tête d'une grève longue et violente, durement réprimée. Pour se documenter, Zola s'est rendu à Anzin en 1884 et est descendu dans un puits. Lors de ses obsèques, une délégation de mineurs scanda « Germinal ! ».",
+        "wiki": "Germinal (roman)"
+      }
+    },
+    {
+      "q": "Sous quel titre Zola publie-t-il en 1898 sa lettre ouverte pour défendre le capitaine Dreyfus ?",
+      "choix": ["« J'accuse… ! »", "« Je proteste… ! »", "« J'en appelle… ! »", "« Je dénonce… ! »"],
+      "fiche": {
+        "titre": "« J'accuse… ! »",
+        "texte": "« J'accuse… ! » est une lettre ouverte au président de la République Félix Faure, publiée par Émile Zola le 13 janvier 1898 à la une du quotidien L'Aurore. L'écrivain y dénonce l'injustice faite au capitaine Alfred Dreyfus, condamné à tort pour espionnage, et accuse nommément plusieurs officiers d'avoir couvert le véritable coupable, Esterhazy. Le titre aurait été trouvé par Georges Clemenceau, alors éditorialiste du journal. Condamné pour diffamation, Zola s'exile en Angleterre pendant près d'un an.",
+        "wiki": "Affaire Dreyfus"
+      }
+    },
+    {
+      "q": "De quel mouvement littéraire Émile Zola est-il le chef de file ?",
+      "choix": ["Le naturalisme", "Le symbolisme", "Le romantisme", "Le Parnasse"],
+      "fiche": {
+        "titre": "Le naturalisme",
+        "texte": "Le naturalisme est un mouvement littéraire de la fin du XIXe siècle dont Émile Zola est le théoricien et le chef de file. Prolongeant le réalisme de Balzac et de Flaubert, il entend appliquer à la littérature la méthode des sciences expérimentales, en observant l'influence de l'hérédité et du milieu sur les personnages. Zola en expose les principes dans « Le Roman expérimental » en 1880. La même année paraît « Les Soirées de Médan », recueil collectif de nouvelles auquel participent notamment Maupassant et Huysmans.",
+        "wiki": "Naturalisme (littérature)"
+      }
+    },
+    {
+      "q": "Quel roman de Zola a pour cadre un grand magasin parisien ?",
+      "choix": ["Au Bonheur des Dames", "Le Ventre de Paris", "La Curée", "L'Argent"],
+      "fiche": {
+        "titre": "Au Bonheur des Dames",
+        "texte": "Au Bonheur des Dames est le onzième roman des Rougon-Macquart, publié en 1883. Il raconte l'essor d'un grand magasin parisien dirigé par l'ambitieux Octave Mouret, qui ruine peu à peu les petits commerçants du quartier, et son histoire d'amour avec Denise Baudu, une jeune vendeuse venue de province. Zola s'est longuement documenté au Bon Marché et dans d'autres magasins de nouveautés. Le roman décrit avec précision les nouvelles méthodes commerciales : prix fixes, soldes, publicité et vente par correspondance.",
+        "wiki": "Au Bonheur des Dames"
+      }
+    },
+    {
+      "q": "Dans L'Assommoir, quel fléau entraîne la déchéance de la blanchisseuse Gervaise ?",
+      "choix": ["L'alcoolisme", "Le jeu", "La morphine", "La tuberculose"],
+      "fiche": {
+        "titre": "L'Assommoir",
+        "texte": "L'Assommoir, septième roman des Rougon-Macquart publié en 1877, dépeint les ravages de l'alcoolisme dans le monde ouvrier parisien. Gervaise Macquart, blanchisseuse courageuse, réalise son rêve d'ouvrir sa propre boutique dans le quartier de la Goutte-d'Or. Mais après une chute d'un toit, son mari Coupeau, ouvrier couvreur, sombre dans la boisson et l'entraîne dans sa déchéance. Écrit dans la langue populaire des faubourgs, le roman fait scandale mais assure à Zola un immense succès.",
+        "wiki": "L'Assommoir"
+      }
+    },
+    {
+      "q": "Quel peintre, ami d'enfance de Zola à Aix-en-Provence, se serait reconnu dans le héros de L'Œuvre ?",
+      "choix": ["Paul Cézanne", "Édouard Manet", "Claude Monet", "Paul Gauguin"],
+      "fiche": {
+        "titre": "Paul Cézanne",
+        "texte": "Paul Cézanne rencontre Émile Zola au collège Bourbon d'Aix-en-Provence au début des années 1850, et les deux jeunes gens nouent une amitié profonde. Installé à Paris, Zola encourage le peintre à le rejoindre et défend avec ardeur la peinture nouvelle. En 1886, il publie « L'Œuvre », dont le héros, Claude Lantier, est un peintre de génie qui échoue à achever son chef-d'œuvre et se suicide. Cézanne s'y serait reconnu, et le roman passe pour avoir provoqué la fin de leur amitié.",
+        "wiki": "Paul Cézanne"
+      }
+    },
+    {
+      "q": "Dans quelle ville Émile Zola est-il né en 1840 ?",
+      "choix": ["Paris", "Aix-en-Provence", "Marseille", "Venise"],
+      "fiche": {
+        "titre": "Naissance et jeunesse de Zola",
+        "texte": "Émile Zola naît à Paris le 2 avril 1840. Son père, François Zola, ingénieur d'origine vénitienne, s'installe peu après avec sa famille à Aix-en-Provence pour y construire un barrage et un canal destinés à alimenter la ville en eau. Sa mort prématurée en 1847 plonge la famille dans la gêne. Après une enfance provençale, le jeune Émile regagne Paris en 1858, échoue au baccalauréat et travaille à la librairie Hachette avant de vivre de sa plume.",
+        "wiki": "Émile Zola"
+      }
+    },
+    {
+      "q": "Dans quelles circonstances Émile Zola meurt-il en 1902 ?",
+      "choix": ["Asphyxié dans sa chambre", "Tué lors d'un duel", "Emporté par le choléra", "Renversé par un fiacre"],
+      "fiche": {
+        "titre": "Mort d'Émile Zola",
+        "texte": "Émile Zola meurt dans la nuit du 28 au 29 septembre 1902 à son domicile parisien de la rue de Bruxelles, asphyxié par les émanations d'une cheminée obstruée. Son épouse Alexandrine survit de justesse. L'enquête conclut à un accident, mais l'hypothèse d'un assassinat a souvent été avancée : un ramoneur antidreyfusard aurait avoué, des années plus tard, avoir bouché le conduit. Ses obsèques rassemblent une foule immense, et ses cendres sont transférées au Panthéon en 1908.",
+        "wiki": "Émile Zola"
+      }
+    },
+    {
+      "q": "Comment s'appelle la ville imaginaire, inspirée d'Aix, berceau de la famille des Rougon-Macquart ?",
+      "choix": ["Plassans", "Montsou", "Yonville", "Verrières"],
+      "fiche": {
+        "titre": "Plassans",
+        "texte": "Plassans est la ville provençale imaginaire où naît la famille des Rougon-Macquart, inspirée d'Aix-en-Provence où Zola a passé sa jeunesse. Elle sert de cadre au premier roman du cycle, « La Fortune des Rougon », paru en 1871, qui raconte le coup d'État du 2 décembre 1851 vu depuis la province et l'ascension de Pierre et Félicité Rougon. On la retrouve notamment dans « La Conquête de Plassans » et dans le dernier volume du cycle, « Le Docteur Pascal ».",
+        "wiki": "La Fortune des Rougon"
+      }
+    }
+  ]
+}

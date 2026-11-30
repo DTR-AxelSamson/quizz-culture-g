@@ -1,0 +1,99 @@
+{
+  "id": "constellations",
+  "titre": "Les étoiles et les constellations",
+  "categorie": "Sciences",
+  "emoji": "✨",
+  "accroche": "Levez les yeux : chasseurs, ourses et reines mythiques vous attendent dans le ciel nocturne.",
+  "questions": [
+    {
+      "q": "Quelle étoile indique approximativement la direction du nord ?",
+      "choix": ["L'étoile Polaire", "Sirius", "Véga", "Bételgeuse"],
+      "fiche": {
+        "titre": "L'étoile Polaire",
+        "texte": "L'étoile Polaire, ou Polaris, est l'étoile la plus brillante de la constellation de la Petite Ourse, dont elle marque l'extrémité de la queue. Située presque dans l'axe de rotation de la Terre, elle semble immobile alors que le reste du ciel tourne autour d'elle au fil de la nuit. Elle indique ainsi le nord à moins d'un degré près, ce qui en a fait un repère précieux pour les navigateurs. Sa hauteur au-dessus de l'horizon correspond à peu près à la latitude de l'observateur.",
+        "wiki": "Étoile polaire"
+      }
+    },
+    {
+      "q": "Quelle constellation contient les sept étoiles surnommées « la Casserole » ou « le Grand Chariot » ?",
+      "choix": ["La Grande Ourse", "La Petite Ourse", "Orion", "Cassiopée"],
+      "fiche": {
+        "titre": "La Grande Ourse",
+        "texte": "La Grande Ourse est une vaste constellation de l'hémisphère Nord, visible toute l'année depuis la France. Sept de ses étoiles forment un astérisme célèbre, surnommé « la Casserole » ou « le Grand Chariot », dont le manche correspond à la queue de l'ourse. En prolongeant d'environ cinq fois le segment formé par les deux étoiles du bord de la casserole, on retrouve l'étoile Polaire. Dans la mythologie grecque, elle représente la nymphe Callisto, changée en ourse puis placée dans le ciel par Zeus.",
+        "wiki": "Grande Ourse"
+      }
+    },
+    {
+      "q": "Quelle constellation, appelée « le Chasseur », contient les étoiles Bételgeuse et Rigel ?",
+      "choix": ["Orion", "Persée", "Hercule", "Le Bouvier"],
+      "fiche": {
+        "titre": "Orion",
+        "texte": "Orion est l'une des constellations les plus reconnaissables du ciel, visible en hiver depuis l'hémisphère Nord. Elle porte le nom d'un chasseur géant de la mythologie grecque. Ses deux étoiles les plus brillantes sont Bételgeuse, une supergéante rouge qui marque l'épaule du chasseur, et Rigel, une supergéante bleue placée à son pied. Au centre, trois étoiles alignées, Alnitak, Alnilam et Mintaka, forment la « ceinture d'Orion », sous laquelle se trouve la grande nébuleuse d'Orion.",
+        "wiki": "Orion (constellation)"
+      }
+    },
+    {
+      "q": "Quelle est l'étoile la plus brillante du ciel nocturne ?",
+      "choix": ["Sirius", "Véga", "Bételgeuse", "L'étoile Polaire"],
+      "fiche": {
+        "titre": "Sirius",
+        "texte": "Sirius est l'étoile la plus brillante du ciel nocturne, visible depuis presque toute la Terre. Elle appartient à la constellation du Grand Chien, d'où son surnom d'« étoile du Chien », et se trouve à environ 8,6 années-lumière de la Terre. Il s'agit en réalité d'une étoile double : Sirius A est accompagnée d'une naine blanche, Sirius B. Dans l'Égypte ancienne, son lever à l'aube, peu avant la crue du Nil, servait de repère au calendrier.",
+        "wiki": "Sirius"
+      }
+    },
+    {
+      "q": "Quelle constellation dessine un grand « W » dans le ciel du Nord ?",
+      "choix": ["Cassiopée", "Andromède", "Céphée", "Le Cygne"],
+      "fiche": {
+        "titre": "Cassiopée",
+        "texte": "Cassiopée est une constellation de l'hémisphère Nord, facilement reconnaissable à ses cinq étoiles principales qui dessinent un « W » ou un « M » selon l'heure et la saison. Proche de l'étoile Polaire, elle est visible toute l'année depuis la France. Elle doit son nom à Cassiopée, reine d'Éthiopie de la mythologie grecque, épouse de Céphée et mère d'Andromède, punie pour avoir vanté sa beauté. Elle abrite aussi Cassiopée A, l'une des sources de rayonnement radio les plus intenses du ciel.",
+        "wiki": "Cassiopée (constellation)"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on l'explosion gigantesque qui marque la mort de certaines étoiles massives ?",
+      "choix": ["Une supernova", "Une nova", "Un pulsar", "Un quasar"],
+      "fiche": {
+        "titre": "Supernova",
+        "texte": "Une supernova est l'explosion extrêmement lumineuse qui marque la fin de vie de certaines étoiles, notamment les étoiles très massives dont le cœur s'effondre. Pendant quelques semaines, elle peut briller autant que toute une galaxie. L'explosion disperse dans l'espace les éléments chimiques fabriqués par l'étoile, qui entreront dans la composition de nouvelles étoiles et planètes. Il en reste souvent une étoile à neutrons ou un trou noir. La nébuleuse du Crabe est le vestige d'une supernova observée par des astronomes chinois en 1054.",
+        "wiki": "Supernova"
+      }
+    },
+    {
+      "q": "Combien de constellations l'Union astronomique internationale reconnaît-elle officiellement ?",
+      "choix": ["88", "12", "48", "100"],
+      "fiche": {
+        "titre": "Les constellations officielles",
+        "texte": "L'Union astronomique internationale reconnaît officiellement 88 constellations, dont la liste a été adoptée en 1922. Leurs limites précises ont été fixées en 1930 à partir des travaux de l'astronome belge Eugène Delporte, de sorte que chaque point du ciel appartient à une seule constellation. Une partie d'entre elles vient de l'Antiquité gréco-romaine, tandis que d'autres, surtout dans le ciel austral, ont été créées par les astronomes et navigateurs de l'époque moderne. Les étoiles d'une même constellation sont souvent très éloignées les unes des autres.",
+        "wiki": "Constellation"
+      }
+    },
+    {
+      "q": "Quelle étoile est la plus proche du Soleil ?",
+      "choix": ["Proxima du Centaure", "Sirius", "Véga", "Altaïr"],
+      "fiche": {
+        "titre": "Proxima du Centaure",
+        "texte": "Proxima du Centaure, ou Proxima Centauri, est l'étoile la plus proche du Soleil, à environ 4,2 années-lumière. Cette petite naine rouge, invisible à l'œil nu, a été découverte en 1915 par l'astronome écossais Robert Innes depuis l'Afrique du Sud. Elle fait partie du système d'Alpha du Centaure, situé dans le ciel austral. En 2016, des astronomes ont annoncé la découverte d'une exoplanète en orbite autour d'elle, Proxima b, située dans la zone où de l'eau liquide pourrait exister.",
+        "wiki": "Proxima Centauri"
+      }
+    },
+    {
+      "q": "Quel amas d'étoiles du Taureau est surnommé « les Sept Sœurs » ?",
+      "choix": ["Les Pléiades", "Les Hyades", "L'amas de la Ruche", "Oméga du Centaure"],
+      "fiche": {
+        "titre": "Les Pléiades",
+        "texte": "Les Pléiades sont un amas ouvert d'étoiles jeunes et bleutées situé dans la constellation du Taureau, à environ 440 années-lumière. À l'œil nu, on y distingue six ou sept étoiles, d'où le surnom de « Sept Sœurs », en référence aux sept filles d'Atlas et de Pléioné de la mythologie grecque. L'amas compte en réalité plus d'un millier d'étoiles. Connu de très nombreuses civilisations, il porte au Japon le nom de Subaru, repris par le constructeur automobile dans son logo.",
+        "wiki": "Pléiades (astronomie)"
+      }
+    },
+    {
+      "q": "Quel astronome français, grand chasseur de comètes, a dressé au XVIIIe siècle un célèbre catalogue de nébuleuses et d'amas ?",
+      "choix": ["Charles Messier", "Jean-Dominique Cassini", "Joseph-Jérôme Lalande", "Joseph-Nicolas Delisle"],
+      "fiche": {
+        "titre": "Charles Messier",
+        "texte": "Charles Messier est un astronome français du XVIIIe siècle, grand chasseur de comètes. Pour ne plus confondre celles-ci avec des taches floues fixes du ciel, il dresse un catalogue de nébuleuses et d'amas d'étoiles, dont la première version paraît en 1774. Ces objets sont encore désignés par la lettre M suivie de leur numéro : M1 est la nébuleuse du Crabe et M31 la galaxie d'Andromède. Complété au XXe siècle, le catalogue de Messier compte aujourd'hui 110 objets, très prisés des astronomes amateurs.",
+        "wiki": "Charles Messier"
+      }
+    }
+  ]
+}

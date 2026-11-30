@@ -1,0 +1,99 @@
+{
+  "id": "azteques",
+  "titre": "Les Aztèques",
+  "categorie": "Histoire",
+  "emoji": "🪶",
+  "accroche": "Cité lacustre, dieux exigeants et conquistadors : plongez au cœur de l'empire qui dominait le Mexique ancien.",
+  "questions": [
+    {
+      "q": "Dans quel pays actuel s'étendait l'Empire aztèque ?",
+      "choix": ["Le Mexique", "Le Pérou", "La Colombie", "Le Chili"],
+      "fiche": {
+        "titre": "Aztèques",
+        "texte": "Les Aztèques, qui se nommaient eux-mêmes Mexicas, sont un peuple amérindien qui domina le centre de l'actuel Mexique du XIVe au début du XVIe siècle. Venus selon leurs traditions d'une terre mythique appelée Aztlan, ils s'installent dans la vallée de Mexico et fondent leur capitale sur un îlot du lac Texcoco. Alliés à deux autres cités au sein de la Triple Alliance, ils bâtissent un vaste empire tributaire. Leur civilisation, riche en temples-pyramides, s'effondre avec la conquête espagnole.",
+        "wiki": "Aztèques"
+      }
+    },
+    {
+      "q": "Quelle était la capitale des Aztèques, sur les ruines de laquelle est bâtie Mexico ?",
+      "choix": ["Tenochtitlan", "Cuzco", "Teotihuacan", "Chichén Itzá"],
+      "fiche": {
+        "titre": "Tenochtitlan",
+        "texte": "Tenochtitlan est la capitale de l'Empire aztèque, fondée vers 1325 sur un îlot marécageux du lac Texcoco. Reliée à la terre ferme par de grandes chaussées et sillonnée de canaux, elle devient l'une des plus grandes villes du monde de son époque, peuplée de plusieurs centaines de milliers d'habitants selon certaines estimations. Son centre cérémoniel était dominé par le Templo Mayor, grande pyramide surmontée de deux sanctuaires. Détruite lors de la conquête espagnole, elle a laissé place à Mexico.",
+        "wiki": "Tenochtitlan"
+      }
+    },
+    {
+      "q": "Quel conquistador espagnol a provoqué la chute de l'Empire aztèque ?",
+      "choix": ["Hernán Cortés", "Francisco Pizarro", "Diego de Almagro", "Vasco Núñez de Balboa"],
+      "fiche": {
+        "titre": "Hernán Cortés",
+        "texte": "Hernán Cortés est un conquistador espagnol né en 1485 en Estrémadure. Parti de Cuba en 1519 avec quelques centaines d'hommes, il débarque sur la côte du golfe du Mexique, fonde Veracruz et marche vers l'intérieur des terres. S'appuyant sur des peuples hostiles aux Aztèques, notamment les Tlaxcaltèques, et aidé par son interprète indigène, la Malinche, il s'empare de Tenochtitlan en août 1521, après un long siège. Il gouverne ensuite la Nouvelle-Espagne avant de tomber en disgrâce et meurt en Espagne en 1547.",
+        "wiki": "Hernán Cortés"
+      }
+    },
+    {
+      "q": "Selon la légende, quel signe indiqua aux Aztèques l'endroit où fonder leur capitale ?",
+      "choix": ["Un aigle sur un cactus", "Un jaguar près d'une source", "Un colibri sur un arbre", "Un cerf dans une grotte"],
+      "fiche": {
+        "titre": "Légende de la fondation de Tenochtitlan",
+        "texte": "Selon la légende, le dieu tutélaire des Mexicas leur aurait ordonné de s'établir là où ils verraient un aigle perché sur un cactus, en train de dévorer un serpent. Après une longue migration, ils auraient aperçu ce signe sur un îlot du lac Texcoco, où ils fondèrent leur capitale. Cette scène est devenue l'emblème du pays : elle figure au centre des armoiries du Mexique et sur la bande blanche du drapeau mexicain.",
+        "wiki": "Armoiries du Mexique"
+      }
+    },
+    {
+      "q": "Quel empereur aztèque régnait lors de l'arrivée des Espagnols en 1519 ?",
+      "choix": ["Moctezuma II", "Cuauhtémoc", "Atahualpa", "Itzcóatl"],
+      "fiche": {
+        "titre": "Moctezuma II",
+        "texte": "Moctezuma II, ou Montezuma, est le souverain des Aztèques depuis 1502 lorsque les Espagnols débarquent au Mexique en 1519. Il accueille Cortés avec faste dans sa capitale en novembre 1519, mais il est bientôt retenu prisonnier par ses hôtes. Il meurt en juin 1520 dans des circonstances obscures : selon les Espagnols, il aurait été tué par des pierres lancées par son propre peuple, tandis que des sources indigènes accusent les conquistadors. Son cousin Cuauhtémoc sera le dernier empereur aztèque.",
+        "wiki": "Moctezuma II"
+      }
+    },
+    {
+      "q": "Quel dieu aztèque est représenté sous la forme d'un serpent à plumes ?",
+      "choix": ["Quetzalcoatl", "Tlaloc", "Tezcatlipoca", "Xipe Totec"],
+      "fiche": {
+        "titre": "Quetzalcoatl",
+        "texte": "Quetzalcoatl, dont le nom signifie « serpent à plumes », est l'une des divinités majeures de la Mésoamérique, vénérée bien avant les Aztèques, notamment à Teotihuacan. Dieu du vent, de la connaissance et des arts, il passait pour avoir donné le maïs aux hommes. Selon une tradition apparue après la conquête, Moctezuma aurait pris Cortés pour Quetzalcoatl revenu de l'Orient, mais cette interprétation est aujourd'hui largement contestée par les historiens. Les Mayas le vénéraient sous le nom de Kukulcán.",
+        "wiki": "Quetzalcoatl"
+      }
+    },
+    {
+      "q": "Quelles fèves servaient de monnaie aux Aztèques et permettaient de préparer une boisson prisée des élites ?",
+      "choix": ["Les fèves de cacao", "Les grains de café", "Les gousses de vanille", "Les haricots rouges"],
+      "fiche": {
+        "titre": "Cacao chez les Aztèques",
+        "texte": "Le cacao, fruit du cacaoyer, occupait une place essentielle dans la civilisation aztèque. Ses fèves, importées des régions chaudes de l'empire, servaient de monnaie d'échange sur les marchés et faisaient partie des tributs versés par les peuples soumis. Moulues et mêlées à de l'eau, du piment ou de la vanille, elles donnaient une boisson amère et épicée réservée aux nobles et aux guerriers. Rapporté en Espagne au XVIe siècle et adouci de sucre, le chocolat conquit ensuite toute l'Europe.",
+        "wiki": "Cacao"
+      }
+    },
+    {
+      "q": "Quelle langue parlaient les Aztèques ?",
+      "choix": ["Le nahuatl", "Le quechua", "Le guarani", "L'aymara"],
+      "fiche": {
+        "titre": "Nahuatl",
+        "texte": "Le nahuatl est la langue des Aztèques, qui servait de langue de communication dans une grande partie de la Mésoamérique au moment de la conquête espagnole. Elle était notée à l'aide de glyphes et de pictogrammes avant d'être transcrite en alphabet latin par les missionnaires au XVIe siècle. Plusieurs mots français en dérivent, par l'intermédiaire de l'espagnol, comme « chocolat », « tomate », « avocat » ou « coyote ». Le nahuatl est encore parlé aujourd'hui par plus d'un million et demi de personnes au Mexique.",
+        "wiki": "Nahuatl"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on la nuit de juin 1520 où les Espagnols fuient Tenochtitlan en subissant de lourdes pertes ?",
+      "choix": ["La Noche Triste", "La Noche Oscura", "La Noche de Sangre", "La Noche Negra"],
+      "fiche": {
+        "titre": "Noche Triste",
+        "texte": "La Noche Triste, ou « nuit triste », désigne la nuit du 30 juin au 1er juillet 1520, au cours de laquelle les conquistadors de Cortés, assiégés dans Tenochtitlan après la mort de Moctezuma, tentent de quitter la ville. Repérés alors qu'ils empruntent la chaussée de Tacuba, ils sont assaillis par les guerriers aztèques ; beaucoup se noient, alourdis par l'or qu'ils emportent. Les Espagnols et leurs alliés tlaxcaltèques y perdent une grande partie de leurs effectifs, avant de revenir assiéger la ville l'année suivante.",
+        "wiki": "Noche Triste"
+      }
+    },
+    {
+      "q": "Comment nomme-t-on les parcelles cultivées que les Aztèques aménageaient sur les eaux peu profondes des lacs ?",
+      "choix": ["Les chinampas", "Les calpullis", "Les teocallis", "Les tlachtlis"],
+      "fiche": {
+        "titre": "Chinampa",
+        "texte": "Les chinampas sont des parcelles agricoles artificielles aménagées sur les eaux peu profondes des lacs de la vallée de Mexico. Construites en entassant de la boue et des végétaux, retenus par des pieux et des saules, elles forment des îlots rectangulaires séparés par des canaux. Très fertiles, elles permettaient plusieurs récoltes par an de maïs, de haricots ou de courges, et nourrissaient la population de la capitale aztèque. On peut encore en voir à Xochimilco, au sud de Mexico.",
+        "wiki": "Chinampa"
+      }
+    }
+  ]
+}

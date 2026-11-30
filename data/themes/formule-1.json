@@ -1,0 +1,99 @@
+{
+  "id": "formule-1",
+  "titre": "La Formule 1",
+  "categorie": "Sport",
+  "emoji": "🏎️",
+  "accroche": "Des rues de Monaco au raidillon de l'Eau Rouge : prenez le volant pour un tour de piste dans l'histoire de la F1.",
+  "questions": [
+    {
+      "q": "Quelle écurie italienne a pour emblème un cheval cabré ?",
+      "choix": ["Ferrari", "Maserati", "Lamborghini", "Alfa Romeo"],
+      "fiche": {
+        "titre": "Scuderia Ferrari",
+        "texte": "La Scuderia Ferrari est l'écurie de course du constructeur italien Ferrari, fondée par Enzo Ferrari en 1929 et basée à Maranello, près de Modène. Elle est la seule écurie à avoir participé à toutes les saisons du championnat du monde de Formule 1 depuis sa création. Son emblème, le cheval cabré noir sur fond jaune, était peint sur l'avion de Francesco Baracca, as italien de la Première Guerre mondiale, dont la mère aurait suggéré à Enzo Ferrari de l'adopter. Ses voitures arborent traditionnellement la couleur rouge.",
+        "wiki": "Scuderia Ferrari"
+      }
+    },
+    {
+      "q": "Que signale le drapeau à damier noir et blanc agité sur la ligne d'arrivée ?",
+      "choix": ["La fin de la course", "Un danger sur la piste", "Une voiture de sécurité", "Une disqualification"],
+      "fiche": {
+        "titre": "Les drapeaux en Formule 1",
+        "texte": "En Formule 1, les commissaires communiquent avec les pilotes au moyen de drapeaux de couleur. Le drapeau à damier noir et blanc signale la fin de la course : il est d'abord présenté au vainqueur, puis à chacun des pilotes qui franchissent la ligne. Le drapeau jaune indique un danger et interdit les dépassements, le drapeau rouge interrompt la course, tandis que le drapeau bleu demande à un pilote attardé de laisser passer un concurrent plus rapide. Le drapeau noir signifie une disqualification.",
+        "wiki": "Formule 1"
+      }
+    },
+    {
+      "q": "Dans quelle principauté se dispute un célèbre Grand Prix tracé dans les rues ?",
+      "choix": ["Monaco", "Andorre", "Le Liechtenstein", "Saint-Marin"],
+      "fiche": {
+        "titre": "Grand Prix de Monaco",
+        "texte": "Le Grand Prix de Monaco est une course automobile disputée depuis 1929 sur un circuit urbain tracé dans les rues de la principauté. Inscrit au championnat du monde de Formule 1 dès sa première saison, en 1950, il est réputé pour ses rues étroites, ses rails de sécurité omniprésents et ses passages mythiques comme le virage de la Rascasse, l'épingle du Fairmont ou le tunnel. Les dépassements y sont extrêmement difficiles. Il forme avec les 24 Heures du Mans et les 500 miles d'Indianapolis la « triple couronne » du sport automobile.",
+        "wiki": "Grand Prix automobile de Monaco"
+      }
+    },
+    {
+      "q": "Quel pilote allemand a été sacré sept fois champion du monde de Formule 1 ?",
+      "choix": ["Michael Schumacher", "Sebastian Vettel", "Nico Rosberg", "Ralf Schumacher"],
+      "fiche": {
+        "titre": "Michael Schumacher",
+        "texte": "Michael Schumacher est un pilote automobile allemand né en 1969. Il remporte sept titres de champion du monde de Formule 1 : deux avec Benetton en 1994 et 1995, puis cinq consécutifs avec Ferrari de 2000 à 2004. Il bat de nombreux records, dont celui du nombre de titres, égalé par Lewis Hamilton en 2020, et totalise 91 victoires en Grand Prix. Retraité une première fois en 2006, il revient chez Mercedes avant d'arrêter définitivement en 2012. Il est grièvement blessé lors d'un accident de ski en décembre 2013.",
+        "wiki": "Michael Schumacher"
+      }
+    },
+    {
+      "q": "Quel pilote français, surnommé « le Professeur », a été quatre fois champion du monde ?",
+      "choix": ["Alain Prost", "Jean Alesi", "Jacques Laffite", "René Arnoux"],
+      "fiche": {
+        "titre": "Alain Prost",
+        "texte": "Alain Prost est un pilote automobile français né en 1955 dans la Loire. Surnommé « le Professeur » pour son pilotage cérébral et sa gestion méticuleuse des courses, il devient le premier Français sacré champion du monde de Formule 1. Il remporte quatre titres : en 1985, 1986 et 1989 avec McLaren, puis en 1993 avec Williams, année de sa retraite. Il totalise 51 victoires en Grand Prix. Il a ensuite dirigé sa propre écurie, Prost Grand Prix, de 1997 à 2001.",
+        "wiki": "Alain Prost"
+      }
+    },
+    {
+      "q": "Quel triple champion du monde brésilien a trouvé la mort sur le circuit d'Imola en 1994 ?",
+      "choix": ["Ayrton Senna", "Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"],
+      "fiche": {
+        "titre": "Ayrton Senna",
+        "texte": "Ayrton Senna est un pilote automobile brésilien né en 1960 à São Paulo. Pilote d'un talent exceptionnel, notamment sous la pluie et en qualifications, il remporte trois titres de champion du monde avec McLaren, en 1988, 1990 et 1991. Le 1er mai 1994, au volant d'une Williams, il se tue au Grand Prix de Saint-Marin, sur le circuit d'Imola, en percutant un mur dans la courbe de Tamburello. Sa mort provoque une immense émotion au Brésil et entraîne un profond renforcement de la sécurité en Formule 1.",
+        "wiki": "Ayrton Senna"
+      }
+    },
+    {
+      "q": "En quelle année s'est disputé le premier championnat du monde de Formule 1 ?",
+      "choix": ["1950", "1946", "1958", "1934"],
+      "fiche": {
+        "titre": "Championnat du monde 1950",
+        "texte": "Le premier championnat du monde de Formule 1 est organisé en 1950. La première manche se dispute le 13 mai 1950 sur le circuit de Silverstone, en Angleterre, en présence du roi George VI. Les Alfa Romeo dominent la saison et l'Italien Giuseppe Farina remporte à la fois cette course inaugurale et le premier titre mondial. Le calendrier comptait alors sept épreuves, dont les 500 miles d'Indianapolis, intégrés au championnat jusqu'en 1960.",
+        "wiki": "Championnat du monde de Formule 1 1950"
+      }
+    },
+    {
+      "q": "Quel pilote argentin a remporté cinq titres de champion du monde dans les années 1950 ?",
+      "choix": ["Juan Manuel Fangio", "José Froilán González", "Carlos Reutemann", "Onofre Marimón"],
+      "fiche": {
+        "titre": "Juan Manuel Fangio",
+        "texte": "Juan Manuel Fangio est un pilote automobile argentin né en 1911 et mort en 1995. Il remporte cinq titres de champion du monde de Formule 1, en 1951, puis de 1954 à 1957, avec quatre constructeurs différents : Alfa Romeo, Maserati, Mercedes et Ferrari. Il gagne 24 des 51 Grands Prix qu'il dispute, un taux de réussite inégalé. Son record de titres n'a été battu qu'en 2003 par Michael Schumacher. Surnommé « el Chueco », il reste une légende en Argentine.",
+        "wiki": "Juan Manuel Fangio"
+      }
+    },
+    {
+      "q": "Sur quel circuit belge se trouve le célèbre enchaînement de virages de l'Eau Rouge ?",
+      "choix": ["Spa-Francorchamps", "Zolder", "Nivelles-Baulers", "Zandvoort"],
+      "fiche": {
+        "titre": "Circuit de Spa-Francorchamps",
+        "texte": "Le circuit de Spa-Francorchamps est un circuit automobile situé dans les Ardennes belges, dans la province de Liège. Long d'environ 7 kilomètres, il compte parmi les plus longs tracés de la Formule 1 et accueille le Grand Prix de Belgique. Il est célèbre pour l'enchaînement de l'Eau Rouge et du Raidillon, une compression suivie d'une montée abrupte négociée à pleine vitesse, ainsi que pour sa météo capricieuse, où il peut pleuvoir sur une partie du circuit seulement.",
+        "wiki": "Circuit de Spa-Francorchamps"
+      }
+    },
+    {
+      "q": "Quel pilote est le seul à avoir été sacré champion du monde de Formule 1 à titre posthume, en 1970 ?",
+      "choix": ["Jochen Rindt", "Jim Clark", "Graham Hill", "Bruce McLaren"],
+      "fiche": {
+        "titre": "Jochen Rindt",
+        "texte": "Jochen Rindt est un pilote automobile autrichien né en 1942 à Mayence, en Allemagne. Au volant de la Lotus 72, il domine la saison 1970 en remportant cinq Grands Prix. Le 5 septembre 1970, il se tue lors des essais du Grand Prix d'Italie, à Monza. Son avance au classement est telle qu'aucun de ses rivaux, dont le Belge Jacky Ickx, ne parvient à le dépasser lors des dernières courses. Il est ainsi sacré champion du monde à titre posthume, un cas unique dans l'histoire de la discipline.",
+        "wiki": "Jochen Rindt"
+      }
+    }
+  ]
+}

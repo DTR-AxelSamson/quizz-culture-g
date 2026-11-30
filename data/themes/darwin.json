@@ -1,0 +1,99 @@
+{
+  "id": "darwin",
+  "titre": "Charles Darwin et l'évolution",
+  "categorie": "Sciences",
+  "emoji": "🐢",
+  "accroche": "Un tour du monde, des tortues géantes et un livre qui a bouleversé notre vision du vivant.",
+  "questions": [
+    {
+      "q": "Quel mécanisme Darwin propose-t-il pour expliquer l'évolution des espèces ?",
+      "choix": ["La sélection naturelle", "La génération spontanée", "Le fixisme", "Le catastrophisme"],
+      "fiche": {
+        "titre": "La sélection naturelle",
+        "texte": "La sélection naturelle est le mécanisme proposé par Charles Darwin pour expliquer l'évolution des êtres vivants. Au sein d'une population, les individus présentent de petites variations héréditaires ; ceux dont les caractères sont les mieux adaptés à leur milieu survivent et se reproduisent davantage. Au fil des générations, ces caractères avantageux se répandent, ce qui peut conduire à l'apparition de nouvelles espèces. Complétée au XXe siècle par la génétique, cette idée reste au fondement de la biologie moderne.",
+        "wiki": "Sélection naturelle"
+      }
+    },
+    {
+      "q": "À bord de quel navire Darwin a-t-il fait le tour du monde de 1831 à 1836 ?",
+      "choix": ["Le Beagle", "L'Endeavour", "Le Bounty", "La Boussole"],
+      "fiche": {
+        "titre": "Le HMS Beagle",
+        "texte": "Le HMS Beagle est le navire de la Royal Navy à bord duquel le jeune Charles Darwin, alors âgé de 22 ans, embarque en décembre 1831 comme naturaliste. Commandée par le capitaine Robert FitzRoy, l'expédition doit surtout cartographier les côtes d'Amérique du Sud. Le voyage dure près de cinq ans et fait le tour du monde, du Brésil à la Patagonie, de la Terre de Feu à l'Australie. Darwin en rapporte une immense collection de fossiles, de plantes et d'animaux, ainsi que des carnets qui nourriront toute son œuvre.",
+        "wiki": "HMS Beagle"
+      }
+    },
+    {
+      "q": "Quel archipel du Pacifique, célèbre pour ses tortues géantes, a particulièrement inspiré Darwin ?",
+      "choix": ["Les Galápagos", "Les Marquises", "Hawaï", "Les Fidji"],
+      "fiche": {
+        "titre": "Les îles Galápagos",
+        "texte": "Les îles Galápagos sont un archipel volcanique de l'océan Pacifique, situé sur l'équateur à environ 1 000 kilomètres des côtes de l'Équateur, pays auquel il appartient. Darwin y séjourne cinq semaines en 1835. Il y observe des tortues géantes, qui ont donné leur nom à l'archipel, et des iguanes marins uniques au monde. Il remarque surtout que certaines espèces diffèrent légèrement d'une île à l'autre, un indice qui alimentera sa réflexion sur la transformation des êtres vivants. L'archipel est inscrit au patrimoine mondial de l'Unesco.",
+        "wiki": "Îles Galápagos"
+      }
+    },
+    {
+      "q": "Quel ouvrage majeur Darwin publie-t-il en 1859 ?",
+      "choix": ["L'Origine des espèces", "Principes de géologie", "Philosophie zoologique", "Le Système de la nature"],
+      "fiche": {
+        "titre": "L'Origine des espèces",
+        "texte": "« L'Origine des espèces » est l'ouvrage publié par Charles Darwin à Londres le 24 novembre 1859. Son titre complet évoque l'origine des espèces « au moyen de la sélection naturelle ». Darwin y expose, preuves à l'appui, que les espèces ne sont pas fixes mais descendent les unes des autres par modifications successives. Le premier tirage aurait été épuisé dès sa mise en vente. Le livre déclenche de vifs débats scientifiques et religieux ; Darwin n'y aborde l'origine de l'homme qu'en une phrase, avant d'y consacrer « La Filiation de l'homme » en 1871.",
+        "wiki": "L'Origine des espèces"
+      }
+    },
+    {
+      "q": "Quel naturaliste français défendait, avant Darwin, l'hérédité des caractères acquis ?",
+      "choix": ["Lamarck", "Cuvier", "Buffon", "Réaumur"],
+      "fiche": {
+        "titre": "Jean-Baptiste de Lamarck",
+        "texte": "Jean-Baptiste de Lamarck est un naturaliste français qui expose dès 1809, dans sa « Philosophie zoologique », l'une des premières théories de l'évolution. Selon lui, l'usage ou le non-usage d'un organe le développe ou l'atrophie, et ces modifications acquises au cours de la vie se transmettraient à la descendance. L'exemple souvent cité est celui de la girafe, dont le cou se serait allongé à force de se tendre vers les feuilles. Lamarck est aussi l'un de ceux qui ont popularisé le mot « biologie ».",
+        "wiki": "Jean-Baptiste de Lamarck"
+      }
+    },
+    {
+      "q": "Quels oiseaux des Galápagos, aux becs adaptés à leur alimentation, portent aujourd'hui le nom de Darwin ?",
+      "choix": ["Les pinsons", "Les colibris", "Les perroquets", "Les mésanges"],
+      "fiche": {
+        "titre": "Les pinsons de Darwin",
+        "texte": "Les pinsons de Darwin sont un groupe de passereaux (dix-sept ou dix-huit espèces selon les classifications actuelles) vivant principalement aux îles Galápagos. Issus d'un ancêtre commun venu du continent, ils se distinguent surtout par la forme de leur bec, adaptée à leur nourriture : graines dures, insectes, cactus ou même sang d'oiseaux marins. Darwin les collecta en 1835 sans mesurer d'abord leur importance. Étudiés au XXe siècle, notamment par les biologistes Peter et Rosemary Grant, ils sont devenus un exemple classique d'évolution observée en direct.",
+        "wiki": "Pinsons de Darwin"
+      }
+    },
+    {
+      "q": "Quel naturaliste britannique a élaboré la même théorie que Darwin, l'incitant à publier ?",
+      "choix": ["Alfred Russel Wallace", "Charles Lyell", "Joseph Dalton Hooker", "Richard Owen"],
+      "fiche": {
+        "titre": "Alfred Russel Wallace",
+        "texte": "Alfred Russel Wallace est un naturaliste britannique qui parvient, indépendamment de Darwin, à l'idée de l'évolution par sélection naturelle. En 1858, alors qu'il explore l'archipel malais, il envoie à Darwin un essai exposant cette théorie. Pour régler la question de la priorité, des extraits de leurs travaux sont présentés ensemble à la Linnean Society de Londres le 1er juillet 1858. Cet épisode pousse Darwin à rédiger rapidement son grand livre. Wallace est aussi considéré comme un fondateur de la biogéographie.",
+        "wiki": "Alfred Russel Wallace"
+      }
+    },
+    {
+      "q": "Quel biologiste, surnommé « le bouledogue de Darwin », a ardemment défendu sa théorie ?",
+      "choix": ["Thomas Henry Huxley", "Herbert Spencer", "Louis Agassiz", "Gregor Mendel"],
+      "fiche": {
+        "titre": "Thomas Henry Huxley",
+        "texte": "Thomas Henry Huxley est un biologiste britannique surnommé « le bouledogue de Darwin » pour l'énergie avec laquelle il défendit la théorie de l'évolution. Il est resté célèbre pour le débat d'Oxford de 1860, où il affronta l'évêque Samuel Wilberforce ; à la question de savoir s'il descendait du singe par son grand-père ou par sa grand-mère, il aurait répondu préférer un singe pour ancêtre plutôt qu'un homme usant de son talent pour obscurcir la vérité. Il a aussi forgé le mot « agnostique ».",
+        "wiki": "Thomas Henry Huxley"
+      }
+    },
+    {
+      "q": "Quel économiste, auteur d'un essai sur la population, a fortement inspiré Darwin ?",
+      "choix": ["Thomas Malthus", "Adam Smith", "David Ricardo", "John Stuart Mill"],
+      "fiche": {
+        "titre": "Thomas Malthus",
+        "texte": "Thomas Malthus est un économiste et pasteur anglais, auteur de l'« Essai sur le principe de population », paru en 1798. Il y soutient que la population tend à croître plus vite que les ressources alimentaires, ce qui entraîne une lutte pour la survie. Darwin lit cet essai en 1838 et y trouve une clé décisive : dans la nature aussi, il naît plus d'individus que le milieu ne peut en nourrir, et seuls les mieux adaptés l'emportent. Wallace reconnut une dette semblable envers Malthus.",
+        "wiki": "Thomas Malthus"
+      }
+    },
+    {
+      "q": "Quel demi-cousin de Darwin a inventé le terme « eugénisme » ?",
+      "choix": ["Francis Galton", "Herbert Spencer", "Karl Pearson", "Erasmus Darwin"],
+      "fiche": {
+        "titre": "Francis Galton",
+        "texte": "Francis Galton est un savant britannique, demi-cousin de Charles Darwin, avec qui il partageait le grand-père Erasmus Darwin. Explorateur, statisticien et anthropologue, il invente en 1883 le terme « eugénisme » pour désigner un projet d'amélioration de l'espèce humaine par la sélection, idée qui connaîtra de sinistres applications au XXe siècle. On lui doit aussi des avancées durables : la notion statistique de régression vers la moyenne, des travaux pionniers sur les empreintes digitales et les premières cartes météorologiques publiées dans la presse.",
+        "wiki": "Francis Galton"
+      }
+    }
+  ]
+}

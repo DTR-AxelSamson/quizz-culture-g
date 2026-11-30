@@ -1,0 +1,99 @@
+{
+  "id": "italie",
+  "titre": "L'Italie",
+  "categorie": "Géographie",
+  "emoji": "🇮🇹",
+  "accroche": "Des canaux de Venise aux maisons troglodytiques de Matera, parcourez la Botte du nord au sud.",
+  "questions": [
+    {
+      "q": "Quelle ville italienne est célèbre pour ses canaux et ses gondoles ?",
+      "choix": ["Venise", "Vérone", "Naples", "Gênes"],
+      "fiche": {
+        "titre": "Venise",
+        "texte": "Venise est une ville du nord-est de l'Italie bâtie sur un ensemble d'îlots au cœur d'une lagune de la mer Adriatique. Ses quartiers sont reliés par des centaines de ponts et sillonnés par des canaux, dont le Grand Canal, sur lesquels circulent vaporetti et gondoles. Capitale d'une puissante république maritime pendant plus de mille ans, la Sérénissime, elle a laissé la place Saint-Marc, sa basilique et le palais des Doges. La ville et sa lagune sont inscrites au patrimoine mondial de l'UNESCO.",
+        "wiki": "Venise"
+      }
+    },
+    {
+      "q": "À quel objet compare-t-on traditionnellement la forme de l'Italie ?",
+      "choix": ["Une botte", "Une épée", "Un gant", "Une clé"],
+      "fiche": {
+        "titre": "La « Botte » italienne",
+        "texte": "La péninsule italienne, qui s'avance dans la mer Méditerranée sur près de 1 000 kilomètres, évoque par sa forme une botte, d'où le surnom de « Botte » donné à l'Italie. La Calabre en forme la pointe, les Pouilles le talon et l'éperon du Gargano, tandis que la Sicile semble être un ballon prêt à être frappé. Au nord, l'arc des Alpes sépare le pays du reste de l'Europe. L'Italie compte vingt régions, dont la Sicile et la Sardaigne, ses deux plus grandes îles.",
+        "wiki": "Italie"
+      }
+    },
+    {
+      "q": "Dans quelle ville se trouve la célèbre tour penchée, campanile de la cathédrale ?",
+      "choix": ["Pise", "Sienne", "Lucques", "Vérone"],
+      "fiche": {
+        "titre": "Tour de Pise",
+        "texte": "La tour de Pise est le campanile de la cathédrale de Pise, en Toscane, sur la place des Miracles. Sa construction commence en 1173, mais le sol argileux et instable cède dès l'élévation des premiers étages, provoquant son inclinaison caractéristique. Les travaux, interrompus à plusieurs reprises, s'achèvent au XIVe siècle. Menacée d'effondrement, la tour a été fermée au public de 1990 à 2001 pour des travaux de consolidation qui ont légèrement réduit son inclinaison. Selon la tradition, Galilée y aurait mené des expériences sur la chute des corps.",
+        "wiki": "Tour de Pise"
+      }
+    },
+    {
+      "q": "Dans quelle ville se trouve la galerie des Offices, riche de chefs-d'œuvre de la Renaissance ?",
+      "choix": ["Florence", "Milan", "Rome", "Bologne"],
+      "fiche": {
+        "titre": "Galerie des Offices",
+        "texte": "La galerie des Offices est un musée de Florence, en Toscane. Le bâtiment a été construit à partir de 1560 par Giorgio Vasari pour abriter les bureaux administratifs, les « offices », du duc Cosme Ier de Médicis. Les Médicis y rassemblent peu à peu leurs collections, léguées à la ville en 1737 par Anne-Marie-Louise, dernière de la lignée. Le musée conserve des chefs-d'œuvre comme « La Naissance de Vénus » et « Le Printemps » de Botticelli, ainsi que des œuvres de Léonard de Vinci, Michel-Ange et Raphaël.",
+        "wiki": "Galerie des Offices"
+      }
+    },
+    {
+      "q": "Outre le Vatican, quel État souverain est entièrement enclavé dans le territoire italien ?",
+      "choix": ["Saint-Marin", "Monaco", "Andorre", "Le Liechtenstein"],
+      "fiche": {
+        "titre": "Saint-Marin",
+        "texte": "Saint-Marin est un petit État d'une soixantaine de kilomètres carrés, entièrement enclavé dans l'Italie, entre l'Émilie-Romagne et les Marches. Selon la tradition, il aurait été fondé en 301 par un tailleur de pierre chrétien, Marin, réfugié sur le mont Titano, ce qui en ferait la plus ancienne république encore existante. Le pays est dirigé par deux capitaines-régents, élus tous les six mois. Ses trois tours fortifiées, perchées sur le mont Titano, figurent sur son drapeau.",
+        "wiki": "Saint-Marin"
+      }
+    },
+    {
+      "q": "Quel est le plus long fleuve d'Italie ?",
+      "choix": ["Le Pô", "Le Tibre", "L'Arno", "L'Adige"],
+      "fiche": {
+        "titre": "Pô",
+        "texte": "Le Pô est le plus long fleuve d'Italie, avec environ 650 kilomètres. Il prend sa source au pied du mont Viso, dans les Alpes piémontaises, puis traverse d'ouest en est la vaste plaine du Pô, ou plaine padane, cœur agricole et industriel du pays. Il se jette dans la mer Adriatique par un large delta situé au sud de Venise. Son bassin, alimenté par de nombreux affluents alpins, est aussi le plus étendu d'Italie.",
+        "wiki": "Pô (fleuve)"
+      }
+    },
+    {
+      "q": "Quelle chaîne de montagnes forme la « colonne vertébrale » de la péninsule italienne ?",
+      "choix": ["Les Apennins", "Les Dolomites", "Les Carpates", "Les Alpes dinariques"],
+      "fiche": {
+        "titre": "Apennins",
+        "texte": "Les Apennins sont une chaîne de montagnes qui parcourt la péninsule italienne sur environ 1 200 kilomètres, de la Ligurie jusqu'à la Calabre, ce qui leur vaut d'être comparés à la colonne vertébrale du pays. Leur point culminant est le Corno Grande, à près de 2 900 mètres, dans le massif du Gran Sasso, dans les Abruzzes. Région à forte activité sismique, les Apennins ont été frappés par plusieurs tremblements de terre meurtriers, comme celui de L'Aquila en 2009.",
+        "wiki": "Apennins"
+      }
+    },
+    {
+      "q": "Quel révolutionnaire mena l'expédition des Mille en Sicile en 1860 ?",
+      "choix": ["Giuseppe Garibaldi", "Camillo Cavour", "Giuseppe Mazzini", "Victor-Emmanuel II"],
+      "fiche": {
+        "titre": "Giuseppe Garibaldi",
+        "texte": "Giuseppe Garibaldi est l'une des grandes figures du Risorgimento, le mouvement d'unification de l'Italie. En mai 1860, il part de la région de Gênes avec un millier de volontaires, les célèbres « Chemises rouges », et débarque à Marsala, en Sicile. Cette expédition des Mille lui permet de conquérir le royaume des Deux-Siciles, qu'il remet ensuite au roi Victor-Emmanuel II. Surnommé « le héros des deux mondes » pour ses combats en Amérique du Sud, il se retire sur l'île de Caprera, où il meurt en 1882.",
+        "wiki": "Giuseppe Garibaldi"
+      }
+    },
+    {
+      "q": "Quelle ville fut la première capitale du royaume d'Italie, proclamé en 1861 ?",
+      "choix": ["Turin", "Florence", "Milan", "Naples"],
+      "fiche": {
+        "titre": "Turin",
+        "texte": "Turin, capitale du Piémont, fut la première capitale du royaume d'Italie, proclamé en 1861, avant de céder ce rôle à Florence en 1865, puis à Rome. Elle était déjà la capitale des États de la maison de Savoie, dynastie qui a donné à l'Italie ses rois. Grande ville industrielle, berceau du constructeur automobile Fiat, elle est aussi connue pour son Musée égyptien, l'un des plus importants au monde, et pour la Mole Antonelliana, qui abrite le musée national du Cinéma.",
+        "wiki": "Turin"
+      }
+    },
+    {
+      "q": "Quelle ville de Basilicate est célèbre pour ses habitations troglodytiques, les Sassi ?",
+      "choix": ["Matera", "Lecce", "Alberobello", "Bari"],
+      "fiche": {
+        "titre": "Matera",
+        "texte": "Matera est une ville de Basilicate, dans le sud de l'Italie, célèbre pour ses Sassi, des quartiers d'habitations troglodytiques creusées dans le tuf calcaire d'un ravin. Longtemps occupés par une population très pauvre, dont l'écrivain Carlo Levi avait dénoncé la misère dans « Le Christ s'est arrêté à Eboli », ils sont jugés insalubres et évacués à partir des années 1950. Restaurés, les Sassi sont inscrits au patrimoine mondial de l'UNESCO en 1993 et Matera devient capitale européenne de la culture en 2019. Son décor a servi à de nombreux films bibliques.",
+        "wiki": "Matera"
+      }
+    }
+  ]
+}

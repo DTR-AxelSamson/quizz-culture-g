@@ -1,0 +1,99 @@
+{
+  "id": "meteo",
+  "titre": "Les nuages et la météo",
+  "categorie": "Sciences",
+  "emoji": "⛅",
+  "accroche": "Cumulus, mistral et anticyclones : levez le nez et apprenez à lire le ciel comme un météorologue.",
+  "questions": [
+    {
+      "q": "Quel instrument mesure la pression atmosphérique ?",
+      "choix": ["Le baromètre", "Le thermomètre", "L'anémomètre", "L'hygromètre"],
+      "fiche": {
+        "titre": "Le baromètre",
+        "texte": "Le baromètre est l'instrument qui mesure la pression atmosphérique, c'est-à-dire le poids de l'air au-dessus de nous. Le premier baromètre à mercure a été mis au point en 1643 par le savant italien Evangelista Torricelli, élève de Galilée. Au niveau de la mer, la pression moyenne est d'environ 1 013 hectopascals. Une pression qui baisse annonce souvent l'arrivée d'une perturbation et du mauvais temps, tandis qu'une pression élevée est généralement associée au beau temps. Les baromètres anéroïdes, sans liquide, sont apparus au XIXe siècle.",
+        "wiki": "Baromètre"
+      }
+    },
+    {
+      "q": "Quel nuage, au sommet souvent en forme d'enclume, est associé aux orages ?",
+      "choix": ["Le cumulonimbus", "Le cirrus", "Le stratus", "L'altocumulus"],
+      "fiche": {
+        "titre": "Le cumulonimbus",
+        "texte": "Le cumulonimbus est un nuage à très grand développement vertical : sa base peut se trouver à moins de 2 kilomètres d'altitude et son sommet dépasser 10 kilomètres. Lorsqu'il atteint le haut de la troposphère, son sommet s'étale souvent en forme d'enclume. C'est le nuage des orages : il peut produire de la foudre, des averses violentes, de la grêle, de fortes rafales de vent et parfois des tornades. Les avions évitent soigneusement de le traverser en raison des turbulences très intenses qu'il renferme.",
+        "wiki": "Cumulonimbus"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on les nuages fins et filamenteux de haute altitude, formés de cristaux de glace ?",
+      "choix": ["Les cirrus", "Les cumulus", "Les stratus", "Les nimbostratus"],
+      "fiche": {
+        "titre": "Les cirrus",
+        "texte": "Les cirrus sont des nuages de l'étage supérieur, qui se forment généralement au-dessus de 6 000 mètres d'altitude dans nos régions. Composés uniquement de cristaux de glace, ils prennent l'aspect de filaments blancs et soyeux, de mèches ou de virgules étirées par les vents d'altitude. Leur nom vient du latin « cirrus », qui signifie « boucle de cheveux ». Ils ne donnent pas de précipitations au sol, mais leur multiplication peut annoncer l'approche d'une perturbation dans les heures ou les jours suivants.",
+        "wiki": "Cirrus (nuage)"
+      }
+    },
+    {
+      "q": "Quelle échelle mesure la force du vent, de 0 à 12 ?",
+      "choix": ["L'échelle de Beaufort", "L'échelle de Richter", "L'échelle de Fujita", "L'échelle de Mercalli"],
+      "fiche": {
+        "titre": "L'échelle de Beaufort",
+        "texte": "L'échelle de Beaufort est une échelle de mesure de la force du vent comptant treize degrés, de 0 pour le calme plat à 12 pour l'ouragan. Elle a été conçue en 1805 par l'officier de marine britannique Francis Beaufort, qui se fondait à l'origine sur l'effet du vent sur la voilure des navires. Elle a ensuite été adaptée à l'aspect de la mer et aux effets observés à terre, comme le mouvement des branches. Encore employée dans les bulletins de météo marine, elle associe chaque degré à une fourchette de vitesses.",
+        "wiki": "Échelle de Beaufort"
+      }
+    },
+    {
+      "q": "Quel vent froid et violent descend la vallée du Rhône vers la Méditerranée ?",
+      "choix": ["Le mistral", "La tramontane", "Le sirocco", "Le foehn"],
+      "fiche": {
+        "titre": "Le mistral",
+        "texte": "Le mistral est un vent du nord, froid, sec et souvent violent, qui descend la vallée du Rhône pour déboucher sur la Provence et le golfe du Lion. Il est accéléré par l'effet de couloir entre le Massif central et les Alpes et peut dépasser 100 km/h en rafales. Il chasse les nuages et offre un ciel d'un bleu limpide, mais attise les incendies de forêt en été. Son nom vient de l'occitan et signifie « magistral ». Il ne faut pas le confondre avec la tramontane, qui souffle sur le Languedoc et le Roussillon.",
+        "wiki": "Mistral (vent)"
+      }
+    },
+    {
+      "q": "Quel phénomène climatique du Pacifique se traduit par un réchauffement anormal des eaux au large du Pérou ?",
+      "choix": ["El Niño", "La Niña", "La mousson", "Le Gulf Stream"],
+      "fiche": {
+        "titre": "El Niño",
+        "texte": "El Niño est un phénomène climatique qui se traduit par un réchauffement anormal des eaux de surface dans l'est et le centre de l'océan Pacifique équatorial, au large du Pérou et de l'Équateur. Son nom, qui signifie « l'Enfant » en espagnol, en référence à l'Enfant Jésus, lui a été donné par les pêcheurs péruviens car il apparaît souvent vers Noël. Revenant tous les deux à sept ans environ, il bouleverse le climat de nombreuses régions, provoquant sécheresses ou inondations. Sa phase inverse, plus froide, est appelée La Niña.",
+        "wiki": "El Niño"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on, sur une carte météo, une ligne reliant les points de même pression ?",
+      "choix": ["Une isobare", "Une isotherme", "Une isohyète", "Une isobathe"],
+      "fiche": {
+        "titre": "Les isobares",
+        "texte": "Une isobare est une ligne qui relie, sur une carte météorologique, les points où la pression atmosphérique est identique, généralement ramenée au niveau de la mer. Les isobares dessinent des courbes fermées autour des anticyclones, zones de hautes pressions, et des dépressions, zones de basses pressions. Plus elles sont rapprochées, plus le vent est fort. Dans l'hémisphère Nord, le vent tourne dans le sens des aiguilles d'une montre autour des anticyclones et dans le sens inverse autour des dépressions, sous l'effet de la rotation terrestre.",
+        "wiki": "Pression atmosphérique"
+      }
+    },
+    {
+      "q": "Combien de genres de nuages la classification internationale distingue-t-elle ?",
+      "choix": ["Dix", "Quatre", "Sept", "Douze"],
+      "fiche": {
+        "titre": "La classification des nuages",
+        "texte": "La classification internationale des nuages, publiée dans l'Atlas international des nuages de l'Organisation météorologique mondiale, distingue dix genres. On les répartit selon l'altitude : les nuages de l'étage supérieur, cirrus, cirrocumulus et cirrostratus ; ceux de l'étage moyen, altocumulus, altostratus et nimbostratus ; ceux de l'étage inférieur, stratocumulus et stratus ; enfin les cumulus et cumulonimbus, qui peuvent s'étendre sur plusieurs étages. Chaque genre se subdivise ensuite en espèces et en variétés, désignées par des noms latins.",
+        "wiki": "Nuage"
+      }
+    },
+    {
+      "q": "Quel savant anglais a proposé au début du XIXe siècle de nommer les nuages en latin ?",
+      "choix": ["Luke Howard", "John Dalton", "Robert FitzRoy", "Joseph Priestley"],
+      "fiche": {
+        "titre": "Luke Howard",
+        "texte": "Luke Howard est un pharmacien et météorologue amateur anglais, de confession quaker, qui présente en 1802 à Londres un essai sur les « modifications des nuages ». Il y propose de les classer en quelques types de base désignés par des mots latins : cirrus, cumulus, stratus et nimbus, qui peuvent se combiner entre eux. Sa nomenclature simple s'impose rapidement et sert encore de base à la classification actuelle. Le poète allemand Goethe, admiratif, lui consacra un poème. Howard fut aussi un pionnier de l'étude du climat urbain de Londres.",
+        "wiki": "Luke Howard"
+      }
+    },
+    {
+      "q": "Quel astronome a organisé en France un réseau d'observations météo après une tempête meurtrière en 1854 ?",
+      "choix": ["Urbain Le Verrier", "François Arago", "Camille Flammarion", "Gaspard-Gustave Coriolis"],
+      "fiche": {
+        "titre": "Urbain Le Verrier",
+        "texte": "Urbain Le Verrier, directeur de l'Observatoire de Paris, est l'un des fondateurs de la météorologie moderne en France. Le 14 novembre 1854, pendant la guerre de Crimée, une violente tempête détruit de nombreux navires alliés en mer Noire, dont le vaisseau français « Henri IV ». En reconstituant son parcours, Le Verrier montre qu'elle traversait l'Europe depuis plusieurs jours et qu'un réseau d'observations relié par le télégraphe aurait permis de l'annoncer. Il organise ce réseau, qui aboutit en 1863 aux premières cartes météorologiques quotidiennes publiées par l'Observatoire.",
+        "wiki": "Urbain Le Verrier"
+      }
+    }
+  ]
+}

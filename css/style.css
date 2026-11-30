@@ -535,3 +535,20 @@ details.more[open] summary { margin-bottom: 8px; }
 @media (min-width: 400px) {
   .question { font-size: 28px; }
 }
+
+/* ---------- Rejouer ---------- */
+.replay-btn { margin-top: 10px; }
+.replay-best { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.replay-best b { color: var(--ink); }
+.replay-compare {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+  margin: 0 0 18px;
+}
+.replay-compare span {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 10px 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.replay-compare b { display: block; font-family: var(--serif); font-size: 22px; color: var(--ink); }

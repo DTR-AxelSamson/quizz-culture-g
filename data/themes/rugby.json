@@ -1,0 +1,99 @@
+{
+  "id": "rugby",
+  "titre": "Le rugby et le Tournoi des Six Nations",
+  "categorie": "Sport",
+  "emoji": "🏉",
+  "accroche": "Mêlées, essais et Grand Chelem : plongez dans l'histoire du ballon ovale et du plus vieux tournoi du monde.",
+  "questions": [
+    {
+      "q": "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?",
+      "choix": ["15", "13", "11", "12"],
+      "fiche": {
+        "titre": "Rugby à XV",
+        "texte": "Le rugby à XV est un sport collectif qui oppose deux équipes de quinze joueurs, d'où son nom. Les joueurs se répartissent en huit avants, chargés de la conquête du ballon en mêlée et en touche, et sept arrières, plus rapides, qui animent le jeu de ligne. Le ballon ovale ne peut être passé qu'en arrière à la main, mais il peut être joué au pied vers l'avant. À ne pas confondre avec le rugby à XIII, variante née en Angleterre en 1895.",
+        "wiki": "Rugby à XV"
+      }
+    },
+    {
+      "q": "Quelle équipe nationale est surnommée les « All Blacks » ?",
+      "choix": ["La Nouvelle-Zélande", "L'Australie", "L'Afrique du Sud", "Les Fidji"],
+      "fiche": {
+        "titre": "All Blacks",
+        "texte": "Les All Blacks sont l'équipe de Nouvelle-Zélande de rugby à XV, ainsi surnommée en raison de leur tenue entièrement noire, ornée d'une fougère argentée. Avant chaque match, les joueurs exécutent un haka, danse guerrière d'origine maorie, dont le plus célèbre est le « Ka Mate ». Considérée comme l'une des meilleures équipes de l'histoire, la Nouvelle-Zélande a remporté la première Coupe du monde, organisée en 1987 chez elle et en Australie. Le rugby y est le sport national.",
+        "wiki": "Équipe de Nouvelle-Zélande de rugby à XV"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on l'exploit d'une équipe qui remporte tous ses matchs du Tournoi ?",
+      "choix": ["Le Grand Chelem", "La Triple Couronne", "La Cuillère de bois", "Le Bouclier de Brennus"],
+      "fiche": {
+        "titre": "Grand Chelem",
+        "texte": "Le Grand Chelem désigne, dans le Tournoi des Six Nations, la performance d'une équipe qui remporte tous ses matchs de l'édition, soit cinq victoires depuis l'arrivée d'une sixième nation. Le terme, emprunté au jeu de bridge, est également utilisé au tennis et dans d'autres sports. Il ne faut pas le confondre avec la Triple Couronne, réservée à l'Angleterre, à l'Écosse, à l'Irlande ou au pays de Galles lorsqu'ils battent les trois autres nations britanniques et irlandaise. Le Grand Chelem est l'exploit le plus prestigieux du Tournoi.",
+        "wiki": "Tournoi des Six Nations"
+      }
+    },
+    {
+      "q": "Combien de points rapporte un essai au rugby à XV ?",
+      "choix": ["5", "3", "4", "7"],
+      "fiche": {
+        "titre": "L'essai",
+        "texte": "L'essai est l'action principale du rugby à XV : il est marqué lorsqu'un joueur aplatit le ballon dans l'en-but adverse. Il rapporte 5 points depuis 1992, après avoir longtemps valu 3 points, puis 4 à partir de 1971. Il donne droit à une transformation, un coup de pied tenté face aux poteaux qui vaut 2 points supplémentaires. Son nom vient des débuts du jeu : poser le ballon ne rapportait alors rien en soi, mais permettait seulement « d'essayer » de marquer au pied.",
+        "wiki": "Rugby à XV"
+      }
+    },
+    {
+      "q": "Quelle nation a rejoint le Tournoi en 2000, le faisant passer de cinq à six équipes ?",
+      "choix": ["L'Italie", "L'Argentine", "La Géorgie", "La Roumanie"],
+      "fiche": {
+        "titre": "L'Italie dans le Tournoi",
+        "texte": "L'Italie a intégré le Tournoi en 2000, transformant le Tournoi des Cinq Nations en Tournoi des Six Nations. La compétition est née en 1883 sous la forme d'un championnat entre l'Angleterre, l'Écosse, l'Irlande et le pays de Galles, rejoints par la France en 1910. Pour son tout premier match, l'Italie a créé la surprise en battant l'Écosse, tenante du titre, à Rome. La Squadra Azzurra joue aujourd'hui ses rencontres à domicile au stade olympique de Rome.",
+        "wiki": "Équipe d'Italie de rugby à XV"
+      }
+    },
+    {
+      "q": "Selon la légende, quel élève aurait inventé le rugby en courant ballon en main en 1823 ?",
+      "choix": ["William Webb Ellis", "Thomas Arnold", "William Gilbert", "Thomas Hughes"],
+      "fiche": {
+        "titre": "William Webb Ellis",
+        "texte": "William Webb Ellis est un élève de la Rugby School, en Angleterre, à qui la tradition attribue l'invention du rugby. En 1823, lors d'une partie de football, il aurait pris le ballon à la main et couru vers le but adverse, au mépris des règles. Cette anecdote, rapportée tardivement et sans témoin direct, est considérée par les historiens comme une légende. Elle a pourtant marqué les esprits : le trophée remis au vainqueur de la Coupe du monde porte le nom de trophée Webb-Ellis.",
+        "wiki": "William Webb Ellis"
+      }
+    },
+    {
+      "q": "Quelles nations s'affrontent chaque année pour la Calcutta Cup ?",
+      "choix": ["Angleterre et Écosse", "Angleterre et pays de Galles", "Écosse et Irlande", "France et Angleterre"],
+      "fiche": {
+        "titre": "Calcutta Cup",
+        "texte": "La Calcutta Cup est le trophée disputé entre l'Angleterre et l'Écosse lors de leur confrontation annuelle dans le Tournoi des Six Nations. Elle doit son nom au Calcutta Football Club, fondé en Inde par des Britanniques : à sa dissolution, ses membres firent fondre les roupies d'argent restant dans ses caisses pour fabriquer une coupe ciselée, offerte à la fédération anglaise. Elle est mise en jeu depuis 1879, ce qui en fait l'un des plus anciens trophées du rugby international.",
+        "wiki": "Calcutta Cup"
+      }
+    },
+    {
+      "q": "Dans quel stade parisien le XV de France a-t-il joué ses matchs du Tournoi de 1973 à 1997 ?",
+      "choix": ["Le Parc des Princes", "Le stade de Colombes", "Le stade Charléty", "Le stade Jean-Bouin"],
+      "fiche": {
+        "titre": "Parc des Princes",
+        "texte": "Le Parc des Princes est un stade situé dans le 16e arrondissement de Paris, reconstruit dans sa forme actuelle et inauguré en 1972. Le XV de France y a disputé ses rencontres à domicile du Tournoi de 1973 à 1997, succédant au stade olympique de Colombes. L'équipe de France a ensuite rejoint le Stade de France, à Saint-Denis, inauguré en 1998. Conçu par l'architecte Roger Taillibert, le Parc des Princes est aujourd'hui le stade du Paris Saint-Germain.",
+        "wiki": "Parc des Princes"
+      }
+    },
+    {
+      "q": "Exclue du Tournoi en 1931, notamment pour professionnalisme, en quelle année la France y fait-elle son retour ?",
+      "choix": ["1947", "1936", "1940", "1952"],
+      "fiche": {
+        "titre": "L'exclusion de la France",
+        "texte": "En 1931, les fédérations britanniques et irlandaise excluent la France du Tournoi. Elles lui reprochent la violence de son championnat et surtout un professionnalisme déguisé, certains clubs rémunérant leurs joueurs, à une époque où le rugby à XV se veut strictement amateur. Sa réintégration, décidée à la veille de la Seconde Guerre mondiale, est retardée par le conflit. La France ne retrouve finalement le Tournoi qu'en 1947, qui redevient alors le Tournoi des Cinq Nations.",
+        "wiki": "Équipe de France de rugby à XV"
+      }
+    },
+    {
+      "q": "En quelle année la France a-t-elle réussi son premier Grand Chelem dans le Tournoi ?",
+      "choix": ["1968", "1959", "1977", "1981"],
+      "fiche": {
+        "titre": "Le Grand Chelem de 1968",
+        "texte": "La France réussit son premier Grand Chelem lors du Tournoi des Cinq Nations 1968, en remportant ses quatre matchs face à l'Écosse, l'Irlande, l'Angleterre et le pays de Galles. Ce succès historique intervient près de soixante ans après son entrée dans la compétition. L'équipe était alors capitainée par le troisième-ligne toulonnais Christian Carrère. Les Bleus ont depuis renouvelé l'exploit à plusieurs reprises, notamment en 1977, avec un groupe resté célèbre pour avoir utilisé les quinze mêmes joueurs lors des quatre rencontres.",
+        "wiki": "Tournoi des Cinq Nations 1968"
+      }
+    }
+  ]
+}

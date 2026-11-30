@@ -1,0 +1,99 @@
+{
+  "id": "dumas",
+  "titre": "Alexandre Dumas",
+  "categorie": "Littérature",
+  "emoji": "⚔️",
+  "accroche": "Capes, épées et vengeances implacables : embarquez dans les aventures du plus populaire des romanciers français.",
+  "questions": [
+    {
+      "q": "Quel jeune Gascon se lie d'amitié avec Athos, Porthos et Aramis dans Les Trois Mousquetaires ?",
+      "choix": ["D'Artagnan", "Rochefort", "Planchet", "Monsieur de Tréville"],
+      "fiche": {
+        "titre": "D'Artagnan",
+        "texte": "D'Artagnan est le héros des « Trois Mousquetaires », roman d'Alexandre Dumas publié en feuilleton en 1844. Jeune Gascon fougueux monté à Paris pour devenir mousquetaire du roi Louis XIII, il provoque en duel, dès son arrivée, trois mousquetaires qui deviennent ses amis inséparables. Le personnage s'inspire librement de Charles de Batz de Castelmore, véritable officier des mousquetaires mort au siège de Maastricht en 1673. Les aventures des quatre compagnons se poursuivent dans « Vingt Ans après » et « Le Vicomte de Bragelonne ».",
+        "wiki": "Les Trois Mousquetaires"
+      }
+    },
+    {
+      "q": "Dans quel roman d'Alexandre Dumas Edmond Dantès se venge-t-il de ceux qui l'ont trahi ?",
+      "choix": ["Le Comte de Monte-Cristo", "Vingt Ans après", "Le Chevalier de Maison-Rouge", "Le Collier de la reine"],
+      "fiche": {
+        "titre": "Le Comte de Monte-Cristo",
+        "texte": "Le Comte de Monte-Cristo est un roman d'Alexandre Dumas publié en feuilleton de 1844 à 1846. En 1815, le jeune marin marseillais Edmond Dantès est arrêté le jour de ses fiançailles, victime d'une dénonciation calomnieuse ourdie par des rivaux jaloux. Emprisonné pendant quatorze ans, il parvient à s'évader et à mettre la main sur un fabuleux trésor. Devenu le mystérieux et richissime comte de Monte-Cristo, il revient à Paris pour exercer une vengeance implacable contre ceux qui ont causé son malheur.",
+        "wiki": "Le Comte de Monte-Cristo"
+      }
+    },
+    {
+      "q": "Dans quelle forteresse au large de Marseille Edmond Dantès est-il emprisonné ?",
+      "choix": ["Le château d'If", "Le fort Saint-Jean", "Le fort de Brégançon", "Le fort Boyard"],
+      "fiche": {
+        "titre": "Le château d'If",
+        "texte": "Le château d'If est une forteresse construite sous François Ier, dans les années 1520, sur un îlot de l'archipel du Frioul, au large de Marseille. Rapidement transformé en prison d'État, il a accueilli de nombreux détenus, notamment des protestants après la révocation de l'édit de Nantes. Il doit cependant sa célébrité mondiale au « Comte de Monte-Cristo », dont le héros y passe de longues années avant de s'évader en prenant la place d'un cadavre jeté à la mer. On y fait encore visiter le prétendu cachot de Dantès.",
+        "wiki": "Château d'If"
+      }
+    },
+    {
+      "q": "Quel cardinal est l'ennemi juré des héros dans Les Trois Mousquetaires ?",
+      "choix": ["Richelieu", "Mazarin", "Fleury", "Dubois"],
+      "fiche": {
+        "titre": "Le cardinal de Richelieu",
+        "texte": "Le cardinal de Richelieu, principal ministre de Louis XIII de 1624 à 1642, est l'adversaire redoutable des mousquetaires dans le roman d'Alexandre Dumas. Il y dispose de ses propres gardes, rivaux des mousquetaires du roi, et d'agents dévoués comme le comte de Rochefort et la séduisante et dangereuse Milady de Winter. Dumas s'inspire de l'affaire, en partie légendaire, des ferrets de la reine Anne d'Autriche, offerts au duc de Buckingham. Le roman se déroule notamment pendant le siège de La Rochelle, en 1627-1628.",
+        "wiki": "Armand Jean du Plessis de Richelieu"
+      }
+    },
+    {
+      "q": "Quel roman célèbre a été écrit par Alexandre Dumas fils ?",
+      "choix": ["La Dame aux camélias", "La Tulipe noire", "Le Capitaine Fracasse", "Les Mystères de Paris"],
+      "fiche": {
+        "titre": "La Dame aux camélias",
+        "texte": "La Dame aux camélias est un roman d'Alexandre Dumas fils, publié en 1848 et adapté par l'auteur au théâtre en 1852. Il raconte l'amour tragique d'Armand Duval et de Marguerite Gautier, une courtisane parisienne atteinte de tuberculose qui renonce à son amant pour préserver l'honneur de la famille de celui-ci. Le personnage est inspiré de Marie Duplessis, qui fut la maîtresse de l'auteur. Le succès de la pièce inspire à Giuseppe Verdi son opéra « La Traviata », créé en 1853. Dumas fils était l'enfant naturel de l'auteur des « Trois Mousquetaires ».",
+        "wiki": "La Dame aux camélias"
+      }
+    },
+    {
+      "q": "Quelle reine, épouse d'Henri de Navarre, est l'héroïne d'un roman de Dumas paru en 1845 ?",
+      "choix": ["Marguerite de Valois", "Catherine de Médicis", "Marie Stuart", "Anne d'Autriche"],
+      "fiche": {
+        "titre": "La Reine Margot",
+        "texte": "Marguerite de Valois, fille d'Henri II et de Catherine de Médicis, est l'héroïne de « La Reine Margot », roman d'Alexandre Dumas publié en 1845. Le récit s'ouvre sur son mariage avec le protestant Henri de Navarre, futur Henri IV, en août 1572, quelques jours avant le massacre de la Saint-Barthélemy. Dumas y mêle intrigues de cour, empoisonnements orchestrés par Catherine de Médicis et histoire d'amour entre Margot et le comte de La Mole. Le roman a été adapté au cinéma par Patrice Chéreau en 1994, avec Isabelle Adjani.",
+        "wiki": "La Reine Margot (roman)"
+      }
+    },
+    {
+      "q": "Quel compagnon de captivité révèle à Edmond Dantès l'existence d'un trésor caché ?",
+      "choix": ["L'abbé Faria", "Fernand Mondego", "Gaspard Caderousse", "Le baron Danglars"],
+      "fiche": {
+        "titre": "L'abbé Faria",
+        "texte": "L'abbé Faria est un personnage du « Comte de Monte-Cristo ». Prisonnier érudit considéré comme fou par ses geôliers, il creuse un tunnel qui débouche par erreur dans le cachot d'Edmond Dantès. Pendant des années, il instruit le jeune marin dans les sciences, l'histoire et les langues, et l'aide à comprendre qui l'a trahi. Avant de mourir, il lui révèle l'emplacement du trésor de la famille Spada, caché sur l'île de Monte-Cristo. Dumas a emprunté son nom à un véritable abbé originaire de Goa, pionnier de l'hypnose.",
+        "wiki": "Abbé Faria"
+      }
+    },
+    {
+      "q": "Sur quelle île est né le général Thomas Alexandre Dumas, père du romancier ?",
+      "choix": ["Saint-Domingue", "La Martinique", "La Guadeloupe", "La Réunion"],
+      "fiche": {
+        "titre": "Le général Dumas",
+        "texte": "Thomas Alexandre Dumas naît en 1762 à Saint-Domingue, l'actuelle Haïti, fils d'un aristocrate normand, le marquis Davy de la Pailleterie, et d'une esclave noire, Marie-Cessette Dumas, dont il prendra le nom. Engagé comme simple dragon, il gravit les échelons à la faveur de la Révolution et devient général en chef en 1793, premier général d'origine afro-antillaise de l'armée française. Il s'illustre dans les Alpes et en Égypte avant d'être emprisonné par les Napolitains à son retour. Son fils, le futur écrivain, n'a que trois ans à sa mort, en 1806.",
+        "wiki": "Thomas Alexandre Dumas"
+      }
+    },
+    {
+      "q": "Dans quelle ville de l'Aisne Alexandre Dumas est-il né en 1802 ?",
+      "choix": ["Villers-Cotterêts", "Soissons", "Laon", "Château-Thierry"],
+      "fiche": {
+        "titre": "Villers-Cotterêts",
+        "texte": "Villers-Cotterêts est une ville de l'Aisne où Alexandre Dumas naît le 24 juillet 1802. Il y passe une enfance modeste, après la mort de son père, avant de partir pour Paris en 1823, où il obtient un emploi de copiste au service du duc d'Orléans grâce à sa belle écriture. La ville est aussi célèbre pour l'ordonnance signée par François Ier en 1539, qui impose l'usage du français dans les actes officiels. Un musée y est consacré à l'écrivain ainsi qu'à son père et à son fils.",
+        "wiki": "Villers-Cotterêts"
+      }
+    },
+    {
+      "q": "Quel écrivain fut le principal collaborateur de Dumas pour Les Trois Mousquetaires et Monte-Cristo ?",
+      "choix": ["Auguste Maquet", "Eugène Sue", "Paul Féval", "Théophile Gautier"],
+      "fiche": {
+        "titre": "Auguste Maquet",
+        "texte": "Auguste Maquet est un écrivain français qui fut, pendant une douzaine d'années à partir de la fin des années 1830, le principal collaborateur d'Alexandre Dumas. Il effectuait des recherches historiques et rédigeait des canevas détaillés que Dumas réécrivait ensuite avec son sens du dialogue et du rythme. Il a ainsi participé à l'élaboration des « Trois Mousquetaires », du « Comte de Monte-Cristo » ou de « La Reine Margot ». Absent des couvertures, Maquet intenta plus tard un procès pour être reconnu coauteur, mais il fut débouté.",
+        "wiki": "Auguste Maquet"
+      }
+    }
+  ]
+}

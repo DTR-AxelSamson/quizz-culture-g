@@ -1,0 +1,99 @@
+{
+  "id": "merveilles-monde",
+  "titre": "Les Sept Merveilles du monde",
+  "categorie": "Histoire",
+  "emoji": "🏺",
+  "accroche": "Pyramide, phare, colosse et jardins suspendus : partez sur les traces des sept merveilles du monde antique.",
+  "questions": [
+    {
+      "q": "Dans quel pays se dresse la seule des Sept Merveilles antiques encore debout ?",
+      "choix": ["L'Égypte", "La Grèce", "La Turquie", "L'Irak"],
+      "fiche": {
+        "titre": "Grande pyramide de Gizeh",
+        "texte": "La grande pyramide de Gizeh, près du Caire, en Égypte, est la plus ancienne des Sept Merveilles du monde antique et la seule qui soit parvenue jusqu'à nous. Édifiée vers 2560 av. J.-C. pour le pharaon Khéops, elle culminait à l'origine à environ 146 mètres, ce qui en fit la plus haute construction humaine pendant près de quatre millénaires. Elle est formée de plus de deux millions de blocs de pierre. Elle se dresse aux côtés des pyramides de Khéphren et de Mykérinos et du Sphinx.",
+        "wiki": "Pyramide de Khéops"
+      }
+    },
+    {
+      "q": "Sur quelle île grecque se dressait le Colosse, statue géante du dieu Soleil ?",
+      "choix": ["Rhodes", "La Crète", "Délos", "Corfou"],
+      "fiche": {
+        "titre": "Colosse de Rhodes",
+        "texte": "Le Colosse de Rhodes était une statue de bronze d'une trentaine de mètres représentant Hélios, le dieu du Soleil, protecteur de l'île de Rhodes. Œuvre du sculpteur Charès de Lindos, il fut érigé au début du IIIe siècle av. J.-C. pour célébrer la résistance de la cité à un long siège. Il ne resta debout que quelques décennies, avant d'être renversé par un tremblement de terre. L'image populaire d'un colosse enjambant l'entrée du port, les jambes écartées, relèverait de la légende.",
+        "wiki": "Colosse de Rhodes"
+      }
+    },
+    {
+      "q": "Dans quelle ville d'Égypte se dressait un célèbre phare comptant parmi les Sept Merveilles ?",
+      "choix": ["Alexandrie", "Memphis", "Thèbes", "Le Caire"],
+      "fiche": {
+        "titre": "Phare d'Alexandrie",
+        "texte": "Le phare d'Alexandrie était une tour monumentale construite au IIIe siècle av. J.-C., sous les premiers souverains de la dynastie des Ptolémées, sur l'île de Pharos, à l'entrée du port d'Alexandrie. Haut peut-être d'une centaine de mètres, il guidait les navires grâce à un feu entretenu à son sommet. Il a donné son nom à tous les phares du monde, d'après celui de l'île. Endommagé par plusieurs séismes, il finit par s'effondrer au XIVe siècle, et une forteresse fut élevée sur son emplacement au XVe siècle.",
+        "wiki": "Phare d'Alexandrie"
+      }
+    },
+    {
+      "q": "Selon la tradition, dans quelle cité se trouvaient les fameux jardins suspendus ?",
+      "choix": ["Babylone", "Suse", "Persépolis", "Ur"],
+      "fiche": {
+        "titre": "Jardins suspendus de Babylone",
+        "texte": "Les jardins suspendus de Babylone sont la plus mystérieuse des Sept Merveilles du monde antique. Les auteurs grecs et romains les décrivent comme une succession de terrasses plantées d'arbres, irriguées par un ingénieux système d'élévation de l'eau, au cœur de la grande cité mésopotamienne, dans l'actuel Irak. Aucune trace archéologique certaine n'en a jamais été retrouvée, et les textes babyloniens n'en parlent pas, si bien que certains historiens doutent de leur existence ou proposent de les situer ailleurs.",
+        "wiki": "Jardins suspendus de Babylone"
+      }
+    },
+    {
+      "q": "Quel dieu était représenté par la statue d'or et d'ivoire d'Olympie ?",
+      "choix": ["Zeus", "Apollon", "Poséidon", "Hermès"],
+      "fiche": {
+        "titre": "Statue de Zeus à Olympie",
+        "texte": "La statue de Zeus à Olympie était une gigantesque statue chryséléphantine, c'est-à-dire en or et en ivoire, réalisée vers 435 av. J.-C. par le célèbre sculpteur athénien Phidias. Haute d'une douzaine de mètres, elle représentait le roi des dieux assis sur un trône, et occupait presque toute la hauteur du temple de Zeus, dans le sanctuaire où se déroulaient les jeux Olympiques. Elle aurait été transportée à Constantinople, où elle aurait disparu dans un incendie au Ve siècle.",
+        "wiki": "Sept Merveilles du monde"
+      }
+    },
+    {
+      "q": "À quelle déesse était dédié le grand temple d'Éphèse, l'une des Sept Merveilles ?",
+      "choix": ["Artémis", "Athéna", "Héra", "Aphrodite"],
+      "fiche": {
+        "titre": "Temple d'Artémis à Éphèse",
+        "texte": "Le temple d'Artémis à Éphèse, cité grecque d'Asie Mineure située dans l'actuelle Turquie, était l'un des plus grands sanctuaires du monde antique. Son premier grand édifice de marbre aurait été financé en partie par le roi de Lydie Crésus, au VIe siècle av. J.-C. Détruit puis reconstruit sur un plan comparable, il comptait plus d'une centaine de colonnes et attirait pèlerins et voyageurs de tout le monde grec. Il ne subsiste aujourd'hui sur le site qu'une seule colonne, remontée à partir de fragments.",
+        "wiki": "Éphèse"
+      }
+    },
+    {
+      "q": "Le mot « mausolée » vient du nom de quel souverain, dont le tombeau était une merveille ?",
+      "choix": ["Mausole", "Darius Ier", "Crésus", "Midas"],
+      "fiche": {
+        "titre": "Mausolée d'Halicarnasse",
+        "texte": "Le mausolée d'Halicarnasse était le tombeau monumental de Mausole, satrape de Carie pour le compte de l'Empire perse, mort vers 353 av. J.-C. Sa veuve, qui était aussi sa sœur, Artémise II, poursuivit sa construction en faisant appel aux plus grands sculpteurs grecs de l'époque. Haut d'environ 45 mètres, l'édifice était si célèbre que le nom de Mausole a donné le mot « mausolée », qui désigne depuis tout tombeau monumental. Ruiné par des séismes, il fut en partie démantelé par les chevaliers de Saint-Jean.",
+        "wiki": "Mausolée d'Halicarnasse"
+      }
+    },
+    {
+      "q": "Quel roi de Babylone aurait fait aménager les jardins suspendus pour son épouse ?",
+      "choix": ["Nabuchodonosor II", "Hammurabi", "Sargon II", "Assurbanipal"],
+      "fiche": {
+        "titre": "Nabuchodonosor II",
+        "texte": "Nabuchodonosor II est le plus célèbre roi de l'Empire néo-babylonien, qui régna de 605 à 562 av. J.-C. Il fit de Babylone une capitale grandiose, avec la porte d'Ishtar et ses briques émaillées bleues. Selon une tradition rapportée par le prêtre babylonien Bérose, il aurait fait aménager les jardins suspendus pour son épouse Amytis, originaire de Médie, qui regrettait les montagnes verdoyantes de son pays. Il est aussi connu pour la prise de Jérusalem et la déportation des Judéens à Babylone.",
+        "wiki": "Nabuchodonosor II"
+      }
+    },
+    {
+      "q": "Quel homme incendia le temple d'Artémis à Éphèse en 356 av. J.-C. pour devenir célèbre ?",
+      "choix": ["Érostrate", "Pausanias", "Éphialtès", "Zoïle"],
+      "fiche": {
+        "titre": "Érostrate",
+        "texte": "Érostrate est un Grec d'Éphèse qui, en 356 av. J.-C., incendia le temple d'Artémis dans le seul but de rendre son nom immortel. Pour le punir, les Éphésiens le condamnèrent à mort et auraient interdit de prononcer son nom, sans succès puisque l'historien Théopompe le rapporta. Selon Plutarque, l'incendie aurait eu lieu la nuit même de la naissance d'Alexandre le Grand. Depuis, on parle de « complexe d'Érostrate » pour désigner le désir de célébrité à tout prix, même par un acte criminel.",
+        "wiki": "Érostrate"
+      }
+    },
+    {
+      "q": "Quel architecte grec a construit le phare d'Alexandrie ?",
+      "choix": ["Sostrate de Cnide", "Hippodamos de Milet", "Ictinos", "Callicratès"],
+      "fiche": {
+        "titre": "Sostrate de Cnide",
+        "texte": "Sostrate de Cnide est un architecte grec du IIIe siècle av. J.-C., auquel la tradition attribue la construction du phare d'Alexandrie, sous les règnes de Ptolémée Ier et de Ptolémée II. Selon l'historien Strabon, une inscription gravée sur l'édifice portait son nom et dédiait le monument au salut des navigateurs. Une anecdote rapportée par Lucien de Samosate prétend qu'il aurait caché son nom sous un enduit portant celui du roi, afin qu'il réapparaisse une fois le plâtre effrité.",
+        "wiki": "Sostrate de Cnide"
+      }
+    }
+  ]
+}

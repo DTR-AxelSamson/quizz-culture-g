@@ -1,0 +1,99 @@
+{
+  "id": "patisserie",
+  "titre": "La pâtisserie française",
+  "categorie": "Gastronomie",
+  "emoji": "🥐",
+  "accroche": "Choux, feuilletages et crèmes onctueuses : régalez-vous des grands classiques de la pâtisserie à la française.",
+  "questions": [
+    {
+      "q": "Quel gâteau en forme de couronne a été créé en hommage à une course cycliste ?",
+      "choix": ["Le paris-brest", "Le saint-honoré", "Le fraisier", "Le mille-feuille"],
+      "fiche": {
+        "titre": "Paris-brest",
+        "texte": "Le paris-brest est une pâtisserie composée d'une couronne de pâte à choux parsemée d'amandes effilées et garnie d'une crème mousseline au praliné. Il a été créé en 1910 par Louis Durand, pâtissier à Maisons-Laffitte, à la demande de Pierre Giffard, fondateur de la course cycliste Paris-Brest-Paris, lancée en 1891. Sa forme circulaire évoque une roue de bicyclette. Devenu un grand classique des vitrines, il a été revisité par de nombreux chefs pâtissiers contemporains.",
+        "wiki": "Paris-Brest"
+      }
+    },
+    {
+      "q": "Quelle tarte aux pommes caramélisées est cuite à l'envers, la pâte au-dessus ?",
+      "choix": ["La tarte Tatin", "La tarte normande", "La tarte Bourdaloue", "La tarte alsacienne"],
+      "fiche": {
+        "titre": "Tarte Tatin",
+        "texte": "La tarte Tatin est une tarte aux pommes caramélisées au beurre et au sucre, cuite avec la pâte posée par-dessus les fruits, puis retournée au moment de servir. Elle doit son nom aux sœurs Stéphanie et Caroline Tatin, qui tenaient un hôtel-restaurant à Lamotte-Beuvron, en Sologne, à la fin du XIXe siècle. Selon la légende, elle serait née d'une maladresse de l'une des deux sœurs, qui aurait oublié de foncer son moule avant d'y mettre les pommes. Elle a ensuite conquis les tables parisiennes.",
+        "wiki": "Tarte Tatin"
+      }
+    },
+    {
+      "q": "Quelle pâtisserie allongée en pâte à choux est fourrée de crème et nappée de fondant ?",
+      "choix": ["L'éclair", "La religieuse", "La chouquette", "Le puits d'amour"],
+      "fiche": {
+        "titre": "Éclair",
+        "texte": "L'éclair est une pâtisserie de forme allongée, réalisée en pâte à choux, fourrée d'une crème pâtissière et glacée sur le dessus de fondant de la même saveur. Les parfums les plus classiques sont le chocolat et le café. Apparu en France au XIXe siècle, il se serait d'abord appelé « pain à la duchesse ». L'origine de son nom reste incertaine : il ferait référence au reflet brillant de son glaçage, ou au fait qu'il se mange très rapidement, « en un éclair ».",
+        "wiki": "Éclair (pâtisserie)"
+      }
+    },
+    {
+      "q": "Quel gâteau à base de choux caramélisés et de crème chiboust porte le nom du saint patron des pâtissiers ?",
+      "choix": ["Le saint-honoré", "Le saint-marc", "Le croquembouche", "Le saint-michel"],
+      "fiche": {
+        "titre": "Saint-honoré",
+        "texte": "Le saint-honoré est un gâteau composé d'un fond de pâte feuilletée ou brisée, entouré d'une couronne de petits choux caramélisés et garni de crème chiboust et de crème chantilly. Il aurait été créé vers 1840 par le pâtissier Chiboust, dont la boutique était située rue Saint-Honoré, à Paris. Son nom rend hommage à la fois à cette rue et à saint Honoré, évêque d'Amiens au VIe siècle, considéré comme le saint patron des boulangers et des pâtissiers.",
+        "wiki": "Pâte à choux"
+      }
+    },
+    {
+      "q": "Quel gâteau aux couches de biscuit Joconde, crème au beurre au café et ganache au chocolat rend hommage à un monument parisien ?",
+      "choix": ["L'opéra", "Le Louvre", "Le Trocadéro", "Le Panthéon"],
+      "fiche": {
+        "titre": "Opéra",
+        "texte": "L'opéra est un gâteau rectangulaire composé de fines couches de biscuit Joconde aux amandes imbibé de sirop de café, de crème au beurre au café et de ganache au chocolat, le tout recouvert d'un glaçage au chocolat. Il aurait été popularisé en 1955 par la maison Dalloyau, à Paris, son nom évoquant les étages et les dorures de l'Opéra Garnier. Sa paternité reste toutefois disputée, le pâtissier Gaston Lenôtre ayant lui aussi revendiqué sa création. Le mot « opéra » est souvent inscrit au chocolat sur le dessus.",
+        "wiki": "Opéra (gâteau)"
+      }
+    },
+    {
+      "q": "De quelle ville bretonne le kouign-amann est-il originaire ?",
+      "choix": ["Douarnenez", "Quimper", "Pont-Aven", "Saint-Malo"],
+      "fiche": {
+        "titre": "Kouign-amann",
+        "texte": "Le kouign-amann est une pâtisserie bretonne originaire de Douarnenez, dans le Finistère. Son nom signifie « gâteau au beurre » en breton. Il aurait été créé vers 1860 par le boulanger Yves-René Scordia. Il est réalisé à partir d'une pâte à pain feuilletée avec une grande quantité de beurre et de sucre, qui caramélise à la cuisson et lui donne une croûte croustillante et un cœur fondant. Il est aujourd'hui décliné en petites portions individuelles dans de nombreuses boulangeries.",
+        "wiki": "Kouign-amann"
+      }
+    },
+    {
+      "q": "Quelle actrice aurait suggéré le nom de la tarte tropézienne ?",
+      "choix": ["Brigitte Bardot", "Jeanne Moreau", "Catherine Deneuve", "Romy Schneider"],
+      "fiche": {
+        "titre": "Tarte tropézienne",
+        "texte": "La tarte tropézienne est une brioche ronde garnie d'une crème onctueuse et parsemée de sucre perlé, créée à Saint-Tropez par le pâtissier d'origine polonaise Alexandre Micka, qui se serait inspiré d'une recette de sa grand-mère. Au milieu des années 1950, il est chargé de nourrir l'équipe du film « Et Dieu… créa la femme ». Selon la légende, Brigitte Bardot, vedette du film, lui aurait suggéré de baptiser son gâteau « tarte de Saint-Tropez », devenue la tarte tropézienne. Le nom est aujourd'hui une marque déposée.",
+        "wiki": "Tarte tropézienne"
+      }
+    },
+    {
+      "q": "Quelle ville de la Meuse est réputée pour être le berceau de la madeleine ?",
+      "choix": ["Commercy", "Verdun", "Bar-le-Duc", "Saint-Mihiel"],
+      "fiche": {
+        "titre": "Madeleine de Commercy",
+        "texte": "La madeleine est un petit gâteau moelleux en forme de coquillage, reconnaissable à sa bosse caractéristique. La ville de Commercy, dans la Meuse, en revendique l'origine. Selon la légende, une jeune servante prénommée Madeleine l'aurait confectionnée en 1755 pour le roi de Pologne Stanislas Leszczynski, alors duc de Lorraine, lors d'un séjour au château de Commercy. Le gâteau est devenu un symbole littéraire grâce à Marcel Proust, qui évoque dans « Du côté de chez Swann » le souvenir ressurgi d'une madeleine trempée dans du thé.",
+        "wiki": "Madeleine (gâteau)"
+      }
+    },
+    {
+      "q": "Quel chef pâtissier du début du XIXe siècle, au service de Talleyrand, était célèbre pour ses pièces montées architecturales ?",
+      "choix": ["Antonin Carême", "Auguste Escoffier", "Gaston Lenôtre", "Pierre Hermé"],
+      "fiche": {
+        "titre": "Antonin Carême",
+        "texte": "Marie-Antoine Carême, dit Antonin Carême, est un cuisinier et pâtissier français né en 1784 et mort en 1833. Abandonné enfant, il fait son apprentissage chez le pâtissier Bailly à Paris, où il s'inspire de gravures d'architecture pour réaliser de spectaculaires pièces montées. Il entre au service de Talleyrand, puis travaille pour le futur roi George IV d'Angleterre, le tsar Alexandre Ier et le baron James de Rothschild. Auteur du « Pâtissier pittoresque », il est considéré comme l'un des fondateurs de la grande cuisine française.",
+        "wiki": "Marie-Antoine Carême"
+      }
+    },
+    {
+      "q": "Quelle maison parisienne, fondée rue Royale en 1862, a popularisé le macaron garni de ganache ?",
+      "choix": ["Ladurée", "Fauchon", "Dalloyau", "Stohrer"],
+      "fiche": {
+        "titre": "Ladurée et le macaron parisien",
+        "texte": "Ladurée est une maison de pâtisserie fondée en 1862 par Louis-Ernest Ladurée, rue Royale, à Paris. Elle est célèbre pour avoir popularisé le macaron parisien, composé de deux coques lisses à base de poudre d'amandes, de sucre et de blancs d'œufs, réunies par une ganache. L'idée d'assembler ainsi deux coques est généralement attribuée à Pierre Desfontaines, petit-cousin du fondateur, au début du XXe siècle. Auparavant, les macarons, connus en France depuis la Renaissance, se dégustaient simples.",
+        "wiki": "Macaron"
+      }
+    }
+  ]
+}

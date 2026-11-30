@@ -1,0 +1,99 @@
+{
+  "id": "guerre-secession",
+  "titre": "La guerre de Sécession",
+  "categorie": "Histoire",
+  "emoji": "🇺🇸",
+  "accroche": "Nordistes contre sudistes : revivez la guerre civile qui a déchiré les États-Unis et aboli l'esclavage.",
+  "questions": [
+    {
+      "q": "Quel président des États-Unis dirige le Nord pendant la guerre de Sécession ?",
+      "choix": ["Abraham Lincoln", "George Washington", "Ulysses S. Grant", "Thomas Jefferson"],
+      "fiche": {
+        "titre": "Abraham Lincoln",
+        "texte": "Abraham Lincoln est le seizième président des États-Unis. Avocat de l'Illinois, membre du jeune Parti républicain hostile à l'extension de l'esclavage, il est élu en novembre 1860. Son élection provoque la sécession de plusieurs États du Sud, puis la guerre. Lincoln conduit l'Union pendant tout le conflit et proclame en 1863 l'émancipation des esclaves dans les territoires rebelles. Réélu en 1864, il est assassiné en avril 1865, quelques jours après la fin des principaux combats.",
+        "wiki": "Abraham Lincoln"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on les partisans des États du Sud qui ont fait sécession ?",
+      "choix": ["Les confédérés", "Les fédéraux", "Les unionistes", "Les loyalistes"],
+      "fiche": {
+        "titre": "États confédérés d'Amérique",
+        "texte": "Les États confédérés d'Amérique sont formés en février 1861 par des États esclavagistes du Sud qui ont proclamé leur sécession après l'élection d'Abraham Lincoln. Ils sont finalement onze, dont la Virginie, la Géorgie et le Texas, et installent leur capitale à Richmond, en Virginie. Leurs soldats, les confédérés, portaient le plus souvent un uniforme gris, face aux uniformes bleus de l'armée de l'Union. Jamais reconnue par les puissances étrangères, la Confédération disparaît avec sa défaite en 1865.",
+        "wiki": "États confédérés d'Amérique"
+      }
+    },
+    {
+      "q": "Quelle question est au cœur du conflit entre le Nord et le Sud ?",
+      "choix": ["L'esclavage", "Le vote des femmes", "La prohibition de l'alcool", "L'achat de l'Alaska"],
+      "fiche": {
+        "titre": "Esclavage aux États-Unis",
+        "texte": "L'esclavage est au cœur de la guerre de Sécession. En 1860, environ quatre millions de personnes d'origine africaine sont réduites en esclavage aux États-Unis, essentiellement dans les plantations de coton, de tabac et de canne à sucre du Sud. Les États du Nord l'ont progressivement aboli et s'opposent à son extension aux nouveaux territoires de l'Ouest. Le roman « La Case de l'oncle Tom », de Harriet Beecher Stowe, publié en 1852, avait contribué à mobiliser l'opinion du Nord contre cette institution.",
+        "wiki": "Esclavage aux États-Unis"
+      }
+    },
+    {
+      "q": "Quel général commandait l'armée confédérée de Virginie du Nord ?",
+      "choix": ["Robert E. Lee", "Ulysses S. Grant", "George McClellan", "George Meade"],
+      "fiche": {
+        "titre": "Robert E. Lee",
+        "texte": "Robert Edward Lee est un officier virginien, diplômé de l'académie militaire de West Point. En 1861, il refuse le commandement des armées de l'Union et choisit de suivre son État natal, la Virginie, dans la sécession. Nommé à la tête de l'armée de Virginie du Nord en 1862, il remporte d'éclatantes victoires, comme Fredericksburg et Chancellorsville, qui font de lui le plus célèbre des généraux sudistes. Contraint de capituler en avril 1865, il devient ensuite président d'un collège de Virginie et meurt en 1870.",
+        "wiki": "Robert Lee"
+      }
+    },
+    {
+      "q": "Quelle bataille de juillet 1863, livrée en Pennsylvanie, marque un tournant de la guerre ?",
+      "choix": ["Gettysburg", "Antietam", "Bull Run", "Shiloh"],
+      "fiche": {
+        "titre": "Bataille de Gettysburg",
+        "texte": "La bataille de Gettysburg se déroule du 1er au 3 juillet 1863 en Pennsylvanie. L'armée nordiste du général Meade y repousse l'invasion du Nord tentée par les confédérés, notamment lors de la charge meurtrière dite « de Pickett », le dernier jour. Avec plus de 50 000 tués, blessés et disparus, c'est la bataille la plus sanglante du conflit. En novembre 1863, Lincoln y prononce le célèbre discours de Gettysburg, définissant la démocratie comme le gouvernement « du peuple, par le peuple, pour le peuple ».",
+        "wiki": "Bataille de Gettysburg"
+      }
+    },
+    {
+      "q": "Où le président Lincoln est-il assassiné le 14 avril 1865 ?",
+      "choix": ["Au théâtre Ford", "À la Maison-Blanche", "Au Capitole", "À la gare de Baltimore"],
+      "fiche": {
+        "titre": "Assassinat d'Abraham Lincoln",
+        "texte": "Le 14 avril 1865, cinq jours après la capitulation de la principale armée sudiste, Abraham Lincoln assiste à une représentation au théâtre Ford, à Washington. L'acteur John Wilkes Booth, sympathisant de la cause confédérée, pénètre dans la loge présidentielle et lui tire une balle dans la tête. Le président meurt le lendemain matin dans une maison située en face du théâtre. Booth est abattu douze jours plus tard en Virginie. Lincoln est le premier président américain assassiné.",
+        "wiki": "Assassinat d'Abraham Lincoln"
+      }
+    },
+    {
+      "q": "Quel fort de Caroline du Sud essuie les premiers tirs de la guerre, en avril 1861 ?",
+      "choix": ["Fort Sumter", "Fort Alamo", "Fort Knox", "Fort McHenry"],
+      "fiche": {
+        "titre": "Bataille de Fort Sumter",
+        "texte": "Fort Sumter est une forteresse fédérale située sur un îlot à l'entrée du port de Charleston, en Caroline du Sud, premier État à avoir fait sécession. Le 12 avril 1861, les canons confédérés ouvrent le feu sur la petite garnison de l'Union qui refuse de l'évacuer. Après plus d'une journée de bombardement, le commandant du fort, le major Robert Anderson, capitule sans avoir perdu un seul homme au combat. Cet épisode marque le début de la guerre de Sécession et pousse quatre autres États du Sud à rejoindre la Confédération.",
+        "wiki": "Bataille de Fort Sumter"
+      }
+    },
+    {
+      "q": "Dans quel village de Virginie le général Lee capitule-t-il devant Grant, le 9 avril 1865 ?",
+      "choix": ["Appomattox Court House", "Fredericksburg", "Petersburg", "Harpers Ferry"],
+      "fiche": {
+        "titre": "Capitulation d'Appomattox",
+        "texte": "Le 9 avril 1865, encerclé par les forces nordistes après avoir dû abandonner Richmond, le général Robert E. Lee rend son armée au général Ulysses S. Grant dans la maison de Wilmer McLean, à Appomattox Court House, en Virginie. Grant accorde des conditions généreuses : les soldats sudistes peuvent rentrer chez eux en conservant leurs chevaux. Si d'autres armées confédérées ne se rendent que dans les semaines suivantes, cette reddition marque en pratique la fin de la guerre de Sécession.",
+        "wiki": "Guerre de Sécession"
+      }
+    },
+    {
+      "q": "Quel amendement de la Constitution américaine abolit l'esclavage en 1865 ?",
+      "choix": ["Le 13e amendement", "Le 14e amendement", "Le 15e amendement", "Le 19e amendement"],
+      "fiche": {
+        "titre": "Treizième amendement",
+        "texte": "Le treizième amendement de la Constitution des États-Unis abolit l'esclavage et la servitude involontaire sur l'ensemble du territoire, sauf en punition d'un crime. Voté par le Sénat en 1864, puis par la Chambre des représentants le 31 janvier 1865 sous l'impulsion de Lincoln, il entre en vigueur en décembre 1865 après sa ratification par les trois quarts des États. Il complète la proclamation d'émancipation de 1863, qui ne concernait que les territoires en rébellion. Les 14e et 15e amendements accorderont ensuite la citoyenneté et le droit de vote aux anciens esclaves.",
+        "wiki": "Treizième amendement de la Constitution des États-Unis"
+      }
+    },
+    {
+      "q": "Quel général nordiste mène en 1864 la dévastatrice « marche vers la mer » à travers la Géorgie ?",
+      "choix": ["William T. Sherman", "Philip Sheridan", "George Meade", "Ambrose Burnside"],
+      "fiche": {
+        "titre": "William Tecumseh Sherman",
+        "texte": "William Tecumseh Sherman est un général de l'Union, proche collaborateur de Grant. Après avoir pris Atlanta en septembre 1864, il lance avec environ 60 000 hommes la « marche vers la mer », qui traverse la Géorgie jusqu'au port de Savannah, atteint en décembre. Son armée vit sur le pays et détruit méthodiquement voies ferrées, entrepôts et plantations pour briser l'économie et le moral du Sud. Cette stratégie de guerre totale fait de lui une figure honnie dans les anciens États confédérés.",
+        "wiki": "William Tecumseh Sherman"
+      }
+    }
+  ]
+}

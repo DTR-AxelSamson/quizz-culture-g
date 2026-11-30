@@ -1,0 +1,99 @@
+{
+  "id": "regions-france",
+  "titre": "Les régions françaises",
+  "categorie": "Géographie",
+  "emoji": "🗺️",
+  "accroche": "Fusions, nouveaux noms et chefs-lieux : connaissez-vous vraiment la carte des régions issue de la réforme de 2016 ?",
+  "questions": [
+    {
+      "q": "Quelle ville est le chef-lieu de la région Bretagne ?",
+      "choix": ["Rennes", "Brest", "Nantes", "Quimper"],
+      "fiche": {
+        "titre": "Rennes",
+        "texte": "Rennes est le chef-lieu de la région Bretagne et la préfecture du département d'Ille-et-Vilaine, au confluent de l'Ille et de la Vilaine. Ancienne capitale du duché de Bretagne, elle a accueilli à partir du XVIe siècle le Parlement de Bretagne, dont le palais, ravagé par un incendie en 1994 puis restauré, reste son monument le plus célèbre. Ville universitaire très dynamique, elle est l'une des métropoles les plus jeunes de France. Nantes, ancienne cité des ducs, appartient quant à elle aux Pays de la Loire.",
+        "wiki": "Rennes"
+      }
+    },
+    {
+      "q": "Combien de régions compte la France métropolitaine depuis la réforme entrée en vigueur en 2016 ?",
+      "choix": ["13", "12", "18", "22"],
+      "fiche": {
+        "titre": "Régions françaises",
+        "texte": "La France métropolitaine compte 13 régions depuis le 1er janvier 2016, date d'entrée en vigueur de la loi du 16 janvier 2015 relative à la délimitation des régions. Cette réforme a ramené leur nombre de 22 à 13 en fusionnant plusieurs d'entre elles, afin de créer des ensembles plus grands, comparables aux régions des autres pays européens. En y ajoutant les cinq régions d'outre-mer, la France compte au total 18 régions. Certaines régions n'ont pas été modifiées, comme la Bretagne, l'Île-de-France ou la Corse.",
+        "wiki": "Région française"
+      }
+    },
+    {
+      "q": "De quelle région Marseille est-elle le chef-lieu ?",
+      "choix": ["Provence-Alpes-Côte d'Azur", "Auvergne-Rhône-Alpes", "Corse", "Pays de la Loire"],
+      "fiche": {
+        "titre": "Provence-Alpes-Côte d'Azur",
+        "texte": "Provence-Alpes-Côte d'Azur, souvent abrégée en PACA et désignée sous le nom de « Région Sud » par son conseil régional, est une région du sud-est de la France dont le chef-lieu est Marseille. Elle regroupe six départements, des Alpes du Sud jusqu'à la Méditerranée, et n'a pas été modifiée par la réforme de 2016. Elle comprend des villes comme Nice, Toulon, Avignon et Aix-en-Provence, et des sites célèbres comme les gorges du Verdon, le mont Ventoux et les calanques.",
+        "wiki": "Provence-Alpes-Côte d'Azur"
+      }
+    },
+    {
+      "q": "Quelle région est née de la fusion de l'Alsace, de la Lorraine et de Champagne-Ardenne ?",
+      "choix": ["Le Grand Est", "Bourgogne-Franche-Comté", "Auvergne-Rhône-Alpes", "La Normandie"],
+      "fiche": {
+        "titre": "Grand Est",
+        "texte": "Le Grand Est est une région du nord-est de la France créée le 1er janvier 2016 par la fusion de trois anciennes régions : l'Alsace, la Lorraine et Champagne-Ardenne. Son chef-lieu est Strasbourg, qui accueille aussi le Parlement européen. Elle compte dix départements et partage des frontières avec la Belgique, le Luxembourg, l'Allemagne et la Suisse. Elle abrite notamment le vignoble de Champagne, la cathédrale de Reims et la place Stanislas de Nancy. Son nom a été officialisé en 2016.",
+        "wiki": "Grand Est"
+      }
+    },
+    {
+      "q": "Quelle ville est le chef-lieu de la région Centre-Val de Loire ?",
+      "choix": ["Orléans", "Tours", "Blois", "Bourges"],
+      "fiche": {
+        "titre": "Orléans",
+        "texte": "Orléans est le chef-lieu de la région Centre-Val de Loire et la préfecture du Loiret. Située sur la Loire, au point le plus septentrional de son cours, elle est célèbre pour avoir été délivrée du siège anglais par Jeanne d'Arc en 1429, ce qui vaut à l'héroïne son surnom de « Pucelle d'Orléans ». La région Centre, dont elle est le chef-lieu, a ajouté « Val de Loire » à son nom en 2015, sans modifier ses limites lors de la réforme territoriale. Elle compte six départements.",
+        "wiki": "Orléans"
+      }
+    },
+    {
+      "q": "Quel nom a reçu la région issue de la fusion du Nord-Pas-de-Calais et de la Picardie ?",
+      "choix": ["Hauts-de-France", "Nord-Picardie", "Flandre-Artois", "Grand Nord"],
+      "fiche": {
+        "titre": "Hauts-de-France",
+        "texte": "Les Hauts-de-France sont une région du nord de la France issue de la fusion, au 1er janvier 2016, des régions Nord-Pas-de-Calais et Picardie. D'abord désignée par la juxtaposition de ces deux noms, elle reçoit officiellement son nom actuel la même année, après une consultation des habitants. Son chef-lieu est Lille. Elle regroupe cinq départements : le Nord, le Pas-de-Calais, la Somme, l'Aisne et l'Oise. Très densément peuplée, elle borde la Manche et la mer du Nord et partage une longue frontière avec la Belgique.",
+        "wiki": "Hauts-de-France"
+      }
+    },
+    {
+      "q": "Quelle est la plus vaste région de France métropolitaine ?",
+      "choix": ["La Nouvelle-Aquitaine", "L'Occitanie", "Auvergne-Rhône-Alpes", "Le Grand Est"],
+      "fiche": {
+        "titre": "Nouvelle-Aquitaine",
+        "texte": "La Nouvelle-Aquitaine est la plus vaste région de France métropolitaine, avec plus de 84 000 kilomètres carrés, soit une superficie supérieure à celle de l'Autriche. Créée en 2016 par la fusion de trois anciennes régions, elle s'étend des Pyrénées et du Pays basque jusqu'au Poitou, le long de la côte atlantique. Son chef-lieu est Bordeaux. Elle compte douze départements et abrite notamment la dune du Pilat, l'estuaire de la Gironde et de prestigieux vignobles. À l'échelle nationale, seule la Guyane est plus étendue.",
+        "wiki": "Nouvelle-Aquitaine"
+      }
+    },
+    {
+      "q": "Combien de départements compte la région Île-de-France ?",
+      "choix": ["8", "6", "7", "10"],
+      "fiche": {
+        "titre": "Île-de-France",
+        "texte": "L'Île-de-France est la région la plus peuplée de France, avec plus de 12 millions d'habitants, soit près d'un Français sur cinq, sur une superficie relativement modeste. Elle compte huit départements : Paris, les trois départements de la petite couronne, les Hauts-de-Seine, la Seine-Saint-Denis et le Val-de-Marne, et ceux de la grande couronne, la Seine-et-Marne, les Yvelines, l'Essonne et le Val-d'Oise. Cette organisation date de la réforme de 1964, qui a démembré les anciens départements de la Seine et de la Seine-et-Oise.",
+        "wiki": "Île-de-France"
+      }
+    },
+    {
+      "q": "Quelle région de France métropolitaine compte le plus grand nombre de départements ?",
+      "choix": ["L'Occitanie", "La Nouvelle-Aquitaine", "Auvergne-Rhône-Alpes", "Le Grand Est"],
+      "fiche": {
+        "titre": "Occitanie",
+        "texte": "L'Occitanie est la région de France métropolitaine qui compte le plus de départements : treize, de l'Ariège au Gard, en passant par la Haute-Garonne, la Lozère et les Pyrénées-Orientales. Elle est née en 2016 de la fusion du Languedoc-Roussillon et de Midi-Pyrénées, et son nom, choisi après une consultation, fait référence aux pays de langue d'oc. Son chef-lieu est Toulouse. Elle s'étend des Pyrénées au Massif central et à la Méditerranée, et abrite la cité de Carcassonne et le pont du Gard.",
+        "wiki": "Occitanie (région administrative)"
+      }
+    },
+    {
+      "q": "Quelle ancienne région, fondue dans la Nouvelle-Aquitaine en 2016, avait Limoges pour chef-lieu ?",
+      "choix": ["Le Limousin", "Poitou-Charentes", "L'Auvergne", "L'Aquitaine"],
+      "fiche": {
+        "titre": "Limousin",
+        "texte": "Le Limousin était une région administrative du centre-ouest de la France, dont le chef-lieu était Limoges. Il regroupait trois départements : la Corrèze, la Creuse et la Haute-Vienne. Avec l'Aquitaine et Poitou-Charentes, il a fusionné le 1er janvier 2016 pour former la Nouvelle-Aquitaine. Région rurale aux paysages de plateaux et de bocage, le Limousin est réputé pour sa race bovine, ses porcelaines de Limoges, la tapisserie d'Aubusson et le plateau de Millevaches, où naissent plusieurs rivières.",
+        "wiki": "Limousin (région administrative)"
+      }
+    }
+  ]
+}

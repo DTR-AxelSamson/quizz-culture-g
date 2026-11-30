@@ -1,0 +1,99 @@
+{
+  "id": "rolling-stones",
+  "titre": "Les Rolling Stones",
+  "categorie": "Musique",
+  "emoji": "👅",
+  "accroche": "Plus de soixante ans de riffs, de scandales et de tournées géantes : êtes-vous incollable sur les « bad boys » du rock ?",
+  "questions": [
+    {
+      "q": "Qui est le chanteur des Rolling Stones depuis les débuts du groupe ?",
+      "choix": ["Mick Jagger", "Roger Daltrey", "Robert Plant", "Rod Stewart"],
+      "fiche": {
+        "titre": "Mick Jagger",
+        "texte": "Mick Jagger, né le 26 juillet 1943 à Dartford, dans le Kent, est le chanteur et leader charismatique des Rolling Stones. Ancien étudiant de la London School of Economics, il forme avec le guitariste Keith Richards l'un des tandems d'auteurs-compositeurs les plus prolifiques du rock. Sa voix, ses lèvres pulpeuses et son jeu de scène survolté ont largement façonné l'image du groupe. Également acteur et artiste solo, il a été anobli en 2003.",
+        "wiki": "Mick Jagger"
+      }
+    },
+    {
+      "q": "Que représente le célèbre logo des Rolling Stones, apparu au début des années 1970 ?",
+      "choix": ["Une bouche qui tire la langue", "Un éclair rouge", "Une guitare en flammes", "Une tête de mort"],
+      "fiche": {
+        "titre": "Le logo à la langue",
+        "texte": "Le logo des Rolling Stones, une bouche aux lèvres rouges qui tire la langue, a été dessiné en 1970 par le graphiste britannique John Pasche, alors étudiant, à la demande de Mick Jagger. Il apparaît pour la première fois en 1971 sur l'album « Sticky Fingers », dont la pochette conçue par Andy Warhol comportait une vraie fermeture éclair. Symbole d'insolence et de provocation, cette langue tirée est devenue l'un des logos les plus reconnaissables de l'histoire de la musique.",
+        "wiki": "Sticky Fingers"
+      }
+    },
+    {
+      "q": "Quel tube de 1965 s'ouvre sur un riff de guitare saturée devenu légendaire ?",
+      "choix": ["« Satisfaction »", "« Angie »", "« Start Me Up »", "« Brown Sugar »"],
+      "fiche": {
+        "titre": "(I Can't Get No) Satisfaction",
+        "texte": "« (I Can't Get No) Satisfaction » est une chanson des Rolling Stones sortie en 1965, signée Mick Jagger et Keith Richards. Son riff, joué à la guitare avec une pédale fuzz, serait venu à Richards pendant son sommeil, dans une chambre d'hôtel en Floride, et il l'aurait enregistré à moitié endormi sur un magnétophone. Ses paroles dénoncent la frustration et la société de consommation. Premier numéro un du groupe aux États-Unis, le titre est régulièrement classé parmi les plus grandes chansons rock de tous les temps.",
+        "wiki": "(I Can't Get No) Satisfaction"
+      }
+    },
+    {
+      "q": "En quelle année les Rolling Stones donnent-ils leur premier concert, au Marquee Club de Londres ?",
+      "choix": ["1962", "1958", "1965", "1968"],
+      "fiche": {
+        "titre": "Les débuts des Rolling Stones",
+        "texte": "Les Rolling Stones se produisent pour la première fois sous ce nom le 12 juillet 1962 au Marquee Club, à Londres, au cœur de la scène blues britannique. Le groupe se stabilise au début de 1963, puis est pris en main par le jeune manager Andrew Loog Oldham, qui cultive son image de mauvais garçons en opposition aux Beatles. Leur premier single, « Come On », une reprise de Chuck Berry, paraît en juin 1963. Commence alors une carrière d'une longévité exceptionnelle.",
+        "wiki": "The Rolling Stones"
+      }
+    },
+    {
+      "q": "Quel batteur, mort en 2021, a tenu les baguettes des Stones pendant près de soixante ans ?",
+      "choix": ["Charlie Watts", "Ringo Starr", "Keith Moon", "John Bonham"],
+      "fiche": {
+        "titre": "Charlie Watts",
+        "texte": "Charlie Watts, né en 1941 à Londres, rejoint les Rolling Stones en janvier 1963 et en reste le batteur jusqu'à sa mort, le 24 août 2021. Grand amateur de jazz, il apporte au groupe un jeu sobre, élégant et d'une grande régularité, souvent salué comme le socle rythmique des Stones. Discret et réputé pour son flegme, il tranchait avec l'image tapageuse de ses partenaires. Il menait parallèlement des projets jazz et était aussi connu pour son goût des costumes impeccables.",
+        "wiki": "Charlie Watts"
+      }
+    },
+    {
+      "q": "Quel membre fondateur, écarté du groupe en juin 1969, meurt noyé dans sa piscine un mois plus tard ?",
+      "choix": ["Brian Jones", "Bill Wyman", "Mick Taylor", "Ian Stewart"],
+      "fiche": {
+        "titre": "Brian Jones",
+        "texte": "Brian Jones est le fondateur et premier leader des Rolling Stones. Multi-instrumentiste doué, il enrichit les morceaux du groupe avec le sitar, le marimba ou la flûte à bec. Miné par la drogue et marginalisé par le tandem Jagger-Richards, il quitte le groupe en juin 1969. Le 3 juillet 1969, il est retrouvé noyé dans la piscine de sa propriété du Sussex, à l'âge de 27 ans. Deux jours plus tard, les Stones lui rendent hommage lors d'un concert gratuit à Hyde Park.",
+        "wiki": "Brian Jones"
+      }
+    },
+    {
+      "q": "Quelle chanson de 1968 commence par les mots « Please allow me to introduce myself » ?",
+      "choix": ["« Sympathy for the Devil »", "« Gimme Shelter »", "« Jumpin' Jack Flash »", "« Street Fighting Man »"],
+      "fiche": {
+        "titre": "Sympathy for the Devil",
+        "texte": "« Sympathy for the Devil » est la chanson qui ouvre l'album « Beggars Banquet », sorti en décembre 1968. Mick Jagger y prête sa voix au Diable lui-même, qui se présente poliment et revendique sa part dans les grands drames de l'histoire, de la crucifixion du Christ à la révolution russe. Le morceau, rythmé par des percussions samba et des « hou-hou » lancinants, a été filmé en studio par Jean-Luc Godard pour son film « One Plus One ». Il a valu au groupe une réputation sulfureuse.",
+        "wiki": "Sympathy for the Devil"
+      }
+    },
+    {
+      "q": "Quel concert gratuit en Californie, en décembre 1969, est endeuillé par un meurtre devant la scène ?",
+      "choix": ["Altamont", "Woodstock", "Monterey", "L'île de Wight"],
+      "fiche": {
+        "titre": "Festival d'Altamont",
+        "texte": "Le festival d'Altamont est un concert gratuit organisé le 6 décembre 1969 sur un circuit automobile du nord de la Californie, avec les Rolling Stones en tête d'affiche. Le service d'ordre est confié à des Hells Angels, qui multiplient les violences. Pendant le concert des Stones, un jeune spectateur noir, Meredith Hunter, est poignardé à mort par l'un d'eux. Filmé dans le documentaire « Gimme Shelter », le drame est souvent présenté comme la fin symbolique de l'utopie hippie, quatre mois après Woodstock.",
+        "wiki": "The Rolling Stones"
+      }
+    },
+    {
+      "q": "Quel bluesman a inspiré le nom du groupe avec sa chanson « Rollin' Stone » ?",
+      "choix": ["Muddy Waters", "Howlin' Wolf", "B. B. King", "Robert Johnson"],
+      "fiche": {
+        "titre": "Muddy Waters",
+        "texte": "Muddy Waters, de son vrai nom McKinley Morganfield, est un chanteur et guitariste né dans le Mississippi et installé à Chicago, considéré comme le père du blues électrique de Chicago. En 1950, il enregistre « Rollin' Stone », inspiré du proverbe selon lequel « pierre qui roule n'amasse pas mousse ». En 1962, alors qu'un journaliste lui demande au téléphone le nom de son groupe, Brian Jones aurait aperçu un disque de Muddy Waters posé au sol et improvisé le nom « The Rollin' Stones ».",
+        "wiki": "Muddy Waters"
+      }
+    },
+    {
+      "q": "Dans quelle villa de la Côte d'Azur les Stones enregistrent-ils une partie d'« Exile on Main St. » en 1971 ?",
+      "choix": ["Nellcôte", "La villa Kérylos", "La villa Ephrussi", "La villa Santo Sospir"],
+      "fiche": {
+        "titre": "Exile on Main St.",
+        "texte": "« Exile on Main St. » est un double album des Rolling Stones paru en mai 1972. Fuyant le fisc britannique, le groupe s'installe en France en 1971, et Keith Richards loue la villa Nellcôte, à Villefranche-sur-Mer, près de Nice. Une grande partie des séances s'y déroule dans le sous-sol, avec un studio mobile garé devant la maison, dans une chaleur étouffante et une atmosphère de fête permanente. D'abord accueilli froidement, l'album est aujourd'hui considéré comme l'un des chefs-d'œuvre du groupe.",
+        "wiki": "Exile on Main St."
+      }
+    }
+  ]
+}

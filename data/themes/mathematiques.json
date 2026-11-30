@@ -1,0 +1,99 @@
+{
+  "id": "mathematiques",
+  "titre": "Les nombres et les grands mathématiciens",
+  "categorie": "Sciences",
+  "emoji": "🔢",
+  "accroche": "De Pythagore à Ramanujan, partez à la rencontre des nombres fascinants et des esprits qui les ont domptés.",
+  "questions": [
+    {
+      "q": "Quelle est la valeur approchée du nombre pi ?",
+      "choix": ["3,14", "2,72", "1,62", "1,41"],
+      "fiche": {
+        "titre": "Le nombre pi",
+        "texte": "Le nombre pi, noté π, est le rapport constant entre la circonférence d'un cercle et son diamètre. Sa valeur approchée est 3,14, mais son développement décimal est infini et ne présente aucune répétition périodique : c'est un nombre irrationnel, et même transcendant, comme l'a démontré Ferdinand von Lindemann en 1882. Ce résultat a prouvé l'impossibilité de la « quadrature du cercle » à la règle et au compas. Le 14 mars, noté 3/14 dans les pays anglophones, est célébré comme la « journée de pi ».",
+        "wiki": "Pi"
+      }
+    },
+    {
+      "q": "Quel mathématicien grec a donné son nom à un théorème sur le triangle rectangle ?",
+      "choix": ["Pythagore", "Ératosthène", "Archimède", "Euclide"],
+      "fiche": {
+        "titre": "Le théorème de Pythagore",
+        "texte": "Le théorème de Pythagore énonce que, dans un triangle rectangle, le carré de la longueur de l'hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Il porte le nom de Pythagore, philosophe et mathématicien grec du VIe siècle avant notre ère, fondateur d'une école à Crotone, en Italie du Sud. La relation était pourtant déjà connue et utilisée bien avant lui, notamment par les Babyloniens. Le triplet 3, 4, 5 en est l'exemple le plus célèbre : 9 + 16 = 25.",
+        "wiki": "Théorème de Pythagore"
+      }
+    },
+    {
+      "q": "Quel est le seul nombre premier pair ?",
+      "choix": ["2", "4", "6", "0"],
+      "fiche": {
+        "titre": "Les nombres premiers",
+        "texte": "Un nombre premier est un entier naturel qui admet exactement deux diviseurs distincts : 1 et lui-même. Les premiers d'entre eux sont 2, 3, 5, 7, 11 et 13. Le nombre 2 est le seul nombre premier pair, puisque tous les autres nombres pairs sont divisibles par 2. Le nombre 1, qui n'a qu'un seul diviseur, n'est pas considéré comme premier. Tout entier supérieur à 1 se décompose de façon unique en produit de nombres premiers, ce qui en fait les « briques » de l'arithmétique.",
+        "wiki": "Nombre premier"
+      }
+    },
+    {
+      "q": "Quel savant grec se serait écrié « Eurêka ! » en sortant de son bain ?",
+      "choix": ["Archimède", "Euclide", "Thalès", "Ératosthène"],
+      "fiche": {
+        "titre": "Archimède",
+        "texte": "Archimède est un savant grec du IIIe siècle avant notre ère, né à Syracuse, en Sicile. Selon la légende, il aurait découvert dans son bain le principe de la poussée qu'exerce un liquide sur un corps immergé, et serait sorti nu dans la rue en criant « Eurêka ! », c'est-à-dire « J'ai trouvé ! ». Mathématicien de génie, il calcula une excellente approximation de pi et étudia les leviers et les sphères. Il aurait été tué par un soldat romain lors de la prise de Syracuse, en 212 avant notre ère.",
+        "wiki": "Archimède"
+      }
+    },
+    {
+      "q": "Quel mathématicien grec est l'auteur des « Éléments », traité de géométrie étudié pendant plus de deux millénaires ?",
+      "choix": ["Euclide", "Thalès", "Diophante", "Ptolémée"],
+      "fiche": {
+        "titre": "Euclide",
+        "texte": "Euclide est un mathématicien grec qui vécut à Alexandrie vers 300 avant notre ère. Il est l'auteur des « Éléments », un traité en treize livres qui rassemble les connaissances géométriques et arithmétiques de son temps et les déduit rigoureusement d'un petit nombre de définitions et d'axiomes. On y trouve notamment la démonstration de l'infinité des nombres premiers. L'ouvrage fut l'un des livres les plus copiés, traduits et étudiés de l'histoire, servant de manuel jusqu'au XIXe siècle. La géométrie « euclidienne » porte son nom.",
+        "wiki": "Euclide"
+      }
+    },
+    {
+      "q": "Quelle lettre grecque désigne habituellement le nombre d'or, environ 1,618 ?",
+      "choix": ["Phi", "Pi", "Psi", "Oméga"],
+      "fiche": {
+        "titre": "Le nombre d'or",
+        "texte": "Le nombre d'or est le nombre égal à (1 + √5) / 2, soit environ 1,618. Il correspond à une proportion dans laquelle le rapport entre le tout et la plus grande partie est égal au rapport entre la plus grande et la plus petite. Il est traditionnellement désigné par la lettre grecque phi (φ), en hommage au sculpteur athénien Phidias. Le moine italien Luca Pacioli lui consacra en 1509 un ouvrage intitulé « De divina proportione ». Sa présence supposée dans de nombreux monuments et œuvres d'art est souvent exagérée.",
+        "wiki": "Nombre d'or"
+      }
+    },
+    {
+      "q": "Quel mathématicien italien a donné son nom à la suite 1, 1, 2, 3, 5, 8, 13… ?",
+      "choix": ["Fibonacci", "Cardan", "Tartaglia", "Galilée"],
+      "fiche": {
+        "titre": "Leonardo Fibonacci",
+        "texte": "Leonardo Fibonacci, aussi appelé Léonard de Pise, est un mathématicien italien du début du XIIIe siècle. Dans son « Liber abaci », paru en 1202, il contribue à diffuser en Europe les chiffres indo-arabes et le calcul écrit. Il y pose un problème de reproduction de lapins dont la solution est la suite qui porte son nom : chaque terme est la somme des deux précédents. Le rapport entre deux termes consécutifs se rapproche du nombre d'or, et cette suite se retrouve dans la disposition des graines de tournesol ou des écailles de pommes de pin.",
+        "wiki": "Leonardo Fibonacci"
+      }
+    },
+    {
+      "q": "Quel mathématicien français a laissé en marge d'un livre un célèbre théorème resté sans démonstration pendant plus de 350 ans ?",
+      "choix": ["Pierre de Fermat", "Blaise Pascal", "René Descartes", "Joseph-Louis Lagrange"],
+      "fiche": {
+        "titre": "Le dernier théorème de Fermat",
+        "texte": "Le dernier théorème de Fermat affirme qu'il n'existe pas de nombres entiers strictement positifs x, y et z tels que x puissance n plus y puissance n égale z puissance n, dès que n est supérieur à 2. Vers 1637, le magistrat toulousain Pierre de Fermat l'écrit dans la marge d'un exemplaire de l'« Arithmétique » de Diophante, ajoutant qu'il en a trouvé une démonstration « merveilleuse » que la marge est trop étroite pour contenir. Il a fallu attendre 1994 pour que le Britannique Andrew Wiles en livre enfin une preuve complète.",
+        "wiki": "Dernier théorème de Fermat"
+      }
+    },
+    {
+      "q": "Quel jeune mathématicien français, pionnier de la théorie des groupes, est mort en duel à 20 ans en 1832 ?",
+      "choix": ["Évariste Galois", "Niels Henrik Abel", "Augustin Cauchy", "Sophie Germain"],
+      "fiche": {
+        "titre": "Évariste Galois",
+        "texte": "Évariste Galois est un mathématicien français né en 1811 et mort le 31 mai 1832, à seulement 20 ans, des suites d'un duel. Républicain fervent, il fut emprisonné à plusieurs reprises sous la monarchie de Juillet. La veille du duel, il aurait rédigé fiévreusement une lettre à son ami Auguste Chevalier pour résumer ses découvertes. Ses travaux sur la résolution des équations algébriques, incompris de son vivant, furent publiés par Joseph Liouville en 1846. Ils fondent ce que l'on appelle aujourd'hui la théorie de Galois et ont ouvert la voie à l'algèbre moderne.",
+        "wiki": "Évariste Galois"
+      }
+    },
+    {
+      "q": "Quel mathématicien indien autodidacte, invité à Cambridge par G. H. Hardy, est associé au nombre 1729 ?",
+      "choix": ["Srinivasa Ramanujan", "Aryabhata", "Brahmagupta", "Bhaskara"],
+      "fiche": {
+        "titre": "Srinivasa Ramanujan",
+        "texte": "Srinivasa Ramanujan est un mathématicien indien né en 1887, largement autodidacte, qui envoie en 1913 une lettre remplie de formules étonnantes au mathématicien britannique G. H. Hardy. Celui-ci le fait venir à Cambridge, où ils collaborent sur la théorie des nombres. Selon une anecdote célèbre, Hardy lui rendit visite à l'hôpital dans un taxi portant le numéro 1729, qu'il jugeait banal ; Ramanujan aurait aussitôt répondu qu'il s'agit du plus petit nombre s'écrivant de deux façons comme somme de deux cubes. Il meurt en 1920, à seulement 32 ans.",
+        "wiki": "Srinivasa Ramanujan"
+      }
+    }
+  ]
+}

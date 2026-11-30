@@ -1,0 +1,99 @@
+{
+  "id": "resistance",
+  "titre": "La Résistance française",
+  "categorie": "Histoire",
+  "emoji": "✊",
+  "accroche": "Messages codés, maquis et réseaux clandestins : rendez hommage à ceux qui ont refusé l'Occupation.",
+  "questions": [
+    {
+      "q": "Depuis quelle ville le général de Gaulle lance-t-il son appel du 18 juin 1940 ?",
+      "choix": ["Londres", "Alger", "Bordeaux", "Paris"],
+      "fiche": {
+        "titre": "Appel du 18 Juin",
+        "texte": "L'appel du 18 Juin est le discours prononcé le 18 juin 1940 par le général Charles de Gaulle au micro de la BBC, à Londres, où il s'est réfugié la veille. Alors que le maréchal Pétain vient d'annoncer qu'il faut cesser le combat, de Gaulle refuse la défaite et invite les militaires et les ingénieurs français présents en Grande-Bretagne à le rejoindre. Peu entendu sur le moment, ce texte est considéré comme l'acte fondateur de la France libre et de la Résistance extérieure.",
+        "wiki": "Appel du 18 Juin"
+      }
+    },
+    {
+      "q": "Quel symbole le général de Gaulle choisit-il pour emblème de la France libre ?",
+      "choix": ["La croix de Lorraine", "La fleur de lys", "Le coq gaulois", "La croix de Malte"],
+      "fiche": {
+        "titre": "Croix de Lorraine",
+        "texte": "La croix de Lorraine est une croix à deux traverses horizontales, longtemps associée aux ducs de Lorraine. En juillet 1940, elle est choisie comme emblème de la France libre, en réponse à la croix gammée nazie, sur proposition du vice-amiral Muselier. Arborée sur les drapeaux, les insignes et les avions des Forces françaises libres, elle devient le symbole de la Résistance et du gaullisme. Un immense mémorial en forme de croix de Lorraine a été érigé en 1972 à Colombey-les-Deux-Églises, où repose le général de Gaulle.",
+        "wiki": "Croix de Lorraine"
+      }
+    },
+    {
+      "q": "Quel ancien préfet, envoyé du général de Gaulle, unifie les mouvements de résistance de l'intérieur ?",
+      "choix": ["Jean Moulin", "Pierre Brossolette", "Henri Frenay", "Jean Cavaillès"],
+      "fiche": {
+        "titre": "Jean Moulin",
+        "texte": "Jean Moulin est un haut fonctionnaire, plus jeune préfet de France lors de sa nomination en 1937. Préfet d'Eure-et-Loir en 1940, il refuse de signer un document mensonger imposé par les Allemands et tente de se trancher la gorge. Révoqué par Vichy, il rejoint de Gaulle à Londres en 1941, qui le charge d'unifier les mouvements de résistance. Parachuté en France en janvier 1942, il mène à bien cette mission. Arrêté en 1943, torturé par la Gestapo de Klaus Barbie, il meurt lors de son transfert vers l'Allemagne. Ses cendres sont transférées au Panthéon en 1964.",
+        "wiki": "Jean Moulin"
+      }
+    },
+    {
+      "q": "Quel chant, aux paroles écrites par Joseph Kessel et Maurice Druon, est devenu l'hymne de la Résistance ?",
+      "choix": ["Le Chant des partisans", "Le Chant du départ", "Le Temps des cerises", "L'Internationale"],
+      "fiche": {
+        "titre": "Le Chant des partisans",
+        "texte": "« Le Chant des partisans » est l'hymne de la Résistance française. Sa mélodie est composée en 1941 par Anna Marly, jeune musicienne d'origine russe réfugiée à Londres, et ses paroles françaises sont écrites en 1943 par Joseph Kessel et son neveu Maurice Druon. Il commence par les célèbres vers « Ami, entends-tu le vol noir des corbeaux sur nos plaines ? ». Son air sifflé servait d'indicatif à une émission destinée à la France occupée. Il est aujourd'hui interprété lors de nombreuses cérémonies commémoratives.",
+        "wiki": "Le Chant des partisans"
+      }
+    },
+    {
+      "q": "Quelle radio diffusait des « messages personnels » codés à destination des résistants ?",
+      "choix": ["Radio Londres", "Radio Paris", "Radio Vichy", "Radio Luxembourg"],
+      "fiche": {
+        "titre": "Radio Londres",
+        "texte": "Radio Londres désigne les émissions en langue française diffusées par la BBC pendant la Seconde Guerre mondiale, notamment le programme « Les Français parlent aux Français ». Écoutée clandestinement malgré le brouillage et les interdictions, elle contrait la propagande de Vichy et des occupants, résumée par le slogan « Radio Paris ment, Radio Paris est allemand ». Elle diffusait aussi des « messages personnels » énigmatiques, comme « Les sanglots longs des violons de l'automne », qui annonçaient aux réseaux des parachutages ou des opérations.",
+        "wiki": "Radio Londres"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on les résistants qui se cachaient dans les zones rurales boisées ou montagneuses ?",
+      "choix": ["Les maquisards", "Les chouans", "Les camisards", "Les grognards"],
+      "fiche": {
+        "titre": "Maquis",
+        "texte": "Les maquisards sont les résistants regroupés dans des maquis, c'est-à-dire des camps clandestins installés dans des régions difficiles d'accès, forêts ou montagnes. Le mot vient du maquis corse, végétation dense où se cachaient autrefois les bandits. Les maquis se multiplient à partir de 1943, lorsque de nombreux jeunes refusent de partir travailler en Allemagne au titre du Service du travail obligatoire. Ravitaillés par des parachutages alliés, ils mènent sabotages et embuscades, notamment lors de la Libération en 1944.",
+        "wiki": "Maquis (Résistance)"
+      }
+    },
+    {
+      "q": "Quel massif des Préalpes, bastion de la Résistance, est attaqué par les Allemands en juillet 1944 ?",
+      "choix": ["Le Vercors", "Le Larzac", "Le Morvan", "Les Vosges"],
+      "fiche": {
+        "titre": "Maquis du Vercors",
+        "texte": "Le maquis du Vercors est l'un des plus importants de France, installé sur un vaste plateau calcaire des Préalpes, entre l'Isère et la Drôme. Après le Débarquement, plusieurs milliers de résistants s'y rassemblent et proclament début juillet 1944 la « République du Vercors ». Le 21 juillet, les troupes allemandes lancent une attaque massive, notamment par planeurs sur Vassieux-en-Vercors. Faute d'armes lourdes, les maquisards sont écrasés : combats et représailles font plusieurs centaines de morts parmi les résistants et les civils.",
+        "wiki": "Maquis du Vercors"
+      }
+    },
+    {
+      "q": "Quel organisme, réuni pour la première fois le 27 mai 1943 à Paris, fédère les mouvements de résistance ?",
+      "choix": ["Le Conseil national de la Résistance", "Le Comité français de libération", "Les Forces françaises de l'intérieur", "L'Organisation civile et militaire"],
+      "fiche": {
+        "titre": "Conseil national de la Résistance",
+        "texte": "Le Conseil national de la Résistance, ou CNR, tient sa première réunion le 27 mai 1943 au 48, rue du Four, à Paris, sous la présidence de Jean Moulin. Il rassemble des représentants des principaux mouvements de résistance, des partis politiques et des syndicats, et reconnaît l'autorité du général de Gaulle. En mars 1944, il adopte un programme intitulé « Les Jours heureux », qui inspire à la Libération de grandes réformes comme la création de la Sécurité sociale et les nationalisations.",
+        "wiki": "Conseil national de la Résistance"
+      }
+    },
+    {
+      "q": "Quel résistant d'origine arménienne, fusillé en 1944, est entré au Panthéon en 2024 ?",
+      "choix": ["Missak Manouchian", "Joseph Epstein", "Marcel Rayman", "Celestino Alfonso"],
+      "fiche": {
+        "titre": "Missak Manouchian",
+        "texte": "Missak Manouchian est un poète et militant communiste d'origine arménienne, rescapé du génocide de 1915, arrivé en France dans les années 1920. En 1943, il prend la tête d'un groupe de Francs-tireurs et partisans de la main-d'œuvre immigrée (FTP-MOI) qui multiplie les attentats contre l'occupant à Paris. Arrêté en novembre 1943, il est fusillé au mont Valérien le 21 février 1944 avec vingt et un de ses camarades, que la propagande allemande dénonça par l'« Affiche rouge ». Il est entré au Panthéon avec son épouse Mélinée le 21 février 2024.",
+        "wiki": "Missak Manouchian"
+      }
+    },
+    {
+      "q": "Dans quelle commune proche de Lyon Jean Moulin est-il arrêté le 21 juin 1943 ?",
+      "choix": ["Caluire-et-Cuire", "Villeurbanne", "Vénissieux", "Bron"],
+      "fiche": {
+        "titre": "Arrestation de Caluire",
+        "texte": "Le 21 juin 1943, Jean Moulin est arrêté par la Gestapo dans la maison du docteur Dugoujon, à Caluire-et-Cuire, commune de la banlieue nord de Lyon, où il avait réuni plusieurs responsables de la Résistance. Interrogé et torturé par Klaus Barbie, il meurt début juillet 1943 au cours de son transfert vers l'Allemagne. Les circonstances de cette arrestation, et notamment la question d'une éventuelle trahison, ont fait l'objet de nombreuses controverses et de deux procès après la guerre.",
+        "wiki": "Caluire-et-Cuire"
+      }
+    }
+  ]
+}

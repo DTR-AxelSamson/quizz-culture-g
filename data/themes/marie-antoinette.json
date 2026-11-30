@@ -1,0 +1,99 @@
+{
+  "id": "marie-antoinette",
+  "titre": "Marie-Antoinette",
+  "categorie": "Histoire",
+  "emoji": "👑",
+  "accroche": "De la cour de Vienne à l'échafaud : le destin fastueux et tragique de la dernière reine de l'Ancien Régime.",
+  "questions": [
+    {
+      "q": "De quel pays Marie-Antoinette était-elle originaire ?",
+      "choix": ["L'Autriche", "L'Espagne", "La Prusse", "La Bavière"],
+      "fiche": {
+        "titre": "Marie-Antoinette d'Autriche",
+        "texte": "Marie-Antoinette naît le 2 novembre 1755 à Vienne, en Autriche. Elle est la fille de l'impératrice Marie-Thérèse et de l'empereur François Ier du Saint-Empire, et appartient à la maison de Habsbourg-Lorraine. Pour sceller le rapprochement entre l'Autriche et la France, longtemps ennemies, elle est mariée en 1770, à quatorze ans, au dauphin, petit-fils de Louis XV. Devenue reine en 1774, elle reste aux yeux d'une partie des Français une étrangère au service des intérêts de son pays natal.",
+        "wiki": "Marie-Antoinette d'Autriche"
+      }
+    },
+    {
+      "q": "Quel roi de France Marie-Antoinette a-t-elle épousé ?",
+      "choix": ["Louis XVI", "Louis XV", "Louis XVIII", "Charles X"],
+      "fiche": {
+        "titre": "Louis XVI",
+        "texte": "Louis XVI, petit-fils de Louis XV, épouse Marie-Antoinette le 16 mai 1770 dans la chapelle royale du château de Versailles. Il devient roi de France en 1774, à dix-neuf ans. Le couple n'a son premier enfant qu'en 1778, après huit années d'un mariage longtemps resté sans descendance. Ils ont quatre enfants, dont seule leur fille aînée, Marie-Thérèse, survivra à la Révolution. Déchu en 1792, Louis XVI est guillotiné le 21 janvier 1793, neuf mois avant son épouse.",
+        "wiki": "Louis XVI"
+      }
+    },
+    {
+      "q": "Selon une phrase qu'on lui prête à tort, qu'aurait conseillé la reine au peuple qui manquait de pain ?",
+      "choix": ["Manger de la brioche", "Manger des croissants", "Boire du chocolat", "Manger du pain d'épices"],
+      "fiche": {
+        "titre": "« Qu'ils mangent de la brioche ! »",
+        "texte": "« S'ils n'ont pas de pain, qu'ils mangent de la brioche » est une phrase souvent attribuée à Marie-Antoinette pour illustrer son mépris supposé du peuple. Elle n'a pourtant jamais été prouvée. On la trouve dans « Les Confessions » de Jean-Jacques Rousseau, qui l'attribue à « une grande princesse », dans un passage rédigé vers 1765, alors que la future reine n'était qu'une enfant vivant à Vienne. L'anecdote illustre la légende noire qui a entouré la souveraine.",
+        "wiki": "Marie-Antoinette d'Autriche"
+      }
+    },
+    {
+      "q": "Quel petit château du domaine de Versailles Louis XVI offre-t-il à Marie-Antoinette en 1774 ?",
+      "choix": ["Le Petit Trianon", "Le Grand Trianon", "Le château de Marly", "Le château de Bagatelle"],
+      "fiche": {
+        "titre": "Petit Trianon",
+        "texte": "Le Petit Trianon est un élégant château de style néoclassique construit par l'architecte Ange-Jacques Gabriel dans le parc de Versailles, à la demande de Louis XV et de Madame de Pompadour. En 1774, Louis XVI l'offre à Marie-Antoinette, qui en fait son refuge, loin de l'étiquette pesante de la cour. Elle fait aménager autour un jardin à l'anglaise, un théâtre et, à partir de 1783, un hameau aux allures de village normand, avec sa ferme et sa laiterie.",
+        "wiki": "Petit Trianon"
+      }
+    },
+    {
+      "q": "Quelle escroquerie de 1785, dont la reine fut pourtant la victime, ternit gravement sa réputation ?",
+      "choix": ["L'affaire du collier", "L'affaire des poisons", "L'affaire Calas", "L'affaire du Masque de fer"],
+      "fiche": {
+        "titre": "Affaire du collier de la reine",
+        "texte": "L'affaire du collier de la reine est une escroquerie qui éclate en 1785. L'aventurière Jeanne de La Motte persuade le cardinal de Rohan, désireux de regagner les faveurs de la reine, d'acheter pour elle un somptueux collier de diamants auprès des joailliers Boehmer et Bassenge. Le bijou est en réalité dérobé et dépecé par les escrocs. Bien qu'étrangère à l'affaire, Marie-Antoinette voit son image durablement ternie, d'autant que le cardinal est acquitté par le Parlement de Paris en 1786.",
+        "wiki": "Affaire du collier de la reine"
+      }
+    },
+    {
+      "q": "Dans quelle ville la famille royale, en fuite, est-elle arrêtée en juin 1791 ?",
+      "choix": ["Varennes", "Montmédy", "Sainte-Menehould", "Châlons"],
+      "fiche": {
+        "titre": "Fuite à Varennes",
+        "texte": "Dans la nuit du 20 au 21 juin 1791, Louis XVI, Marie-Antoinette, leurs enfants et Madame Élisabeth quittent secrètement les Tuileries pour rejoindre la place forte de Montmédy, tenue par des troupes fidèles. L'évasion est notamment organisée par le comte suédois Axel de Fersen, proche de la reine. Reconnu à Sainte-Menehould par le maître de poste Drouet, le roi est arrêté le soir du 21 juin à Varennes-en-Argonne. Le retour de la famille royale à Paris, sous escorte, ruine la confiance des Français envers la monarchie.",
+        "wiki": "Varennes-en-Argonne"
+      }
+    },
+    {
+      "q": "Dans quelle prison parisienne Marie-Antoinette vit-elle ses dernières semaines, avant son exécution en 1793 ?",
+      "choix": ["La Conciergerie", "La Bastille", "La prison de la Force", "Le château de Vincennes"],
+      "fiche": {
+        "titre": "Conciergerie",
+        "texte": "La Conciergerie est une partie de l'ancien palais de la Cité, sur l'île de la Cité à Paris, transformée en prison. Sous la Terreur, elle accueille les prévenus du Tribunal révolutionnaire, qui siège dans le même palais. Marie-Antoinette y est transférée le 2 août 1793. Jugée et condamnée à mort le 16 octobre 1793 au terme d'un procès expéditif, elle est conduite le jour même en charrette jusqu'à la place de la Révolution, l'actuelle place de la Concorde, où elle est guillotinée.",
+        "wiki": "Conciergerie"
+      }
+    },
+    {
+      "q": "Quelle portraitiste attitrée de la reine a réalisé une trentaine de ses portraits ?",
+      "choix": ["Élisabeth Vigée Le Brun", "Angelica Kauffmann", "Rosalba Carriera", "Marguerite Gérard"],
+      "fiche": {
+        "titre": "Élisabeth Vigée Le Brun",
+        "texte": "Élisabeth Vigée Le Brun est l'une des plus célèbres portraitistes du XVIIIe siècle. Remarquée par Marie-Antoinette, elle devient sa peintre attitrée à partir de 1778 et réalise une trentaine de portraits de la souveraine, dont « Marie-Antoinette à la rose » et le grand portrait de la reine entourée de ses enfants, peint en 1787. Grâce à l'appui de la reine, elle est admise à l'Académie royale en 1783. Proche de la cour, elle quitte la France dès 1789 et mène une brillante carrière à travers l'Europe.",
+        "wiki": "Élisabeth Vigée Le Brun"
+      }
+    },
+    {
+      "q": "Quel surnom les pamphlets donnaient-ils à Marie-Antoinette, accusée de ruiner le Trésor ?",
+      "choix": ["Madame Déficit", "Madame Sans-Gêne", "Madame Royale", "Madame Mère"],
+      "fiche": {
+        "titre": "Madame Déficit",
+        "texte": "« Madame Déficit » est l'un des surnoms injurieux donnés à Marie-Antoinette dans les années 1780, alors que le royaume traverse une grave crise financière. La reine est accusée de dilapider le Trésor par ses dépenses en toilettes, en fêtes, en jeux et en faveurs accordées à son entourage. Si son train de vie était bien coûteux, il ne pesait en réalité que peu face au poids de la dette, aggravée par la participation de la France à la guerre d'indépendance américaine. On la surnommait aussi « l'Autrichienne ».",
+        "wiki": "Marie-Antoinette d'Autriche"
+      }
+    },
+    {
+      "q": "Quel était le prénom de naissance de Marie-Antoinette ?",
+      "choix": ["Maria Antonia", "Maria Anna", "Maria Carolina", "Maria Elisabeth"],
+      "fiche": {
+        "titre": "Maria Antonia",
+        "texte": "Marie-Antoinette est née sous le nom de Maria Antonia Josepha Johanna de Habsbourg-Lorraine, le 2 novembre 1755 au palais de la Hofburg à Vienne. Elle est le quinzième et avant-dernier enfant de l'impératrice Marie-Thérèse d'Autriche, dont presque toutes les filles portent le prénom de Maria. Dans sa famille, on la surnommait « Antoine ». C'est lors de son mariage avec le dauphin de France, en 1770, que son prénom est francisé en Marie-Antoinette.",
+        "wiki": "Marie-Antoinette d'Autriche"
+      }
+    }
+  ]
+}

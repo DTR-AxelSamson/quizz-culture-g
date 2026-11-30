@@ -1,0 +1,99 @@
+{
+  "id": "verdun",
+  "titre": "Verdun et la Grande Guerre",
+  "categorie": "Histoire",
+  "emoji": "🪖",
+  "accroche": "Tranchées, poilus et déluge d'obus : replongez dans l'enfer de 14-18 et de la plus longue bataille de la guerre.",
+  "questions": [
+    {
+      "q": "En quelle année débute la bataille de Verdun ?",
+      "choix": ["1916", "1914", "1917", "1918"],
+      "fiche": {
+        "titre": "Bataille de Verdun",
+        "texte": "La bataille de Verdun oppose les armées française et allemande de février à décembre 1916, dans le nord-est de la France, autour de la ville fortifiée de Verdun, dans la Meuse. Déclenchée le 21 février 1916 par un bombardement d'une violence inouïe, elle dure environ trois cents jours et fait plus de 300 000 morts et disparus dans les deux camps. Presque tous les régiments français y sont passés à tour de rôle. Elle reste le symbole de l'horreur de la guerre des tranchées.",
+        "wiki": "Bataille de Verdun"
+      }
+    },
+    {
+      "q": "Quel surnom donnait-on aux soldats français de la Première Guerre mondiale ?",
+      "choix": ["Les poilus", "Les grognards", "Les tommies", "Les sammies"],
+      "fiche": {
+        "titre": "Poilu",
+        "texte": "« Poilu » est le surnom affectueux donné aux soldats français de la Première Guerre mondiale. Avant 1914, le mot désignait déjà dans l'argot militaire un homme courageux, viril, mais il évoque aussi l'apparence des combattants, souvent barbus et moustachus faute de pouvoir se raser dans les tranchées. Près de huit millions de Français ont été mobilisés pendant le conflit, et environ 1,4 million sont morts. Le dernier poilu, Lazare Ponticelli, s'est éteint en 2008.",
+        "wiki": "Poilu"
+      }
+    },
+    {
+      "q": "À quelle date l'armistice mettant fin aux combats de la Première Guerre mondiale est-il signé ?",
+      "choix": ["Le 11 novembre 1918", "Le 8 mai 1918", "Le 11 novembre 1917", "Le 14 juillet 1918"],
+      "fiche": {
+        "titre": "Armistice de 1918",
+        "texte": "L'armistice de 1918 est signé le 11 novembre 1918 à 5 h 15 du matin, dans un wagon installé dans la forêt de Compiègne, près de Rethondes. Il met fin aux combats entre l'Allemagne et les Alliés à 11 heures, après plus de quatre ans de guerre. La délégation alliée est menée par le maréchal Foch, commandant en chef des armées alliées. Le 11 novembre est devenu un jour férié en France, consacré à la mémoire des morts de la guerre.",
+        "wiki": "Armistice de 1918"
+      }
+    },
+    {
+      "q": "Dans quelle ville l'archiduc François-Ferdinand est-il assassiné le 28 juin 1914 ?",
+      "choix": ["Sarajevo", "Vienne", "Belgrade", "Budapest"],
+      "fiche": {
+        "titre": "Attentat de Sarajevo",
+        "texte": "L'attentat de Sarajevo a lieu le 28 juin 1914 dans la capitale de la Bosnie-Herzégovine, alors annexée par l'Autriche-Hongrie. L'archiduc François-Ferdinand, héritier du trône austro-hongrois, et son épouse Sophie y sont tués par Gavrilo Princip, un jeune nationaliste serbe de Bosnie. L'Autriche-Hongrie adresse alors un ultimatum à la Serbie, puis lui déclare la guerre le 28 juillet. Par le jeu des alliances, l'Europe entière bascule en quelques jours dans la Première Guerre mondiale.",
+        "wiki": "Attentat de Sarajevo"
+      }
+    },
+    {
+      "q": "Quel général prend la tête de la défense de Verdun en février 1916, avant d'en être surnommé « le vainqueur » ?",
+      "choix": ["Philippe Pétain", "Ferdinand Foch", "Joseph Joffre", "Joseph Gallieni"],
+      "fiche": {
+        "titre": "Philippe Pétain",
+        "texte": "Philippe Pétain est un officier français nommé à la tête de la défense de Verdun le 25 février 1916, quelques jours après le début de l'offensive allemande. Il réorganise l'artillerie, le ravitaillement et instaure la rotation des unités, ce qui lui vaut sa popularité auprès des soldats et le surnom de « vainqueur de Verdun ». Commandant en chef des armées françaises en 1917, puis maréchal en 1918, il fut ensuite le chef du régime de Vichy pendant la Seconde Guerre mondiale.",
+        "wiki": "Philippe Pétain"
+      }
+    },
+    {
+      "q": "Comment a-t-on baptisé la route qui reliait Bar-le-Duc à Verdun et permettait de ravitailler le front ?",
+      "choix": ["La Voie sacrée", "Le Chemin des Dames", "La Route de la Liberté", "La Voie de la Victoire"],
+      "fiche": {
+        "titre": "Voie sacrée",
+        "texte": "La Voie sacrée est la route, longue d'une soixantaine à 75 kilomètres selon le tracé retenu, qui relie Bar-le-Duc à Verdun. En 1916, alors que les voies ferrées vers Verdun sont coupées ou insuffisantes, elle devient la principale artère de ravitaillement du champ de bataille. Des milliers de camions y circulent jour et nuit, acheminant hommes, munitions et vivres, tandis que des territoriaux entretiennent sans relâche la chaussée. C'est l'écrivain Maurice Barrès qui lui donna son nom de « Voie sacrée ».",
+        "wiki": "Voie sacrée"
+      }
+    },
+    {
+      "q": "Quels véhicules parisiens furent réquisitionnés pour conduire des soldats au front lors de la bataille de la Marne, en 1914 ?",
+      "choix": ["Des taxis", "Des omnibus", "Des fiacres", "Des tramways"],
+      "fiche": {
+        "titre": "Taxis de la Marne",
+        "texte": "Les taxis de la Marne sont les quelque 600 taxis parisiens réquisitionnés début septembre 1914 par le général Gallieni, gouverneur militaire de Paris, pour transporter des soldats vers le front. Dans la nuit du 6 au 7 septembre, ils acheminent plusieurs milliers d'hommes vers la région de Nanteuil-le-Haudouin pendant la première bataille de la Marne. Leur rôle militaire fut limité, mais l'épisode est devenu un symbole de la mobilisation de tout un peuple pour arrêter l'invasion allemande.",
+        "wiki": "Taxis de la Marne"
+      }
+    },
+    {
+      "q": "Quel fort de Verdun, pris par les Allemands le 25 février 1916, est repris par les Français en octobre ?",
+      "choix": ["Douaumont", "Vaux", "Souville", "Tavannes"],
+      "fiche": {
+        "titre": "Fort de Douaumont",
+        "texte": "Le fort de Douaumont est le plus vaste et le plus élevé des forts de la place de Verdun. Peu défendu en février 1916, il est pris presque sans combat par un petit détachement allemand le 25 février, quatre jours après le début de l'offensive, un choc considérable pour l'opinion française. Il est reconquis par les troupes françaises le 24 octobre 1916, notamment par le régiment d'infanterie coloniale du Maroc. Tout près s'élève aujourd'hui l'ossuaire où reposent les restes de soldats non identifiés.",
+        "wiki": "Fort de Douaumont"
+      }
+    },
+    {
+      "q": "Quelle bataille, lancée par les Britanniques et les Français le 1er juillet 1916, devait soulager Verdun ?",
+      "choix": ["La bataille de la Somme", "La bataille du Chemin des Dames", "La bataille d'Ypres", "La bataille de Passchendaele"],
+      "fiche": {
+        "titre": "Bataille de la Somme",
+        "texte": "La bataille de la Somme est une offensive franco-britannique lancée le 1er juillet 1916 en Picardie. Prévue de longue date, elle est avancée pour obliger l'Allemagne à dégarnir le front de Verdun. Son premier jour est le plus meurtrier de l'histoire de l'armée britannique, avec près de 20 000 tués. Les combats se prolongent jusqu'en novembre 1916 pour des gains territoriaux minimes et plus d'un million de soldats tués, blessés ou disparus. Les chars d'assaut y font leur première apparition.",
+        "wiki": "Bataille de la Somme"
+      }
+    },
+    {
+      "q": "Quel chef d'état-major allemand conçut l'offensive contre Verdun ?",
+      "choix": ["Erich von Falkenhayn", "Erich Ludendorff", "Paul von Hindenburg", "Helmuth von Moltke"],
+      "fiche": {
+        "titre": "Erich von Falkenhayn",
+        "texte": "Erich von Falkenhayn est un général prussien, ministre de la Guerre puis chef d'état-major général de l'armée allemande de septembre 1914 à août 1916. Il est l'architecte de l'offensive sur Verdun, dont il aurait voulu faire, selon ses mémoires, une bataille d'usure destinée à « saigner à blanc » l'armée française. L'opération, exécutée par la Ve armée du Kronprinz Guillaume, échoue et coûte autant aux Allemands qu'aux Français. Désavoué, Falkenhayn est remplacé par Hindenburg et Ludendorff à l'été 1916.",
+        "wiki": "Erich von Falkenhayn"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "beethoven",
+  "titre": "Ludwig van Beethoven",
+  "categorie": "Musique",
+  "emoji": "🎹",
+  "accroche": "Génie tourmenté, révolutionnaire de la symphonie et compositeur devenu sourd : percez les secrets de Beethoven.",
+  "questions": [
+    {
+      "q": "Dans quelle ville Beethoven est-il né en 1770 ?",
+      "choix": ["Bonn", "Salzbourg", "Leipzig", "Hambourg"],
+      "fiche": {
+        "titre": "Bonn, ville natale",
+        "texte": "Ludwig van Beethoven est baptisé le 17 décembre 1770 à Bonn, sur le Rhin, alors capitale de l'électorat de Cologne. Il est issu d'une famille de musiciens de la cour : son grand-père, prénommé Ludwig comme lui, y était maître de chapelle, et son père Johann ténor. Ce dernier, violent et alcoolique, rêve de faire de son fils un enfant prodige. Le jeune Ludwig devient organiste de la cour avant de quitter définitivement sa ville natale en 1792. Sa maison natale y abrite aujourd'hui un musée.",
+        "wiki": "Bonn"
+      }
+    },
+    {
+      "q": "De quel mal Beethoven a-t-il souffert, au point de composer ses dernières œuvres sans pouvoir les entendre ?",
+      "choix": ["La surdité", "La cécité", "La paralysie", "L'épilepsie"],
+      "fiche": {
+        "titre": "La surdité de Beethoven",
+        "texte": "Beethoven ressent les premiers symptômes de la surdité vers la fin des années 1790, alors qu'il n'a pas encore trente ans. Le mal, dont l'origine reste discutée, s'aggrave progressivement jusqu'à une surdité presque totale vers 1818. Le compositeur utilise des cornets acoustiques, puis communique avec ses visiteurs par écrit, dans des « cahiers de conversation » dont beaucoup ont été conservés. Cette infirmité, vécue comme une tragédie pour un musicien, ne l'empêche pas de composer certaines de ses œuvres les plus audacieuses.",
+        "wiki": "Ludwig van Beethoven"
+      }
+    },
+    {
+      "q": "Dans quelle capitale Beethoven s'installe-t-il en 1792 et vit-il jusqu'à sa mort ?",
+      "choix": ["Vienne", "Berlin", "Prague", "Paris"],
+      "fiche": {
+        "titre": "Beethoven à Vienne",
+        "texte": "Vienne, capitale des Habsbourg et centre de la vie musicale européenne, accueille Beethoven en novembre 1792, venu y parfaire sa formation de compositeur. Il s'y fait d'abord connaître comme pianiste virtuose et improvisateur dans les salons aristocratiques, soutenu par de riches mécènes comme le prince Lichnowsky ou l'archiduc Rodolphe. Célibataire, il aurait changé de logement des dizaines de fois. Il meurt à Vienne le 26 mars 1827 et repose aujourd'hui au cimetière central de la ville, non loin de Schubert.",
+        "wiki": "Vienne (Autriche)"
+      }
+    },
+    {
+      "q": "Quelle symphonie de Beethoven s'achève par l'« Ode à la joie », reprise comme hymne européen ?",
+      "choix": ["La Neuvième", "La Cinquième", "La Sixième", "La Septième"],
+      "fiche": {
+        "titre": "Symphonie n° 9",
+        "texte": "La Symphonie n° 9 en ré mineur est la dernière symphonie achevée de Beethoven, créée à Vienne le 7 mai 1824. Elle innove en intégrant, dans son dernier mouvement, des solistes et un chœur qui chantent l'« Ode à la joie », sur un poème allemand de la fin du XVIIIe siècle célébrant la fraternité humaine. Selon un témoignage célèbre, le compositeur sourd aurait dû être retourné vers la salle pour voir les applaudissements. Une version instrumentale de cette ode est devenue l'hymne de l'Europe.",
+        "wiki": "Symphonie no 9 de Beethoven"
+      }
+    },
+    {
+      "q": "Quel surnom porte la Sonate pour piano n° 14 de Beethoven, en ut dièse mineur ?",
+      "choix": ["Clair de lune", "Pathétique", "Appassionata", "La Tempête"],
+      "fiche": {
+        "titre": "Sonate « Clair de lune »",
+        "texte": "La Sonate pour piano n° 14 en ut dièse mineur, opus 27 n° 2, composée en 1801, est l'une des œuvres les plus célèbres de Beethoven. Il l'avait sous-titrée « quasi una fantasia » et dédiée à son élève, la jeune comtesse Giulietta Guicciardi. Le surnom de « Clair de lune » lui a été donné après la mort du compositeur par le critique Ludwig Rellstab, qui comparait son premier mouvement, lent et rêveur, à un clair de lune sur le lac des Quatre-Cantons.",
+        "wiki": "Sonate pour piano no 14 de Beethoven"
+      }
+    },
+    {
+      "q": "À qui Beethoven comptait-il d'abord dédier sa Symphonie n° 3, dite « Héroïque » ?",
+      "choix": ["Napoléon Bonaparte", "George Washington", "Frédéric le Grand", "L'empereur Joseph II"],
+      "fiche": {
+        "titre": "Symphonie « Héroïque »",
+        "texte": "La Symphonie n° 3 en mi bémol majeur, dite « Héroïque », est composée par Beethoven en 1803-1804 et marque une rupture par ses dimensions et son intensité. Admirateur des idéaux révolutionnaires, le compositeur la destinait à Napoléon Bonaparte. Selon son élève Ferdinand Ries, il aurait déchiré la page de titre en apprenant que le Premier consul s'était proclamé empereur en 1804. Publiée en 1806, l'œuvre porte finalement la mention « composée pour célébrer le souvenir d'un grand homme ».",
+        "wiki": "Symphonie no 3 de Beethoven"
+      }
+    },
+    {
+      "q": "Quel est le seul opéra composé par Beethoven ?",
+      "choix": ["Fidelio", "Don Giovanni", "Le Freischütz", "Obéron"],
+      "fiche": {
+        "titre": "Fidelio",
+        "texte": "« Fidelio » est l'unique opéra de Beethoven. Il raconte l'histoire de Leonore, qui se déguise en homme sous le nom de Fidelio pour se faire engager dans une prison et sauver son mari Florestan, détenu injustement par un gouverneur tyrannique. Créée à Vienne en novembre 1805, alors que la ville est occupée par les troupes françaises, l'œuvre est un échec. Beethoven la remanie à plusieurs reprises et la version définitive triomphe en 1814. L'opéra célèbre l'amour conjugal et la liberté.",
+        "wiki": "Fidelio"
+      }
+    },
+    {
+      "q": "Quel compositeur déjà célèbre accepte en 1792 de prendre le jeune Beethoven comme élève ?",
+      "choix": ["Joseph Haydn", "Christoph Willibald Gluck", "Carl Philipp Emanuel Bach", "Luigi Boccherini"],
+      "fiche": {
+        "titre": "Joseph Haydn",
+        "texte": "Joseph Haydn (1732-1809), surnommé le « père de la symphonie », est le compositeur le plus célèbre d'Europe lorsqu'il rencontre Beethoven à Bonn, en revenant de Londres en 1792. Impressionné par une cantate du jeune homme, il accepte de lui donner des leçons à Vienne. Leur relation est cependant tendue : Beethoven, jugeant l'enseignement insuffisant, prend des cours en cachette auprès d'autres maîtres. Il dédie néanmoins à Haydn ses trois premières sonates pour piano, publiées sous le numéro d'opus 2.",
+        "wiki": "Joseph Haydn"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on la lettre de 1802 où Beethoven, désespéré par sa surdité, confie ses pensées suicidaires ?",
+      "choix": ["Le testament d'Heiligenstadt", "La lettre à l'Immortelle Bien-aimée", "Le testament de Bonn", "Le manifeste de Baden"],
+      "fiche": {
+        "titre": "Testament d'Heiligenstadt",
+        "texte": "Le testament d'Heiligenstadt est une lettre écrite par Beethoven le 6 octobre 1802 et adressée à ses frères Carl et Johann. Il la rédige à Heiligenstadt, village proche de Vienne où il séjourne sur les conseils de son médecin. Il y avoue le désespoir que lui cause sa surdité grandissante et reconnaît avoir songé au suicide, seul son art l'ayant retenu. Jamais envoyé, le document est retrouvé dans ses papiers après sa mort en 1827.",
+        "wiki": "Testament d'Heiligenstadt"
+      }
+    },
+    {
+      "q": "Quel poète a écrit l'« Ode à la joie », mise en musique par Beethoven dans sa dernière symphonie ?",
+      "choix": ["Friedrich von Schiller", "Johann Wolfgang von Goethe", "Heinrich Heine", "Friedrich Hölderlin"],
+      "fiche": {
+        "titre": "Friedrich von Schiller",
+        "texte": "Friedrich von Schiller (1759-1805) est un poète, dramaturge et philosophe allemand, auteur des « Brigands », de « Don Carlos » et de « Guillaume Tell ». Ami de Goethe, il est avec lui l'une des grandes figures du classicisme de Weimar. Il écrit en 1785 le poème « An die Freude », ou « Ode à la joie », hymne à la fraternité universelle. Beethoven, qui songeait à le mettre en musique depuis sa jeunesse à Bonn, en reprend une partie dans le finale de sa Neuvième Symphonie.",
+        "wiki": "Friedrich von Schiller"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "expressions",
+  "titre": "Les expressions françaises",
+  "categorie": "Langue",
+  "emoji": "💬",
+  "accroche": "Talon d'Achille, coup de Jarnac ou fourches caudines : découvrez les histoires cachées derrière nos expressions.",
+  "questions": [
+    {
+      "q": "Que désigne le « talon d'Achille » d'une personne ?",
+      "choix": ["Son point faible", "Sa démarche", "Son ambition", "Sa rapidité"],
+      "fiche": {
+        "titre": "Talon d'Achille",
+        "texte": "L'expression « talon d'Achille » désigne le point faible d'une personne ou d'un système, par ailleurs solide. Elle provient de la mythologie grecque : selon une légende tardive, la nymphe Thétis aurait plongé son fils Achille dans les eaux du Styx pour le rendre invulnérable, en le tenant par le talon, seule partie de son corps restée hors de l'eau. Héros de la guerre de Troie, Achille meurt d'une flèche décochée par Pâris et guidée par Apollon, qui l'atteint précisément au talon.",
+        "wiki": "Achille"
+      }
+    },
+    {
+      "q": "Que signifie l'expression « tomber dans les pommes » ?",
+      "choix": ["S'évanouir", "Tomber amoureux", "Faire faillite", "Se tromper lourdement"],
+      "fiche": {
+        "titre": "Tomber dans les pommes",
+        "texte": "« Tomber dans les pommes » signifie s'évanouir, perdre connaissance. L'expression est attestée depuis la fin du XIXe siècle et son origine reste discutée. Elle pourrait dériver de l'expression « être dans les pommes cuites », c'est-à-dire être très fatigué, employée par la romancière George Sand dans sa correspondance. Une autre hypothèse y voit une déformation de « tomber en pâmoison », ancienne manière de dire s'évanouir. En médecine, la perte de connaissance brève et spontanée est appelée syncope.",
+        "wiki": "Syncope (médecine)"
+      }
+    },
+    {
+      "q": "Comment appelle-t-on une personne que l'on accuse injustement de tous les maux d'un groupe ?",
+      "choix": ["Un bouc émissaire", "Un mouton noir", "Un dindon de la farce", "Un pigeon"],
+      "fiche": {
+        "titre": "Bouc émissaire",
+        "texte": "Un bouc émissaire est une personne ou un groupe que l'on rend responsable des fautes ou des malheurs d'une communauté. L'expression vient d'un rite décrit dans le Lévitique, livre de la Bible hébraïque : lors du jour du Grand Pardon, Yom Kippour, le grand prêtre chargeait symboliquement un bouc des péchés du peuple d'Israël, avant de l'envoyer dans le désert. L'adjectif « émissaire » signifie « envoyé ». Le philosophe René Girard a fait du mécanisme du bouc émissaire un concept central de son œuvre.",
+        "wiki": "Bouc émissaire"
+      }
+    },
+    {
+      "q": "Qu'est-ce qu'une « victoire à la Pyrrhus » ?",
+      "choix": ["Une victoire trop chèrement payée", "Une victoire obtenue par la ruse", "Une victoire remportée sans combat", "Une victoire contestée par l'arbitre"],
+      "fiche": {
+        "titre": "Victoire à la Pyrrhus",
+        "texte": "Une victoire à la Pyrrhus est un succès obtenu au prix de pertes si lourdes qu'il équivaut presque à une défaite. L'expression fait référence à Pyrrhus Ier, roi d'Épire, qui affronta Rome au IIIe siècle av. J.-C. Il remporta contre les légions les batailles d'Héraclée en 280 et d'Ausculum en 279 av. J.-C., mais en perdant une grande partie de ses troupes et de ses officiers. Selon Plutarque, il aurait déclaré : « Encore une victoire comme celle-là, et nous sommes perdus. »",
+        "wiki": "Pyrrhus Ier"
+      }
+    },
+    {
+      "q": "De quelle fable de La Fontaine vient l'expression « tirer les marrons du feu » ?",
+      "choix": ["Le Singe et le Chat", "Le Corbeau et le Renard", "Le Loup et l'Agneau", "Le Chat et le Vieux Rat"],
+      "fiche": {
+        "titre": "Le Singe et le Chat",
+        "texte": "« Le Singe et le Chat » est une fable de Jean de La Fontaine, parue dans le livre IX des « Fables ». Le singe Bertrand y persuade le chat Raton de retirer des marrons de la braise : le chat se brûle les pattes pour les attraper, tandis que le singe les croque au fur et à mesure. L'expression « tirer les marrons du feu » signifie à l'origine prendre des risques ou se donner du mal au seul profit d'autrui. Elle est aujourd'hui souvent employée au sens inverse, celui de tirer avantage d'une situation.",
+        "wiki": "Le Singe et le Chat"
+      }
+    },
+    {
+      "q": "Selon Cicéron, quel tyran de Syracuse fit suspendre une épée au-dessus de la tête de Damoclès ?",
+      "choix": ["Denys l'Ancien", "Hiéron", "Gélon", "Agathocle"],
+      "fiche": {
+        "titre": "Épée de Damoclès",
+        "texte": "L'épée de Damoclès désigne un danger permanent qui menace une personne, même au sommet de sa puissance. L'anecdote est rapportée par Cicéron dans les « Tusculanes ». Damoclès, courtisan de Denys l'Ancien, tyran de Syracuse au IVe siècle av. J.-C., ne cessait de vanter le bonheur de son maître. Denys lui proposa alors de prendre sa place lors d'un banquet, mais fit suspendre au-dessus de sa tête une épée retenue par un simple crin de cheval, pour lui montrer combien le pouvoir est précaire.",
+        "wiki": "Épée de Damoclès"
+      }
+    },
+    {
+      "q": "Devant quel roi s'est déroulé en 1547 le duel à l'origine de l'expression « coup de Jarnac » ?",
+      "choix": ["Henri II", "François Ier", "Charles IX", "Henri III"],
+      "fiche": {
+        "titre": "Coup de Jarnac",
+        "texte": "Le « coup de Jarnac » désigne aujourd'hui un coup déloyal et inattendu. L'expression remonte au duel judiciaire qui opposa, le 10 juillet 1547 à Saint-Germain-en-Laye, Guy Chabot de Jarnac à François de Vivonne, seigneur de La Châtaigneraie, en présence du roi Henri II et de la cour. Donné perdant face à ce redoutable bretteur, favori du roi, Jarnac l'emporta en lui tranchant le jarret d'un revers inattendu. Ce coup, parfaitement régulier, était à l'origine synonyme d'habileté avant de prendre son sens péjoratif.",
+        "wiki": "Coup de Jarnac"
+      }
+    },
+    {
+      "q": "De quelle œuvre médiévale vient l'expression « revenons à nos moutons » ?",
+      "choix": ["La Farce de maître Pathelin", "Le Roman de Renart", "Le Jeu de Robin et Marion", "Le Roman de la Rose"],
+      "fiche": {
+        "titre": "La Farce de maître Pathelin",
+        "texte": "« La Farce de maître Pathelin » est une pièce comique anonyme écrite vers 1460, considérée comme le chef-d'œuvre du théâtre comique médiéval. Elle met en scène un avocat rusé, Pathelin, qui escroque un drapier, puis défend un berger accusé par ce même drapier de lui avoir volé des moutons. Lors du procès, le drapier mêle sans cesse l'affaire du drap et celle des moutons, si bien que le juge l'invite à revenir « à ces moutons ». La formule est devenue « revenons à nos moutons », pour reprendre le fil d'un sujet.",
+        "wiki": "La Farce de maître Pathelin"
+      }
+    },
+    {
+      "q": "Quel peuple d'Italie fit passer une armée romaine sous les « fourches caudines » en 321 av. J.-C. ?",
+      "choix": ["Les Samnites", "Les Étrusques", "Les Gaulois", "Les Carthaginois"],
+      "fiche": {
+        "titre": "Fourches caudines",
+        "texte": "L'expression « passer sous les fourches caudines » signifie subir des conditions humiliantes imposées par un adversaire. Elle rappelle un épisode de la deuxième guerre samnite : en 321 av. J.-C., une armée romaine tombe dans une embuscade tendue par les Samnites dans un défilé proche de la ville de Caudium, en Italie du Sud. Encerclés, les Romains doivent capituler et passer un à un, désarmés, sous un joug formé de lances, signe suprême de soumission. Rome refusa ensuite de ratifier la paix conclue par ses consuls.",
+        "wiki": "Samnites"
+      }
+    },
+    {
+      "q": "Quel pape publia en 1559 la première liste de l'Index, à l'origine de l'expression « mettre à l'index » ?",
+      "choix": ["Paul IV", "Pie V", "Grégoire XIII", "Sixte Quint"],
+      "fiche": {
+        "titre": "Index librorum prohibitorum",
+        "texte": "L'Index librorum prohibitorum, ou « Index des livres interdits », est la liste des ouvrages dont l'Église catholique interdisait la lecture aux fidèles. La première édition romaine est publiée en 1559 sous le pontificat de Paul IV, dans le contexte de la Contre-Réforme. Régulièrement mise à jour, elle a compté des auteurs comme Montaigne, Descartes, Voltaire ou Victor Hugo. L'Index est supprimé en 1966, sous Paul VI. L'expression « mettre à l'index » signifie depuis exclure, signaler comme dangereux ou condamnable.",
+        "wiki": "Index librorum prohibitorum"
+      }
+    }
+  ]
+}

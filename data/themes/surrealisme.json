@@ -1,0 +1,99 @@
+{
+  "id": "surrealisme",
+  "titre": "Le surréalisme",
+  "categorie": "Arts",
+  "emoji": "👁️",
+  "accroche": "Montres molles, pipes qui n'en sont pas et rêves éveillés : plongez dans le mouvement qui voulait changer la vie.",
+  "questions": [
+    {
+      "q": "Quel peintre catalan a représenté des montres molles dans « La Persistance de la mémoire » ?",
+      "choix": ["Salvador Dalí", "Joan Miró", "Pablo Picasso", "Antoni Tàpies"],
+      "fiche": {
+        "titre": "La Persistance de la mémoire",
+        "texte": "La Persistance de la mémoire est un tableau de Salvador Dalí peint en 1931 et conservé au Museum of Modern Art de New York. Dans un paysage inspiré de la côte catalane, il représente des montres molles qui semblent fondre et s'affaisser sur une branche, un socle et une étrange forme organique. Dalí aurait eu l'idée de ces montres en contemplant un camembert coulant. L'œuvre, de petit format, est devenue l'une des images les plus emblématiques du surréalisme.",
+        "wiki": "La Persistance de la mémoire"
+      }
+    },
+    {
+      "q": "Quel peintre belge a peint une pipe accompagnée de l'inscription « Ceci n'est pas une pipe » ?",
+      "choix": ["René Magritte", "Paul Delvaux", "James Ensor", "Max Ernst"],
+      "fiche": {
+        "titre": "La Trahison des images",
+        "texte": "« La Trahison des images » est un tableau du peintre belge René Magritte réalisé vers 1929. Il représente une pipe peinte avec précision, accompagnée de l'inscription « Ceci n'est pas une pipe ». Par ce paradoxe, Magritte rappelle qu'une image n'est qu'une représentation et non l'objet lui-même : on ne peut ni bourrer ni fumer cette pipe. Le peintre est aussi célèbre pour ses hommes en chapeau melon et ses ciels bleus parsemés de nuages. Le tableau est conservé au musée d'art du comté de Los Angeles.",
+        "wiki": "La Trahison des images"
+      }
+    },
+    {
+      "q": "Quel écrivain publie en 1924 le « Manifeste du surréalisme » ?",
+      "choix": ["André Breton", "Louis Aragon", "Paul Éluard", "Tristan Tzara"],
+      "fiche": {
+        "titre": "André Breton",
+        "texte": "André Breton est un poète et écrivain français, fondateur et principal théoricien du surréalisme. En 1924, il publie le « Manifeste du surréalisme », qui assigne au mouvement l'exploration du rêve, de l'inconscient et du merveilleux, en dehors de toute préoccupation esthétique ou morale. Influencé par les travaux de Sigmund Freud, il anime le groupe surréaliste jusqu'à sa mort en 1966 et en exclut régulièrement les membres jugés déviants, ce qui lui vaut le surnom de « pape du surréalisme ».",
+        "wiki": "André Breton"
+      }
+    },
+    {
+      "q": "De quel mouvement artistique né à Zurich en 1916 le surréalisme est-il issu ?",
+      "choix": ["Dada", "Le futurisme", "Le cubisme", "Le fauvisme"],
+      "fiche": {
+        "titre": "Dada",
+        "texte": "Dada est un mouvement artistique et littéraire né à Zurich en 1916, au cabaret Voltaire, en pleine Première Guerre mondiale. Animé notamment par le poète roumain Tristan Tzara, il conteste radicalement les valeurs, la logique et l'art traditionnels, jugés responsables du désastre de la guerre, par la provocation, l'absurde et la dérision. Arrivé à Paris vers 1920, il séduit de jeunes poètes comme André Breton, Louis Aragon et Philippe Soupault, qui finissent par s'en détacher pour fonder le surréalisme. Le nom du mouvement aurait été choisi au hasard dans un dictionnaire.",
+        "wiki": "Dada"
+      }
+    },
+    {
+      "q": "Quelle technique consiste à écrire très vite, sans contrôle de la raison, pour libérer l'inconscient ?",
+      "choix": ["L'écriture automatique", "L'écriture blanche", "Le flux poétique", "La dictée intérieure"],
+      "fiche": {
+        "titre": "L'écriture automatique",
+        "texte": "L'écriture automatique est une technique consistant à écrire le plus rapidement possible, sans sujet préconçu et sans aucun contrôle de la raison, afin de laisser s'exprimer l'inconscient. André Breton et Philippe Soupault l'expérimentent en 1919 dans « Les Champs magnétiques », considéré comme le premier texte surréaliste. Le « Manifeste du surréalisme » en fait le fondement du mouvement en définissant le surréalisme comme un « automatisme psychique pur ». Les surréalistes pratiquent également le récit de rêves et les sommeils hypnotiques.",
+        "wiki": "Écriture automatique"
+      }
+    },
+    {
+      "q": "Quel cinéaste a réalisé « Un chien andalou » en 1929, sur un scénario coécrit avec Salvador Dalí ?",
+      "choix": ["Luis Buñuel", "Jean Cocteau", "René Clair", "Jean Vigo"],
+      "fiche": {
+        "titre": "Un chien andalou",
+        "texte": "Un chien andalou est un court métrage muet réalisé en 1929 par Luis Buñuel, sur un scénario écrit avec Salvador Dalí. Sans véritable intrigue, le film enchaîne des images issues des rêves de ses deux auteurs, selon une logique onirique déroutante. Sa scène d'ouverture, où un rasoir semble trancher l'œil d'une jeune femme, est restée l'une des plus choquantes de l'histoire du cinéma. Accueilli avec enthousiasme par les surréalistes, il fait entrer Buñuel dans le groupe d'André Breton. Les deux Espagnols collaborent de nouveau en 1930 pour « L'Âge d'or ».",
+        "wiki": "Un chien andalou"
+      }
+    },
+    {
+      "q": "Comment s'appelle le jeu surréaliste où chacun écrit un élément de phrase sans voir ceux des autres ?",
+      "choix": ["Le cadavre exquis", "Le bout-rimé", "Le marabout", "Le portrait chinois"],
+      "fiche": {
+        "titre": "Le cadavre exquis",
+        "texte": "Le cadavre exquis est un jeu collectif inventé par les surréalistes vers 1925. Chaque participant écrit à tour de rôle un élément d'une phrase, sujet, verbe ou complément, sans connaître ce qu'ont écrit les précédents, la feuille étant pliée pour masquer leur contribution. Le jeu doit son nom à la première phrase ainsi obtenue : « Le cadavre exquis boira le vin nouveau ». Il a ensuite été décliné en dessin, chacun réalisant une partie d'un personnage. Les surréalistes y voyaient un moyen de laisser parler le hasard et l'inconscient collectif.",
+        "wiki": "Surréalisme"
+      }
+    },
+    {
+      "q": "Quelle femme quitta le poète Paul Éluard pour devenir la muse et l'épouse de Salvador Dalí ?",
+      "choix": ["Gala", "Nusch", "Dora Maar", "Lee Miller"],
+      "fiche": {
+        "titre": "Gala",
+        "texte": "Gala, de son vrai nom Elena Ivanovna Diakonova, est née en Russie en 1894. Elle épouse en 1917 le poète Paul Éluard, rencontré dans un sanatorium suisse, et fréquente avec lui les surréalistes parisiens. En 1929, elle rencontre Salvador Dalí à Cadaqués et devient sa compagne, puis son épouse. Muse omniprésente dans son œuvre, elle gère aussi sa carrière et ses affaires. Dalí lui offre en 1969 le château de Púbol, en Catalogne, où elle est enterrée en 1982.",
+        "wiki": "Gala Dalí"
+      }
+    },
+    {
+      "q": "Quel récit d'André Breton, paru en 1928, porte le prénom d'une mystérieuse jeune femme ?",
+      "choix": ["Nadja", "Aurélia", "Gradiva", "Elsa"],
+      "fiche": {
+        "titre": "Nadja",
+        "texte": "Nadja est un récit autobiographique d'André Breton publié en 1928. L'auteur y relate sa rencontre, en octobre 1926 dans une rue de Paris, avec une jeune femme étrange et fascinante qui se fait appeler Nadja, « parce qu'en russe c'est le commencement du mot espérance ». Au fil de leurs déambulations, il observe les hasards et les coïncidences qui semblent guider leurs pas. Illustré de photographies, le livre s'achève sur une phrase célèbre : « La beauté sera CONVULSIVE ou ne sera pas ».",
+        "wiki": "André Breton"
+      }
+    },
+    {
+      "q": "Quel peintre allemand du groupe surréaliste a inventé la technique du frottage ?",
+      "choix": ["Max Ernst", "Yves Tanguy", "Hans Bellmer", "Paul Klee"],
+      "fiche": {
+        "titre": "Max Ernst",
+        "texte": "Max Ernst est un peintre et sculpteur allemand, né en 1891 près de Cologne, figure majeure du mouvement Dada puis du surréalisme. En 1925, il met au point le frottage, qui consiste à frotter une mine de plomb sur une feuille posée sur une surface en relief, comme un plancher ou des feuilles d'arbre, pour faire surgir des formes imprévues. Il en tire le recueil « Histoire naturelle », publié en 1926. Il pratique aussi le grattage en peinture et le collage, notamment dans le roman-collage « La Femme 100 têtes ».",
+        "wiki": "Max Ernst"
+      }
+    }
+  ]
+}

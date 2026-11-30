@@ -1,0 +1,99 @@
+{
+  "id": "jeux-video",
+  "titre": "Les jeux vidéo cultes",
+  "categorie": "Jeux",
+  "emoji": "🎮",
+  "accroche": "Des salles d'arcade aux consoles de salon : appuyez sur Start et prouvez que vous connaissez les classiques du jeu vidéo.",
+  "questions": [
+    {
+      "q": "Quel plombier moustachu est la mascotte de Nintendo ?",
+      "choix": ["Mario", "Sonic", "Crash Bandicoot", "Bomberman"],
+      "fiche": {
+        "titre": "Mario",
+        "texte": "Mario est un personnage de jeu vidéo créé par le Japonais Shigeru Miyamoto pour Nintendo, dont il est devenu la mascotte. Ce plombier italo-américain moustachu, coiffé d'une casquette rouge frappée d'un M, connaît la gloire avec « Super Mario Bros. », sorti en 1985 sur la console NES. Accompagné de son frère Luigi, il y parcourt le royaume Champignon pour délivrer la princesse Peach, enlevée par Bowser, roi des Koopas. Il est depuis l'une des figures les plus célèbres de la culture populaire.",
+        "wiki": "Mario (personnage)"
+      }
+    },
+    {
+      "q": "Quel jeu de 1984, créé par un informaticien soviétique, consiste à empiler des pièces géométriques ?",
+      "choix": ["Tetris", "Columns", "Arkanoid", "Lemmings"],
+      "fiche": {
+        "titre": "Tetris",
+        "texte": "Tetris est un jeu de réflexion créé en 1984 par Alexeï Pajitnov, chercheur au centre de calcul de l'Académie des sciences de l'URSS, à Moscou. Le joueur doit orienter et emboîter des pièces formées de quatre carrés, qui tombent de plus en plus vite, afin de compléter des lignes horizontales qui disparaissent alors. Son nom combine « tétramino » et « tennis », le sport favori de son créateur. Diffusé à l'Ouest à la fin des années 1980, il devient l'un des jeux les plus joués au monde.",
+        "wiki": "Tetris"
+      }
+    },
+    {
+      "q": "Dans quel jeu d'arcade un personnage jaune avale-t-il des pastilles en fuyant des fantômes ?",
+      "choix": ["Pac-Man", "Space Invaders", "Frogger", "Galaxian"],
+      "fiche": {
+        "titre": "Pac-Man",
+        "texte": "Pac-Man est un jeu d'arcade conçu par Toru Iwatani et sorti en 1980 par la société japonaise Namco. Le joueur dirige dans un labyrinthe un personnage jaune en forme de disque qui doit avaler toutes les pac-gommes en évitant quatre fantômes, Blinky, Pinky, Inky et Clyde. En mangeant une super pac-gomme, il peut temporairement dévorer ses poursuivants. Selon son créateur, sa forme lui aurait été inspirée par une pizza à laquelle manquait une part. Le jeu est devenu une icône des années 1980.",
+        "wiki": "Pac-Man"
+      }
+    },
+    {
+      "q": "Quelle console portable Nintendo lance-t-elle en 1989 ?",
+      "choix": ["La Game Boy", "La Game Gear", "La Lynx", "La Nintendo DS"],
+      "fiche": {
+        "titre": "Game Boy",
+        "texte": "La Game Boy est une console de jeu portable commercialisée par Nintendo à partir de 1989, conçue par l'équipe de Gunpei Yokoi. Malgré son écran monochrome aux teintes verdâtres, elle s'impose face à des concurrentes plus puissantes grâce à sa robustesse, à son prix et à son autonomie, avec de simples piles. En Europe et en Amérique du Nord, elle était souvent vendue avec Tetris, qui contribua largement à son succès. Elle a eu pour successeurs la Game Boy Color, puis la Game Boy Advance.",
+        "wiki": "Game Boy"
+      }
+    },
+    {
+      "q": "Comment s'appelle le héros en tunique verte de la saga « The Legend of Zelda » ?",
+      "choix": ["Link", "Zelda", "Ganon", "Navi"],
+      "fiche": {
+        "titre": "The Legend of Zelda",
+        "texte": "« The Legend of Zelda » est une série de jeux d'action-aventure de Nintendo, inaugurée en 1986 et imaginée par Shigeru Miyamoto. Le héros, un jeune Hylien aux oreilles pointues vêtu d'une tunique et d'un bonnet verts, se nomme Link ; Zelda est en réalité la princesse du royaume d'Hyrule, qu'il doit souvent sauver, une confusion très répandue chez les non-initiés. Son ennemi récurrent est Ganon, qui convoite la Triforce. Armé de l'épée de légende, Link explore donjons et vastes territoires au fil des épisodes.",
+        "wiki": "The Legend of Zelda"
+      }
+    },
+    {
+      "q": "Quel jeu d'arcade simulant le tennis de table lance le succès d'Atari en 1972 ?",
+      "choix": ["Pong", "Breakout", "Asteroids", "Tennis for Two"],
+      "fiche": {
+        "titre": "Pong",
+        "texte": "Pong est l'un des premiers jeux vidéo d'arcade, commercialisé en 1972 par la jeune société américaine Atari, fondée par Nolan Bushnell et Ted Dabney. Programmé par l'ingénieur Allan Alcorn, il oppose deux joueurs qui se renvoient une balle à l'aide de raquettes représentées par de simples traits. Selon la légende, la première borne, installée dans un bar californien, serait tombée en panne parce que son monnayeur débordait de pièces. Son succès fulgurant lance l'industrie du jeu vidéo.",
+        "wiki": "Pong"
+      }
+    },
+    {
+      "q": "Quel héros sans bras ni jambes, imaginé par le Français Michel Ancel, apparaît en 1995 ?",
+      "choix": ["Rayman", "Earthworm Jim", "Spyro", "Kirby"],
+      "fiche": {
+        "titre": "Rayman",
+        "texte": "Rayman est un personnage de jeu vidéo créé par le Français Michel Ancel pour l'éditeur Ubisoft. Son premier jeu, un jeu de plates-formes en deux dimensions aux décors dessinés à la main, sort en 1995 sur Atari Jaguar puis sur PlayStation. Le héros a la particularité de ne pas avoir de bras ni de jambes : ses mains et ses pieds flottent autour de son corps. Il devient une mascotte d'Ubisoft et donne naissance à une série, dont sont issus les célèbres Lapins crétins.",
+        "wiki": "Rayman"
+      }
+    },
+    {
+      "q": "Dans quel jeu d'arcade de 1981 Mario apparaît-il pour la première fois, sous le nom de « Jumpman » ?",
+      "choix": ["Donkey Kong", "Mario Bros.", "Popeye", "Super Mario Bros."],
+      "fiche": {
+        "titre": "Donkey Kong",
+        "texte": "Donkey Kong est un jeu d'arcade de Nintendo sorti en 1981, premier jeu conçu par Shigeru Miyamoto. Le joueur y dirige un petit charpentier, appelé Jumpman, qui doit gravir des poutrelles en sautant par-dessus des tonneaux pour délivrer une jeune femme enlevée par un gorille géant. Le personnage aurait ensuite été rebaptisé Mario en référence à Mario Segale, propriétaire de l'entrepôt loué par la filiale américaine de Nintendo. Le succès du jeu assure l'implantation de Nintendo aux États-Unis.",
+        "wiki": "Shigeru Miyamoto"
+      }
+    },
+    {
+      "q": "Quel jeu d'id Software, sorti en 1993, a popularisé le jeu de tir à la première personne ?",
+      "choix": ["Doom", "Quake", "Half-Life", "GoldenEye 007"],
+      "fiche": {
+        "titre": "Doom",
+        "texte": "Doom est un jeu de tir à la première personne développé par le studio américain id Software et sorti en décembre 1993, porté notamment par John Carmack et John Romero. Le joueur, un marine isolé sur une base des lunes de Mars, affronte des hordes de démons venus de l'enfer. Distribué en partie gratuitement selon le principe du shareware, il connaît une diffusion massive. Ses parties en réseau, baptisées « deathmatch », et la possibilité de créer ses propres niveaux ont durablement marqué le genre.",
+        "wiki": "Jeu de tir à la première personne"
+      }
+    },
+    {
+      "q": "Quel jeu, programmé en 1962 au MIT sur un ordinateur PDP-1, est l'un des tout premiers jeux vidéo ?",
+      "choix": ["Spacewar!", "Tennis for Two", "OXO", "Computer Space"],
+      "fiche": {
+        "titre": "Spacewar!",
+        "texte": "Spacewar! est l'un des premiers jeux vidéo de l'histoire, développé en 1962 par Steve Russell et un groupe d'étudiants du Massachusetts Institute of Technology, sur un ordinateur PDP-1. Deux joueurs y pilotent chacun un vaisseau spatial et doivent détruire leur adversaire en évitant d'être attirés par l'étoile centrale, dont la gravité est simulée. Le programme se diffuse dans les universités américaines équipées de ce type de machine. Il inspire en 1971 « Computer Space », l'une des premières bornes d'arcade commercialisées.",
+        "wiki": "Spacewar!"
+      }
+    }
+  ]
+}

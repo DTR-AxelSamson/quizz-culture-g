@@ -1,0 +1,99 @@
+{
+  "id": "newton",
+  "titre": "Isaac Newton",
+  "categorie": "Sciences",
+  "emoji": "🍎",
+  "accroche": "Une pomme, un prisme et trois lois du mouvement : découvrez le génie qui a mis l'Univers en équations.",
+  "questions": [
+    {
+      "q": "Quelle force Isaac Newton a-t-il expliquée par une loi dite « universelle » ?",
+      "choix": ["La gravitation", "Le magnétisme", "L'électricité", "La force nucléaire"],
+      "fiche": {
+        "titre": "La gravitation universelle",
+        "texte": "La loi universelle de la gravitation, formulée par Isaac Newton, affirme que deux corps s'attirent avec une force proportionnelle au produit de leurs masses et inversement proportionnelle au carré de la distance qui les sépare. Elle est dite « universelle » car la même loi explique la chute des objets sur Terre, le mouvement de la Lune et celui des planètes autour du Soleil. Elle rend aussi compte des marées et de la trajectoire des comètes. Au XXe siècle, la relativité générale d'Einstein l'a englobée dans une théorie plus vaste.",
+        "wiki": "Loi universelle de la gravitation"
+      }
+    },
+    {
+      "q": "Selon une célèbre anecdote, la chute de quel fruit aurait inspiré Newton ?",
+      "choix": ["Une pomme", "Une poire", "Une orange", "Une noix"],
+      "fiche": {
+        "titre": "La pomme de Newton",
+        "texte": "Selon une anecdote célèbre, c'est en voyant une pomme tomber d'un arbre que le jeune Isaac Newton aurait eu l'intuition que la force qui attire les objets vers le sol pourrait aussi retenir la Lune sur son orbite. La scène se serait déroulée vers 1666 dans le jardin de la maison familiale de Woolsthorpe, où il s'était réfugié pendant une épidémie de peste. L'histoire a été rapportée par plusieurs de ses proches, dont son ami William Stukeley. En revanche, l'idée que le fruit lui serait tombé sur la tête est une légende.",
+        "wiki": "Isaac Newton"
+      }
+    },
+    {
+      "q": "Avec quel objet Newton a-t-il décomposé la lumière blanche en couleurs ?",
+      "choix": ["Un prisme", "Une loupe", "Un miroir", "Un kaléidoscope"],
+      "fiche": {
+        "titre": "Le prisme et la lumière",
+        "texte": "Dans les années 1660, Isaac Newton fait passer un rayon de soleil à travers un prisme de verre et obtient un spectre coloré allant du rouge au violet. En recomposant ces couleurs à l'aide d'un second prisme, il montre que la lumière blanche est un mélange de toutes les couleurs, et non une lumière pure que le verre viendrait colorer. Il distingue sept couleurs dans le spectre, par analogie avec les sept notes de la gamme. Ses travaux d'optique sont rassemblés dans son traité « Opticks », publié en 1704.",
+        "wiki": "Prisme (optique)"
+      }
+    },
+    {
+      "q": "Quel instrument d'observation Newton a-t-il perfectionné en utilisant un miroir à la place d'une lentille ?",
+      "choix": ["Le télescope", "Le microscope", "Le périscope", "Le sextant"],
+      "fiche": {
+        "titre": "Le télescope de Newton",
+        "texte": "Le télescope de Newton est un instrument d'observation astronomique conçu par Isaac Newton vers 1668. Au lieu d'une lentille, il utilise un miroir concave pour collecter la lumière, renvoyée sur le côté du tube par un petit miroir plan incliné. Ce dispositif évite les irisations colorées qui gênaient les lunettes astronomiques de l'époque. Présenté à la Royal Society de Londres, cet instrument contribue à faire connaître Newton, qui en devient membre en 1672. Ce type de télescope reste aujourd'hui très prisé des astronomes amateurs.",
+        "wiki": "Télescope de Newton"
+      }
+    },
+    {
+      "q": "Dans quelle université Newton a-t-il étudié puis enseigné ?",
+      "choix": ["Cambridge", "Oxford", "Édimbourg", "Glasgow"],
+      "fiche": {
+        "titre": "Newton à Cambridge",
+        "texte": "Isaac Newton entre en 1661 au Trinity College de l'université de Cambridge, l'une des plus anciennes d'Angleterre. Il y découvre les travaux de Descartes, de Galilée et de Kepler. En 1669, à seulement 26 ans, il succède à son maître Isaac Barrow à la prestigieuse chaire lucasienne de mathématiques, qu'il occupe pendant plus de trente ans. Il représente aussi l'université au Parlement. Bien plus tard, cette même chaire lucasienne sera notamment occupée par le physicien Stephen Hawking.",
+        "wiki": "Université de Cambridge"
+      }
+    },
+    {
+      "q": "Quelle grandeur physique se mesure en newtons ?",
+      "choix": ["La force", "L'énergie", "La puissance", "La pression"],
+      "fiche": {
+        "titre": "Le newton",
+        "texte": "Le newton, de symbole N, est l'unité de force du Système international, nommée en l'honneur d'Isaac Newton. Un newton correspond à la force qui communique à une masse d'un kilogramme une accélération d'un mètre par seconde carrée. Cette définition découle directement de la deuxième loi du mouvement de Newton, selon laquelle la force est égale au produit de la masse par l'accélération. À la surface de la Terre, un objet d'environ 100 grammes pèse à peu près un newton.",
+        "wiki": "Newton (unité)"
+      }
+    },
+    {
+      "q": "Quel ouvrage fondamental, exposant les lois du mouvement, Newton publie-t-il en 1687 ?",
+      "choix": ["Principia Mathematica", "De revolutionibus", "Astronomia nova", "Sidereus nuncius"],
+      "fiche": {
+        "titre": "Principia Mathematica",
+        "texte": "Les « Philosophiæ naturalis principia mathematica », ou « Principes mathématiques de la philosophie naturelle », sont l'œuvre maîtresse d'Isaac Newton, publiée en latin en 1687. Il y énonce les trois lois du mouvement, dont le principe d'inertie, ainsi que la loi de la gravitation universelle. La publication a été encouragée et financée par l'astronome Edmond Halley. Considéré comme l'un des livres les plus importants de l'histoire des sciences, l'ouvrage a été traduit en français au XVIIIe siècle par Émilie du Châtelet.",
+        "wiki": "Philosophiæ naturalis principia mathematica"
+      }
+    },
+    {
+      "q": "Avec quel savant allemand Newton s'est-il disputé la paternité du calcul infinitésimal ?",
+      "choix": ["Gottfried Wilhelm Leibniz", "Johannes Kepler", "Carl Friedrich Gauss", "Leonhard Euler"],
+      "fiche": {
+        "titre": "Gottfried Wilhelm Leibniz",
+        "texte": "Gottfried Wilhelm Leibniz est un philosophe et mathématicien allemand qui a développé le calcul infinitésimal indépendamment de Newton. Newton avait élaboré sa « méthode des fluxions » dès les années 1660 sans la publier, tandis que Leibniz publia ses travaux à partir de 1684. Une violente querelle de priorité éclata entre leurs partisans ; en 1712, la Royal Society, présidée par Newton, rendit un rapport en faveur de ce dernier. Les historiens reconnaissent aujourd'hui deux découvertes indépendantes, et les notations de Leibniz sont celles qui se sont imposées.",
+        "wiki": "Gottfried Wilhelm Leibniz"
+      }
+    },
+    {
+      "q": "Quelle institution publique Newton a-t-il dirigée à Londres à la fin de sa vie, traquant les faussaires ?",
+      "choix": ["La Monnaie royale", "La Banque d'Angleterre", "L'Observatoire de Greenwich", "Le British Museum"],
+      "fiche": {
+        "titre": "Newton à la Monnaie royale",
+        "texte": "En 1696, Isaac Newton quitte Cambridge pour Londres, où il est nommé gardien de la Monnaie royale, puis il en devient le directeur en 1699, fonction qu'il conserve jusqu'à sa mort. Il supervise la grande refonte des pièces de monnaie anglaises et poursuit avec acharnement les faux-monnayeurs, dont certains sont envoyés à la potence. Cette charge lucrative fait de lui un homme riche. Anobli par la reine Anne en 1705, il devient « Sir Isaac Newton ». Il meurt en 1727 et est inhumé à l'abbaye de Westminster.",
+        "wiki": "Royal Mint"
+      }
+    },
+    {
+      "q": "Quel poète anglais a composé l'épitaphe : « Dieu dit : Que Newton soit ! et tout fut lumière » ?",
+      "choix": ["Alexander Pope", "John Milton", "William Blake", "Lord Byron"],
+      "fiche": {
+        "titre": "Alexander Pope",
+        "texte": "Alexander Pope est un poète anglais du XVIIIe siècle, célèbre pour ses vers satiriques et son « Essai sur l'homme ». Il est l'auteur d'une épitaphe destinée à Isaac Newton, devenue fameuse : « La Nature et ses lois se cachaient dans la nuit ; Dieu dit : Que Newton soit ! et tout fut lumière. » Ces vers parodient la Genèse et traduisent l'admiration qu'inspirait le savant, considéré de son vivant comme celui qui avait dévoilé l'ordre de l'Univers. Ils ne figurent toutefois pas sur son tombeau de l'abbaye de Westminster.",
+        "wiki": "Alexander Pope"
+      }
+    }
+  ]
+}

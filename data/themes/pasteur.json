@@ -1,0 +1,99 @@
+{
+  "id": "pasteur",
+  "titre": "Louis Pasteur",
+  "categorie": "Sciences",
+  "emoji": "🔬",
+  "accroche": "Microbes, vaccins et ballons à col de cygne : suivez le savant jurassien qui a révolutionné la médecine.",
+  "questions": [
+    {
+      "q": "Quel procédé de conservation des aliments par chauffage doit son nom à Louis Pasteur ?",
+      "choix": ["La pasteurisation", "L'appertisation", "La lyophilisation", "La salaison"],
+      "fiche": {
+        "titre": "La pasteurisation",
+        "texte": "La pasteurisation est un procédé de conservation qui consiste à chauffer un aliment à une température modérée, généralement entre 60 et 90 °C, pendant un temps déterminé, puis à le refroidir rapidement. Elle détruit une grande partie des micro-organismes sans trop altérer le goût. Louis Pasteur la met au point dans les années 1860 pour empêcher le vin de s'altérer, avant qu'elle ne soit appliquée à la bière puis au lait. Contrairement à la stérilisation, elle ne détruit pas tous les germes : le produit doit souvent être conservé au froid.",
+        "wiki": "Pasteurisation"
+      }
+    },
+    {
+      "q": "Quelle était la discipline de formation de Louis Pasteur, qui n'était pas médecin ?",
+      "choix": ["La chimie", "La pharmacie", "La botanique", "L'astronomie"],
+      "fiche": {
+        "titre": "Pasteur, chimiste",
+        "texte": "Louis Pasteur n'était pas médecin mais chimiste de formation. Entré à l'École normale supérieure en 1843, il obtient l'agrégation de sciences physiques puis soutient en 1847 un doctorat en chimie et en physique. Ses premiers travaux portent sur les cristaux, avant qu'il ne s'intéresse aux fermentations, puis aux maladies infectieuses. Ce parcours lui valut l'hostilité d'une partie du monde médical, mais il fut élu à l'Académie de médecine en 1873 et à l'Académie française en 1881.",
+        "wiki": "Louis Pasteur"
+      }
+    },
+    {
+      "q": "Quelle théorie Pasteur a-t-il réfutée grâce à ses ballons à col de cygne ?",
+      "choix": ["La génération spontanée", "Le phlogistique", "La sélection naturelle", "L'héliocentrisme"],
+      "fiche": {
+        "titre": "La génération spontanée",
+        "texte": "La génération spontanée est l'ancienne théorie selon laquelle des êtres vivants, notamment les micro-organismes, pourraient naître directement de la matière inerte. Au début des années 1860, Pasteur la combat en utilisant des ballons au col étiré en forme de col de cygne : le bouillon qu'ils contiennent, une fois chauffé, reste stérile tant que les poussières de l'air ne peuvent l'atteindre. Il s'oppose ainsi au naturaliste rouennais Félix Pouchet. Ses expériences lui valent en 1862 le prix Alhumbert de l'Académie des sciences.",
+        "wiki": "Génération spontanée"
+      }
+    },
+    {
+      "q": "Dans quelle ville du Jura Louis Pasteur est-il né, en 1822 ?",
+      "choix": ["Dole", "Arbois", "Lons-le-Saunier", "Saint-Claude"],
+      "fiche": {
+        "titre": "Naissance de Pasteur",
+        "texte": "Louis Pasteur naît le 27 décembre 1822 à Dole, dans le Jura, où son père, ancien soldat des armées napoléoniennes, exerce le métier de tanneur. Quelques années plus tard, la famille s'installe à Arbois, petite ville viticole du Jura où Pasteur passe son enfance et à laquelle il restera toute sa vie attaché. Il y fera installer un laboratoire et y étudiera la fermentation du vin. Sa maison natale de Dole et sa maison d'Arbois sont aujourd'hui des musées.",
+        "wiki": "Louis Pasteur"
+      }
+    },
+    {
+      "q": "Contre quelle maladie Pasteur fait-il une démonstration publique de vaccination de moutons en 1881 ?",
+      "choix": ["La maladie du charbon", "La fièvre aphteuse", "La tremblante", "La fièvre catarrhale"],
+      "fiche": {
+        "titre": "La maladie du charbon",
+        "texte": "La maladie du charbon, ou anthrax, est une infection grave causée par la bactérie Bacillus anthracis, qui frappe surtout les herbivores et peut se transmettre à l'homme. En mai 1881, à Pouilly-le-Fort, en Seine-et-Marne, Pasteur organise une expérience publique : une partie d'un troupeau de moutons est vaccinée, l'autre non, puis tous reçoivent une dose mortelle de bactéries. Début juin, les animaux vaccinés ont survécu tandis que les autres sont morts. Ce succès retentissant assure la renommée de la vaccination pastorienne.",
+        "wiki": "Maladie du charbon"
+      }
+    },
+    {
+      "q": "Où repose aujourd'hui la dépouille de Louis Pasteur ?",
+      "choix": ["À l'Institut Pasteur", "Au Panthéon", "Aux Invalides", "Au cimetière du Père-Lachaise"],
+      "fiche": {
+        "titre": "Le tombeau de Pasteur",
+        "texte": "Louis Pasteur meurt le 28 septembre 1895 à Marnes-la-Coquette, près de Paris. Après des funérailles nationales célébrées à Notre-Dame, son corps est provisoirement placé dans un caveau de la cathédrale. Il est transféré en décembre 1896 dans une crypte aménagée sous l'Institut Pasteur, à Paris, décorée de mosaïques de style néo-byzantin évoquant ses grandes découvertes. Sa famille a souhaité qu'il repose dans l'institut qu'il avait fondé grâce à une souscription internationale et inauguré en 1888, plutôt qu'au Panthéon.",
+        "wiki": "Institut Pasteur"
+      }
+    },
+    {
+      "q": "Comment s'appelait le jeune Alsacien qui fut le premier humain soigné par Pasteur contre la rage, en 1885 ?",
+      "choix": ["Joseph Meister", "Jean-Baptiste Jupille", "Louis Thuillier", "Émile Roux"],
+      "fiche": {
+        "titre": "Joseph Meister",
+        "texte": "Joseph Meister est un jeune Alsacien de neuf ans, originaire de Steige, mordu par un chien enragé au début du mois de juillet 1885. Conduit à Paris par sa mère, il reçoit à partir du 6 juillet une série d'injections de moelle de lapin enragé desséchée, sous la responsabilité de Pasteur. L'enfant survit et devient le premier humain traité avec succès contre la rage. Devenu adulte, Joseph Meister fut employé comme gardien de l'Institut Pasteur, où il travailla jusqu'à sa mort en 1940.",
+        "wiki": "Joseph Meister"
+      }
+    },
+    {
+      "q": "Dans quelle ville du Gard Pasteur étudie-t-il à partir de 1865 les maladies du ver à soie ?",
+      "choix": ["Alès", "Nîmes", "Uzès", "Bagnols-sur-Cèze"],
+      "fiche": {
+        "titre": "Pasteur et la pébrine",
+        "texte": "À partir de 1865, à la demande du chimiste Jean-Baptiste Dumas, Louis Pasteur séjourne à Alès, dans le Gard, pour étudier les maladies qui ravagent les élevages de vers à soie des Cévennes, notamment la pébrine. Il montre que cette maladie est due à un parasite transmis de la femelle aux œufs. Il propose alors une méthode de sélection consistant à examiner au microscope chaque papillon femelle et à détruire les pontes contaminées. Ces travaux contribuent à sauver la sériciculture française et orientent Pasteur vers l'étude des maladies contagieuses.",
+        "wiki": "Pébrine"
+      }
+    },
+    {
+      "q": "Quelle propriété des molécules Pasteur découvre-t-il en 1848 en étudiant des cristaux de tartrate ?",
+      "choix": ["La chiralité", "La radioactivité", "La valence", "L'isotopie"],
+      "fiche": {
+        "titre": "La chiralité",
+        "texte": "La chiralité est la propriété d'une molécule qui n'est pas superposable à son image dans un miroir, comme une main droite et une main gauche. En 1848, le jeune Pasteur étudie les cristaux d'un sel de l'acide paratartrique et remarque qu'ils se présentent sous deux formes, images l'une de l'autre. Il les trie patiemment à la pince et constate que leurs solutions dévient la lumière polarisée en sens opposés. Il découvre ainsi la dissymétrie moléculaire, fondement de la stéréochimie, essentielle aujourd'hui en pharmacie.",
+        "wiki": "Chiralité (chimie)"
+      }
+    },
+    {
+      "q": "Quelle maladie animale a permis à Pasteur, vers 1879, de découvrir l'atténuation des microbes ?",
+      "choix": ["Le choléra des poules", "La peste porcine", "La myxomatose", "La morve"],
+      "fiche": {
+        "titre": "Le choléra des poules",
+        "texte": "Le choléra des poules est une maladie infectieuse des volailles, causée par une bactérie aujourd'hui appelée Pasteurella multocida. Vers 1879, Pasteur et ses collaborateurs constatent que des poules inoculées avec une culture vieillie de plusieurs semaines ne meurent pas, puis résistent à une culture fraîche et virulente. Ils découvrent ainsi qu'un microbe peut être affaibli, ou atténué, pour servir de vaccin. Pasteur généralise alors le mot « vaccin », en hommage à Edward Jenner, à toute préparation protégeant contre une maladie infectieuse.",
+        "wiki": "Louis Pasteur"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "canada",
+  "titre": "Le Canada",
+  "categorie": "Géographie",
+  "emoji": "🇨🇦",
+  "accroche": "Des chutes du Niagara aux étendues arctiques du Nunavut, partez à la découverte du deuxième plus vaste pays du monde.",
+  "questions": [
+    {
+      "q": "Quelle est la capitale du Canada ?",
+      "choix": ["Ottawa", "Toronto", "Montréal", "Vancouver"],
+      "fiche": {
+        "titre": "Ottawa",
+        "texte": "Ottawa est la capitale fédérale du Canada, située en Ontario, sur la rive sud de la rivière des Outaouais, qui la sépare du Québec. Elle a été choisie en 1857 par la reine Victoria, notamment parce que sa position, à la limite des régions anglophone et francophone et à bonne distance de la frontière américaine, en faisait un compromis. Sur la colline du Parlement se dressent les édifices néogothiques qui abritent la Chambre des communes et le Sénat. Le canal Rideau la traverse.",
+        "wiki": "Ottawa"
+      }
+    },
+    {
+      "q": "Quelle province canadienne est majoritairement francophone ?",
+      "choix": ["Le Québec", "L'Ontario", "Le Manitoba", "Le Nouveau-Brunswick"],
+      "fiche": {
+        "titre": "Québec",
+        "texte": "Le Québec est la plus vaste province du Canada et la seule dont la majorité de la population est francophone. Le français y est l'unique langue officielle, statut renforcé par la Charte de la langue française, dite « loi 101 », adoptée en 1977. Sa capitale est la ville de Québec, et sa plus grande ville est Montréal. Héritier de la Nouvelle-France, le Québec a organisé deux référendums sur sa souveraineté, en 1980 et en 1995, tous deux remportés par le « non ».",
+        "wiki": "Québec (province)"
+      }
+    },
+    {
+      "q": "Quelles célèbres chutes se trouvent à la frontière entre le Canada et les États-Unis ?",
+      "choix": ["Les chutes du Niagara", "Les chutes Montmorency", "Les chutes Victoria", "Les chutes d'Iguaçu"],
+      "fiche": {
+        "titre": "Chutes du Niagara",
+        "texte": "Les chutes du Niagara se trouvent sur la rivière Niagara, à la frontière entre la province canadienne de l'Ontario et l'État américain de New York. Elles se composent de trois chutes, dont la plus large, les chutes du Fer-à-Cheval, est située principalement du côté canadien. Leur débit exceptionnel en fait l'un des sites naturels les plus visités d'Amérique du Nord. Une partie de leur eau est détournée pour produire de l'hydroélectricité, et des bateaux emmènent les touristes au pied des cascades.",
+        "wiki": "Chutes du Niagara"
+      }
+    },
+    {
+      "q": "Dans quelle ville canadienne se dresse la tour CN, haute de 553 mètres ?",
+      "choix": ["Toronto", "Montréal", "Vancouver", "Calgary"],
+      "fiche": {
+        "titre": "Tour CN",
+        "texte": "La tour CN est une tour de télécommunication et d'observation de 553 mètres, construite à Toronto et achevée en 1976. Elle a longtemps été la plus haute structure autoportante du monde, jusqu'à être dépassée au début du XXIe siècle. Elle offre plusieurs plateformes d'observation, un plancher de verre et un restaurant tournant, et constitue l'emblème de la ville, capitale de l'Ontario et principale métropole du Canada. Son nom vient de la compagnie ferroviaire Canadien National, qui l'a fait bâtir.",
+        "wiki": "Tour CN"
+      }
+    },
+    {
+      "q": "Quel explorateur français planta une croix à Gaspé en 1534 au nom du roi François Ier ?",
+      "choix": ["Jacques Cartier", "Samuel de Champlain", "Jean Cabot", "Cavelier de La Salle"],
+      "fiche": {
+        "titre": "Jacques Cartier",
+        "texte": "Jacques Cartier est un navigateur malouin envoyé par François Ier pour trouver un passage vers l'Asie. En juillet 1534, il plante une grande croix à Gaspé et prend possession du territoire au nom du roi de France. Lors de son deuxième voyage, en 1535, il remonte le fleuve Saint-Laurent jusqu'aux villages iroquoiens de Stadaconé et d'Hochelaga, sur les sites des actuelles villes de Québec et de Montréal. On lui attribue l'usage du mot « Canada », tiré d'un terme iroquoien désignant un village.",
+        "wiki": "Jacques Cartier"
+      }
+    },
+    {
+      "q": "Quel animal figure au revers de la pièce canadienne de 5 cents ?",
+      "choix": ["Le castor", "L'orignal", "Le huard", "L'ours polaire"],
+      "fiche": {
+        "titre": "Castor du Canada",
+        "texte": "Le castor du Canada est un grand rongeur semi-aquatique célèbre pour ses barrages de branches et de boue. Sa fourrure, très recherchée en Europe pour la confection de chapeaux, a été à l'origine du commerce des fourrures qui a structuré l'exploration et la colonisation du Canada aux XVIIe et XVIIIe siècles. Devenu l'un des emblèmes nationaux du pays, il figure depuis 1937 au revers de la pièce de 5 cents, surnommée « nickel ». Il est officiellement reconnu comme emblème du Canada depuis 1975.",
+        "wiki": "Castor du Canada"
+      }
+    },
+    {
+      "q": "Qui fonda la ville de Québec en 1608 ?",
+      "choix": ["Samuel de Champlain", "Jacques Cartier", "Paul de Chomedey de Maisonneuve", "Louis de Buade de Frontenac"],
+      "fiche": {
+        "titre": "Samuel de Champlain",
+        "texte": "Samuel de Champlain est un explorateur et cartographe français, surnommé « le père de la Nouvelle-France ». Le 3 juillet 1608, il fonde un poste de traite sur les rives du Saint-Laurent, à l'endroit où le fleuve se resserre : c'est la naissance de la ville de Québec, dont le nom viendrait d'un mot algonquien signifiant « passage étroit ». Il noue des alliances avec les Hurons et les Algonquins, explore la région des Grands Lacs et dirige la colonie jusqu'à sa mort, à Québec, en 1635.",
+        "wiki": "Samuel de Champlain"
+      }
+    },
+    {
+      "q": "En quelle année est née la Confédération canadienne ?",
+      "choix": ["1867", "1763", "1840", "1931"],
+      "fiche": {
+        "titre": "Confédération canadienne",
+        "texte": "La Confédération canadienne naît le 1er juillet 1867 avec l'entrée en vigueur de l'Acte de l'Amérique du Nord britannique, voté par le Parlement de Londres. Elle réunit au sein d'un nouveau dominion quatre provinces : l'Ontario, le Québec, la Nouvelle-Écosse et le Nouveau-Brunswick. John A. Macdonald en devient le premier Premier ministre. Les autres provinces et territoires rejoignent progressivement la fédération. Le 1er juillet est devenu la fête nationale du pays, la fête du Canada.",
+        "wiki": "Confédération canadienne"
+      }
+    },
+    {
+      "q": "Quel territoire canadien, créé en 1999, est majoritairement peuplé d'Inuits ?",
+      "choix": ["Le Nunavut", "Le Yukon", "Les Territoires du Nord-Ouest", "Le Nunavik"],
+      "fiche": {
+        "titre": "Nunavut",
+        "texte": "Le Nunavut est le plus récent et le plus vaste des territoires du Canada. Il a été créé le 1er avril 1999 par la séparation de la partie orientale des Territoires du Nord-Ouest, à l'issue d'un accord sur les revendications territoriales des Inuits, qui forment la grande majorité de sa population. Son nom signifie « notre terre » en inuktitut, l'une de ses langues officielles. Immense et très peu peuplé, il couvre une grande partie de l'archipel arctique et a pour capitale Iqaluit.",
+        "wiki": "Nunavut"
+      }
+    },
+    {
+      "q": "Quel est le plus haut sommet du Canada ?",
+      "choix": ["Le mont Logan", "Le mont Robson", "Le mont Columbia", "Le mont Saint-Élie"],
+      "fiche": {
+        "titre": "Mont Logan",
+        "texte": "Le mont Logan est le plus haut sommet du Canada, culminant à près de 5 960 mètres dans le territoire du Yukon, au sein des monts Saint-Élie, près de la frontière avec l'Alaska. Deuxième plus haut sommet d'Amérique du Nord, il porte le nom du géologue William Edmond Logan, fondateur de la Commission géologique du Canada. Son massif est l'un des plus volumineux du monde. Sa première ascension a été réalisée en 1925 par une expédition canado-américaine.",
+        "wiki": "Mont Logan"
+      }
+    }
+  ]
+}

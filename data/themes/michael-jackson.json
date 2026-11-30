@@ -1,0 +1,99 @@
+{
+  "id": "michael-jackson",
+  "titre": "Michael Jackson",
+  "categorie": "Musique",
+  "emoji": "🕺",
+  "accroche": "Enfant prodige devenu roi de la pop : revivez la carrière hors norme de Michael Jackson, pas de danse compris.",
+  "questions": [
+    {
+      "q": "Quel album de Michael Jackson, sorti en 1982, est souvent présenté comme le plus vendu de l'histoire ?",
+      "choix": ["« Thriller »", "« Bad »", "« Off the Wall »", "« Dangerous »"],
+      "fiche": {
+        "titre": "Thriller",
+        "texte": "« Thriller » est le sixième album studio de Michael Jackson, sorti en novembre 1982. Porté par des titres comme « Billie Jean » et la chanson-titre, il est généralement présenté comme l'album le plus vendu de l'histoire de la musique. Son clip « Thriller », réalisé par John Landis en 1983, est un court-métrage d'une quinzaine de minutes où le chanteur se transforme en loup-garou puis danse avec des zombies. L'album remporte huit Grammy Awards en une seule soirée, en 1984.",
+        "wiki": "Thriller (album)"
+      }
+    },
+    {
+      "q": "Quel pas de danse, consistant à reculer en donnant l'illusion de marcher, Michael Jackson a-t-il popularisé ?",
+      "choix": ["Le moonwalk", "Le smurf", "Le jerk", "Le twist"],
+      "fiche": {
+        "titre": "Le moonwalk",
+        "texte": "Le moonwalk, ou « marche sur la Lune », est un pas de danse qui donne l'illusion que le danseur avance alors qu'il glisse vers l'arrière. Le mouvement existait avant lui, mais Michael Jackson le rend mondialement célèbre en l'exécutant sur « Billie Jean » lors d'une émission spéciale enregistrée en mars 1983 et diffusée en mai sur la télévision américaine. Le pas devient dès lors sa signature, avec son chapeau noir, son gant blanc pailleté et ses chaussettes blanches.",
+        "wiki": "Michael Jackson"
+      }
+    },
+    {
+      "q": "Au sein de quel groupe familial Michael Jackson a-t-il débuté enfant ?",
+      "choix": ["The Jackson Five", "The Osmonds", "The Temptations", "The Four Tops"],
+      "fiche": {
+        "titre": "The Jackson Five",
+        "texte": "The Jackson Five est un groupe américain formé dans les années 1960 par les frères Jackie, Tito, Jermaine, Marlon et Michael, sous la férule de leur père Joseph. Le benjamin, Michael, en devient très vite le chanteur vedette. À partir de 1970, le groupe enchaîne les numéros un avec « I Want You Back », « ABC », « The Love You Save » et « I'll Be There ». Après un changement de maison de disques au milieu des années 1970, il poursuit sa carrière sous le nom de The Jacksons.",
+        "wiki": "The Jackson Five"
+      }
+    },
+    {
+      "q": "Quel nom, emprunté à l'île de Peter Pan, Michael Jackson donne-t-il à son ranch californien ?",
+      "choix": ["Neverland", "Graceland", "Xanadu", "Wonderland"],
+      "fiche": {
+        "titre": "Neverland Ranch",
+        "texte": "Neverland Ranch est la propriété que Michael Jackson achète en 1988 près de Los Olivos, dans le comté de Santa Barbara, en Californie. Il la baptise du nom du « Pays imaginaire » de Peter Pan, le garçon qui refusait de grandir, auquel il s'identifiait. Le chanteur y fait installer un parc d'attractions avec grande roue et manèges, une gare et son petit train, ainsi qu'un zoo. Il quitte définitivement le domaine après son procès de 2005, à l'issue duquel il est acquitté.",
+        "wiki": "Michael Jackson"
+      }
+    },
+    {
+      "q": "Quelle chanson caritative de 1985 Michael Jackson a-t-il coécrite avec Lionel Richie ?",
+      "choix": ["« We Are the World »", "« Do They Know It's Christmas? »", "« Heal the World »", "« Imagine »"],
+      "fiche": {
+        "titre": "We Are the World",
+        "texte": "« We Are the World » est une chanson écrite par Michael Jackson et Lionel Richie, enregistrée en janvier 1985 par un collectif d'artistes américains réunis sous le nom de USA for Africa. Destinée à récolter des fonds contre la famine qui frappe l'Éthiopie, elle répond au projet britannique Band Aid lancé quelques semaines plus tôt. On y entend notamment Stevie Wonder, Bruce Springsteen, Tina Turner, Bob Dylan et Ray Charles. Le single connaît un succès planétaire et récolte des dizaines de millions de dollars.",
+        "wiki": "We Are the World"
+      }
+    },
+    {
+      "q": "Quel label de Detroit a fait des Jackson Five des vedettes à la fin des années 1960 ?",
+      "choix": ["Motown", "Stax", "Atlantic", "Chess"],
+      "fiche": {
+        "titre": "Motown",
+        "texte": "Motown est une maison de disques fondée en 1959 à Detroit par Berry Gordy, dont le nom vient de « Motor Town », surnom de la capitale américaine de l'automobile. Elle impose un son soul et pop qui fait connaître Diana Ross et les Supremes, Stevie Wonder, Marvin Gaye ou les Temptations. Les Jackson Five y signent à la fin des années 1960 et leur premier album est présenté au public sous le parrainage de Diana Ross. Le groupe quitte le label en 1975.",
+        "wiki": "Motown"
+      }
+    },
+    {
+      "q": "Quel producteur a réalisé avec Michael Jackson les albums « Off the Wall », « Thriller » et « Bad » ?",
+      "choix": ["Quincy Jones", "Phil Spector", "Nile Rodgers", "Berry Gordy"],
+      "fiche": {
+        "titre": "Quincy Jones",
+        "texte": "Quincy Jones (1933-2024) est un musicien, arrangeur et producteur américain, passé par le jazz aux côtés de Count Basie et Frank Sinatra. Il rencontre Michael Jackson sur le tournage du film musical « The Wiz », en 1978, et produit ensuite ses trois albums majeurs : « Off the Wall » (1979), « Thriller » (1982) et « Bad » (1987). Il produit aussi le single caritatif « We Are the World » en 1985. Il compte parmi les artistes les plus récompensés de l'histoire des Grammy Awards.",
+        "wiki": "Quincy Jones"
+      }
+    },
+    {
+      "q": "Dans quelle ville industrielle de l'Indiana Michael Jackson est-il né en 1958 ?",
+      "choix": ["Gary", "Indianapolis", "Fort Wayne", "South Bend"],
+      "fiche": {
+        "titre": "Gary (Indiana)",
+        "texte": "Gary est une ville industrielle de l'Indiana, située au bord du lac Michigan, à une quarantaine de kilomètres de Chicago, et longtemps dominée par les aciéries. Michael Jackson y naît le 29 août 1958, au sein d'une famille nombreuse de condition modeste qui vit dans une petite maison de Jackson Street. Son père Joseph, ouvrier dans la sidérurgie et ancien guitariste, y fait répéter sans relâche ses fils avant de les lancer dans les concours de talents de la région.",
+        "wiki": "Gary (Indiana)"
+      }
+    },
+    {
+      "q": "Quel guitariste virtuose joue le célèbre solo de « Beat It » (1983) ?",
+      "choix": ["Eddie Van Halen", "Slash", "Jimmy Page", "Eric Clapton"],
+      "fiche": {
+        "titre": "Beat It",
+        "texte": "« Beat It » est une chanson de Michael Jackson parue sur l'album « Thriller » et sortie en single en 1983. Pour donner au morceau une couleur rock, le chanteur fait appel à Eddie Van Halen, guitariste du groupe Van Halen, qui improvise le solo en studio ; il aurait accepté de le faire sans être payé. Ce mélange de rock et de musique noire américaine contribue à ouvrir les radios rock à l'artiste. Le clip met en scène deux gangs rivaux réconciliés par la danse.",
+        "wiki": "Beat It"
+      }
+    },
+    {
+      "q": "Quel grand cinéaste a réalisé le clip de dix-huit minutes de « Bad », en 1987 ?",
+      "choix": ["Martin Scorsese", "John Landis", "Steven Spielberg", "Francis Ford Coppola"],
+      "fiche": {
+        "titre": "Martin Scorsese et « Bad »",
+        "texte": "Martin Scorsese, réalisateur de « Taxi Driver » et de « Raging Bull », signe en 1987 le court-métrage accompagnant la chanson « Bad », sur un scénario de Richard Price. Long d'environ dix-huit minutes, le film raconte le retour dans son quartier d'un lycéen issu d'un pensionnat huppé, confronté à une bande de jeunes menée par Wesley Snipes. Tourné en noir et blanc, le film passe à la couleur pour la séquence dansée, filmée dans une station du métro de Brooklyn.",
+        "wiki": "Martin Scorsese"
+      }
+    }
+  ]
+}

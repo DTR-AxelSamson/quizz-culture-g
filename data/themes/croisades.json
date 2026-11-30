@@ -1,0 +1,99 @@
+{
+  "id": "croisades",
+  "titre": "Les croisades",
+  "categorie": "Histoire",
+  "emoji": "⚔️",
+  "accroche": "Chevaliers, sultans et rois en armure : partez pour la Terre sainte sur les routes des croisades.",
+  "questions": [
+    {
+      "q": "Quelle ville sainte était l'objectif principal de la première croisade ?",
+      "choix": ["Jérusalem", "Rome", "Constantinople", "Alexandrie"],
+      "fiche": {
+        "titre": "Première croisade",
+        "texte": "La première croisade est une expédition militaire lancée en 1095 à l'appel du pape Urbain II pour reprendre aux musulmans les lieux saints de la chrétienté. Partis d'Europe occidentale en 1096, les chevaliers traversent l'Empire byzantin et l'Anatolie, prennent Antioche en 1098, puis s'emparent de Jérusalem le 15 juillet 1099, au prix d'un massacre de ses habitants. La croisade aboutit à la création des États latins d'Orient, dont le royaume de Jérusalem.",
+        "wiki": "Première croisade"
+      }
+    },
+    {
+      "q": "Quel sultan reprend Jérusalem aux croisés en 1187 ?",
+      "choix": ["Saladin", "Baybars", "Soliman le Magnifique", "Mehmed II"],
+      "fiche": {
+        "titre": "Saladin",
+        "texte": "Saladin, de son nom arabe Salah ad-Din Yusuf, est un chef militaire d'origine kurde devenu sultan d'Égypte et de Syrie, fondateur de la dynastie ayyoubide. Ayant unifié une grande partie du monde musulman du Proche-Orient, il écrase les armées franques et reprend Jérusalem le 2 octobre 1187, après près d'un siècle de domination chrétienne. Il tient ensuite tête aux souverains européens de la troisième croisade. Mort à Damas en 1193, il a laissé, y compris en Occident, une réputation de chevalerie et de générosité.",
+        "wiki": "Saladin"
+      }
+    },
+    {
+      "q": "Quel roi d'Angleterre, surnommé « Cœur de Lion », participe à la troisième croisade ?",
+      "choix": ["Richard Ier", "Jean sans Terre", "Henri II", "Édouard Ier"],
+      "fiche": {
+        "titre": "Richard Cœur de Lion",
+        "texte": "Richard Ier, dit Richard Cœur de Lion, est roi d'Angleterre de 1189 à 1199. Fils d'Henri II et d'Aliénor d'Aquitaine, il passe l'essentiel de son règne hors d'Angleterre. Parti pour la troisième croisade avec le roi de France Philippe Auguste, il remporte plusieurs victoires face à Saladin, dont celle d'Arsouf en 1191, mais ne parvient pas à reprendre Jérusalem. Capturé sur le chemin du retour par le duc d'Autriche, il est libéré contre une énorme rançon. Il meurt en 1199 au siège de Châlus, en Limousin.",
+        "wiki": "Richard Ier (roi d'Angleterre)"
+      }
+    },
+    {
+      "q": "Quel roi de France, canonisé, meurt devant Tunis en 1270 lors de sa seconde croisade ?",
+      "choix": ["Louis IX", "Philippe Auguste", "Louis VII", "Philippe le Bel"],
+      "fiche": {
+        "titre": "Saint Louis",
+        "texte": "Louis IX, dit Saint Louis, est roi de France de 1226 à 1270. Souverain très pieux, réputé pour son sens de la justice, il fait construire la Sainte-Chapelle à Paris pour abriter la couronne d'épines. Il conduit deux croisades : la septième, en Égypte, où il est fait prisonnier en 1250, puis la huitième, dirigée vers Tunis. Il y meurt de maladie, probablement de la dysenterie, le 25 août 1270. Il est canonisé par le pape Boniface VIII en 1297.",
+        "wiki": "Louis IX"
+      }
+    },
+    {
+      "q": "Dans quelle ville d'Auvergne le pape Urbain II appelle-t-il à la première croisade en 1095 ?",
+      "choix": ["Clermont", "Le Puy-en-Velay", "Aurillac", "Vichy"],
+      "fiche": {
+        "titre": "Concile de Clermont",
+        "texte": "Le concile de Clermont est réuni en novembre 1095 par le pape Urbain II, ancien moine de Cluny d'origine champenoise, dans la ville auvergnate de Clermont, l'actuelle Clermont-Ferrand. Le 27 novembre, devant une foule de clercs et de laïcs rassemblés hors de la ville, il exhorte les chrétiens à porter secours aux chrétiens d'Orient et à libérer le tombeau du Christ. Selon les chroniqueurs, l'assistance lui aurait répondu « Dieu le veut ! », cri qui devint la devise des croisés.",
+        "wiki": "Urbain II"
+      }
+    },
+    {
+      "q": "Quelle ville chrétienne est mise à sac par les croisés de la quatrième croisade, en 1204 ?",
+      "choix": ["Constantinople", "Antioche", "Alexandrie", "Damas"],
+      "fiche": {
+        "titre": "Quatrième croisade",
+        "texte": "La quatrième croisade, prêchée à partir de 1198 à l'initiative du pape Innocent III, devait initialement viser l'Égypte. Endettés envers Venise, qui leur fournit la flotte, les croisés sont détournés vers Zara, puis vers Constantinople, capitale de l'Empire byzantin. Le 13 avril 1204, la ville est prise et livrée à un pillage de trois jours. Les vainqueurs y fondent un Empire latin qui dure jusqu'en 1261, et l'épisode creuse durablement le fossé entre chrétiens d'Orient et d'Occident.",
+        "wiki": "Quatrième croisade"
+      }
+    },
+    {
+      "q": "Quel chef de la première croisade devient le premier souverain latin de Jérusalem, en refusant le titre de roi ?",
+      "choix": ["Godefroy de Bouillon", "Baudouin de Boulogne", "Raymond de Saint-Gilles", "Bohémond de Tarente"],
+      "fiche": {
+        "titre": "Godefroy de Bouillon",
+        "texte": "Godefroy de Bouillon est un seigneur lotharingien, duc de Basse-Lotharingie, qui figure parmi les principaux chefs de la première croisade. Après la prise de Jérusalem en juillet 1099, il est choisi pour gouverner la ville mais refuse, selon la tradition, de porter une couronne d'or là où le Christ avait porté une couronne d'épines. Il prend le titre d'avoué du Saint-Sépulcre. Il meurt dès juillet 1100 et c'est son frère Baudouin qui devient le premier roi de Jérusalem.",
+        "wiki": "Godefroy de Bouillon"
+      }
+    },
+    {
+      "q": "Quel prédicateur entraîne en 1096 des milliers de pauvres gens dans la « croisade populaire » ?",
+      "choix": ["Pierre l'Ermite", "Bernard de Clairvaux", "Foulques de Neuilly", "Robert d'Arbrissel"],
+      "fiche": {
+        "titre": "Pierre l'Ermite",
+        "texte": "Pierre l'Ermite est un prédicateur originaire de la région d'Amiens, qui parcourt le Berry, l'Orléanais et la Rhénanie pour prêcher la croisade après l'appel de 1095. Il rassemble une foule de paysans, de pauvres et de petits chevaliers qui part dès le printemps 1096, avant l'armée des barons : c'est la « croisade populaire » ou « croisade des pauvres gens ». Mal organisée, elle est anéantie par les Turcs en Anatolie en octobre 1096. Pierre rejoint ensuite la croisade des barons jusqu'à Jérusalem.",
+        "wiki": "Pierre l'Ermite"
+      }
+    },
+    {
+      "q": "La chute de quelle ville, en 1291, marque la fin des États latins d'Orient ?",
+      "choix": ["Saint-Jean-d'Acre", "Antioche", "Tripoli", "Jaffa"],
+      "fiche": {
+        "titre": "Chute de Saint-Jean-d'Acre",
+        "texte": "Saint-Jean-d'Acre, port situé sur la côte de l'actuel Israël, devient la capitale du royaume de Jérusalem après la perte de la Ville sainte. Assiégée par l'armée du sultan mamelouk al-Ashraf Khalil à partir d'avril 1291, la ville tombe le 18 mai 1291 malgré la résistance des ordres militaires. Sa chute entraîne en quelques semaines l'abandon des dernières places franques de la côte, comme Tyr, Sidon et Beyrouth. Elle marque la fin de la présence des croisés en Terre sainte.",
+        "wiki": "États latins d'Orient"
+      }
+    },
+    {
+      "q": "Quelle bataille de 1187 voit Saladin anéantir l'armée du royaume de Jérusalem ?",
+      "choix": ["Hattin", "Arsouf", "Montgisard", "Dorylée"],
+      "fiche": {
+        "titre": "Bataille de Hattin",
+        "texte": "La bataille de Hattin se déroule le 4 juillet 1187 près du lac de Tibériade, en Galilée. Assoiffée après une marche épuisante sous un soleil de plomb, l'armée du roi de Jérusalem Guy de Lusignan est encerclée et écrasée par les troupes de Saladin sur les collines dites des « cornes de Hattin ». Le roi est fait prisonnier et la relique de la Vraie Croix est perdue. Privé de son armée, le royaume ne peut empêcher la chute de Jérusalem quelques mois plus tard.",
+        "wiki": "Bataille de Hattin"
+      }
+    }
+  ]
+}

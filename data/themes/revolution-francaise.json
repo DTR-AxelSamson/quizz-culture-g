@@ -1,0 +1,99 @@
+{
+  "id": "revolution-francaise",
+  "titre": "La Révolution française",
+  "categorie": "Histoire",
+  "emoji": "🇫🇷",
+  "accroche": "De la prise de la Bastille à la chute de l'Incorruptible : revivez les années qui ont renversé l'Ancien Régime.",
+  "questions": [
+    {
+      "q": "Quelle forteresse parisienne est prise par les insurgés le 14 juillet 1789 ?",
+      "choix": ["La Bastille", "La Conciergerie", "Le château de Vincennes", "Les Tuileries"],
+      "fiche": {
+        "titre": "Prise de la Bastille",
+        "texte": "La prise de la Bastille a lieu le 14 juillet 1789 à Paris. Inquiets du renvoi du ministre Necker et de la présence de troupes autour de la capitale, des milliers de Parisiens à la recherche d'armes et de poudre attaquent cette forteresse, qui servait de prison d'État et symbolisait l'arbitraire royal. Le gouverneur de Launay est tué et la forteresse est démolie dans les mois suivants. L'événement est devenu le symbole de la Révolution, et le 14 juillet est la fête nationale française depuis 1880.",
+        "wiki": "Prise de la Bastille"
+      }
+    },
+    {
+      "q": "Quel couvre-chef rouge, porté par les sans-culottes, est devenu un symbole de la liberté ?",
+      "choix": ["Le bonnet phrygien", "Le tricorne", "Le bicorne", "Le béret"],
+      "fiche": {
+        "titre": "Bonnet phrygien",
+        "texte": "Le bonnet phrygien est un bonnet souple de couleur rouge, dont la pointe retombe vers l'avant. Assimilé au bonnet que portaient les esclaves affranchis dans la Rome antique, il devient pendant la Révolution française un emblème de la liberté, arboré notamment par les sans-culottes. En juin 1792, les émeutiers envahissant les Tuileries obligent même Louis XVI à s'en coiffer. Il orne aujourd'hui la tête de Marianne, figure allégorique de la République française.",
+        "wiki": "Bonnet phrygien"
+      }
+    },
+    {
+      "q": "Quel texte adopté le 26 août 1789 affirme que « les hommes naissent et demeurent libres et égaux en droits » ?",
+      "choix": ["La Déclaration des droits de l'homme", "Le Code civil", "La Constitution de 1791", "Le Contrat social"],
+      "fiche": {
+        "titre": "Déclaration des droits de l'homme et du citoyen",
+        "texte": "La Déclaration des droits de l'homme et du citoyen est adoptée par l'Assemblée nationale constituante le 26 août 1789. En dix-sept articles, elle proclame des droits « naturels et imprescriptibles » comme la liberté, la propriété, la sûreté et la résistance à l'oppression, ainsi que l'égalité devant la loi et la souveraineté de la nation. Inspirée par la philosophie des Lumières, elle sert de préambule à la Constitution de 1791. Elle fait toujours partie du bloc de constitutionnalité de la Ve République.",
+        "wiki": "Déclaration des droits de l'homme et du citoyen de 1789"
+      }
+    },
+    {
+      "q": "Quel révolutionnaire était surnommé « l'Incorruptible » ?",
+      "choix": ["Maximilien de Robespierre", "Georges Danton", "Jean-Paul Marat", "Camille Desmoulins"],
+      "fiche": {
+        "titre": "Maximilien de Robespierre",
+        "texte": "Maximilien de Robespierre est un avocat d'Arras élu député du tiers état aux états généraux de 1789. Surnommé « l'Incorruptible » pour l'austérité de ses mœurs et la rigueur de ses principes, il devient l'une des principales figures de la Convention. Membre du Comité de salut public à partir de juillet 1793, il est associé à la Terreur, période de répression contre les ennemis supposés de la Révolution. Renversé le 9 thermidor an II, il est guillotiné le lendemain, le 28 juillet 1794.",
+        "wiki": "Maximilien de Robespierre"
+      }
+    },
+    {
+      "q": "Quel officier a composé en 1792 le chant qui deviendra « La Marseillaise » ?",
+      "choix": ["Rouget de Lisle", "Lazare Carnot", "André Chénier", "Lazare Hoche"],
+      "fiche": {
+        "titre": "La Marseillaise",
+        "texte": "« La Marseillaise » est composée à Strasbourg dans la nuit du 25 au 26 avril 1792 par Claude Joseph Rouget de Lisle, officier du génie, peu après la déclaration de guerre à l'Autriche. Intitulée à l'origine « Chant de guerre pour l'armée du Rhin », elle doit son nom actuel aux volontaires marseillais qui la chantent en entrant dans Paris à l'été 1792. Décrétée chant national en 1795, délaissée sous l'Empire puis interdite sous la Restauration, elle est l'hymne national de la France depuis 1879.",
+        "wiki": "La Marseillaise"
+      }
+    },
+    {
+      "q": "Quel révolutionnaire est poignardé dans sa baignoire par Charlotte Corday en 1793 ?",
+      "choix": ["Jean-Paul Marat", "Jacques-René Hébert", "Georges Danton", "Jacques Pierre Brissot"],
+      "fiche": {
+        "titre": "Jean-Paul Marat",
+        "texte": "Jean-Paul Marat est un médecin et journaliste révolutionnaire, célèbre pour son journal « L'Ami du peuple », dans lequel il appelle à la vigilance contre les ennemis de la Révolution. Député montagnard à la Convention, il est l'adversaire acharné des Girondins. Le 13 juillet 1793, la jeune Charlotte Corday, sympathisante girondine venue de Caen, le poignarde dans la baignoire où il soignait une maladie de peau. Sa mort, immortalisée par le tableau de Jacques-Louis David, fait de lui un martyr de la Révolution.",
+        "wiki": "Jean-Paul Marat"
+      }
+    },
+    {
+      "q": "Dans quelle salle de Versailles les députés jurent-ils, le 20 juin 1789, de donner une constitution à la France ?",
+      "choix": ["La salle du Jeu de paume", "La galerie des Glaces", "La salle de l'Opéra", "La salle du Manège"],
+      "fiche": {
+        "titre": "Serment du Jeu de paume",
+        "texte": "Le serment du Jeu de paume est prononcé le 20 juin 1789 à Versailles par les députés du tiers état, qui se sont proclamés Assemblée nationale trois jours plus tôt. Trouvant fermée leur salle de réunion habituelle, ils se rassemblent dans une salle voisine destinée au jeu de paume, ancêtre du tennis. Sous la présidence de l'astronome Bailly, ils jurent de ne jamais se séparer avant d'avoir donné une constitution au royaume. Jacques-Louis David a immortalisé la scène dans un célèbre dessin.",
+        "wiki": "Serment du Jeu de paume"
+      }
+    },
+    {
+      "q": "Dans le calendrier républicain, quel mois suit immédiatement vendémiaire ?",
+      "choix": ["Brumaire", "Frimaire", "Nivôse", "Germinal"],
+      "fiche": {
+        "titre": "Calendrier républicain",
+        "texte": "Le calendrier républicain est utilisé en France de 1793 à 1805. L'an I commence le 22 septembre 1792, au lendemain de l'abolition de la royauté. L'année compte douze mois de trente jours, suivis de cinq ou six jours complémentaires. Les noms des mois, imaginés par le poète Fabre d'Églantine, évoquent les saisons : vendémiaire, brumaire et frimaire pour l'automne, puis nivôse, pluviôse et ventôse pour l'hiver. Les mois sont divisés en trois décades de dix jours.",
+        "wiki": "Calendrier républicain"
+      }
+    },
+    {
+      "q": "Quelle victoire du 20 septembre 1792 arrête l'invasion prussienne, la veille de l'abolition de la royauté ?",
+      "choix": ["Valmy", "Jemmapes", "Fleurus", "Wattignies"],
+      "fiche": {
+        "titre": "Bataille de Valmy",
+        "texte": "La bataille de Valmy se déroule le 20 septembre 1792 en Champagne, dans l'actuel département de la Marne. Les armées françaises commandées par Dumouriez et Kellermann y stoppent l'avancée des troupes prussiennes du duc de Brunswick, qui marchaient sur Paris. Le combat se résume surtout à une canonnade, mais la retraite prussienne qui s'ensuit a une portée symbolique considérable. Le lendemain, la Convention nationale abolit la royauté, et la République est proclamée.",
+        "wiki": "Bataille de Valmy"
+      }
+    },
+    {
+      "q": "Quel club révolutionnaire doit son nom au couvent dominicain de la rue Saint-Honoré où il se réunissait ?",
+      "choix": ["Le club des Jacobins", "Le club des Cordeliers", "Le club des Feuillants", "Le club de Clichy"],
+      "fiche": {
+        "titre": "Club des Jacobins",
+        "texte": "Le club des Jacobins est l'une des sociétés politiques les plus influentes de la Révolution française. Fondé à Versailles en 1789 par des députés bretons, il s'installe ensuite à Paris dans le couvent des Dominicains de la rue Saint-Honoré, appelés « jacobins » parce que leur premier couvent parisien se trouvait rue Saint-Jacques. Doté d'un vaste réseau de sociétés affiliées en province, le club devient le foyer des Montagnards. Il est fermé en novembre 1794, après la chute de Robespierre.",
+        "wiki": "Club des Jacobins"
+      }
+    }
+  ]
+}

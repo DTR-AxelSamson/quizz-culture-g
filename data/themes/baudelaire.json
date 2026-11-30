@@ -1,0 +1,99 @@
+{
+  "id": "baudelaire",
+  "titre": "Baudelaire et les poètes maudits",
+  "categorie": "Littérature",
+  "emoji": "🥀",
+  "accroche": "Spleen, absinthe et révolte : plongez dans l'univers sulfureux de Baudelaire et des poètes qui ont réinventé la poésie.",
+  "questions": [
+    {
+      "q": "Quel recueil de poèmes Charles Baudelaire publie-t-il en 1857 ?",
+      "choix": ["Les Fleurs du mal", "Les Contemplations", "Alcools", "Poèmes saturniens"],
+      "fiche": {
+        "titre": "Les Fleurs du mal",
+        "texte": "Les Fleurs du mal est le grand recueil de poésie en vers de Charles Baudelaire, publié en 1857 par son ami l'éditeur Auguste Poulet-Malassis. Organisé en sections, dont « Spleen et Idéal », il explore l'ennui, la mélancolie, l'érotisme et la fascination pour le mal, mais aussi la quête de beauté et d'idéal. Le recueil vaut à son auteur un procès retentissant dès sa parution. Une deuxième édition augmentée paraît en 1861. L'ouvrage est considéré comme l'un des fondements de la poésie moderne.",
+        "wiki": "Les Fleurs du mal"
+      }
+    },
+    {
+      "q": "Quel poème d'Arthur Rimbaud décrit un jeune soldat qui semble endormi dans la nature ?",
+      "choix": ["Le Dormeur du val", "Ma bohème", "Ophélie", "Le Bateau ivre"],
+      "fiche": {
+        "titre": "Le Dormeur du val",
+        "texte": "« Le Dormeur du val » est un sonnet écrit par Arthur Rimbaud en octobre 1870, alors qu'il n'a que seize ans, pendant la guerre franco-prussienne. Le poème décrit un jeune soldat allongé dans un vallon verdoyant et ensoleillé, qui paraît paisiblement endormi. Ce n'est qu'au dernier vers que le lecteur découvre la vérité : le soldat a « deux trous rouges au côté droit ». Ce contraste saisissant entre la douceur du paysage et la mort en fait l'un des poèmes les plus étudiés de la langue française.",
+        "wiki": "Le Dormeur du val"
+      }
+    },
+    {
+      "q": "Dans « Les Fleurs du mal », à quel oiseau des mers le poète se compare-t-il ?",
+      "choix": ["L'albatros", "Le goéland", "La mouette", "Le cormoran"],
+      "fiche": {
+        "titre": "L'Albatros",
+        "texte": "« L'Albatros » est un poème des Fleurs du mal, ajouté par Baudelaire lors de la deuxième édition de 1861. Il décrit des marins qui, pour s'amuser, capturent un albatros et se moquent de sa démarche gauche sur le pont du navire. L'oiseau, majestueux dans le ciel, devient ridicule une fois à terre. La dernière strophe en livre le sens : le poète, « exilé sur le sol au milieu des huées », est comme cet oiseau, et « ses ailes de géant l'empêchent de marcher ».",
+        "wiki": "Les Fleurs du mal"
+      }
+    },
+    {
+      "q": "De quel écrivain américain Baudelaire a-t-il traduit les nouvelles en français ?",
+      "choix": ["Edgar Allan Poe", "Herman Melville", "Walt Whitman", "Nathaniel Hawthorne"],
+      "fiche": {
+        "titre": "Edgar Allan Poe",
+        "texte": "Edgar Allan Poe est un écrivain américain, maître du récit fantastique et précurseur du roman policier, mort en 1849. Baudelaire découvre son œuvre vers 1847 et reconnaît en lui un frère d'âme. Il consacre de longues années à le traduire et publie notamment les « Histoires extraordinaires » en 1856, puis les « Nouvelles Histoires extraordinaires » en 1857. Ces traductions, d'une grande qualité littéraire, ont largement contribué à la renommée de Poe en France et en Europe.",
+        "wiki": "Edgar Allan Poe"
+      }
+    },
+    {
+      "q": "Quel poète a popularisé l'expression « poètes maudits » dans un ouvrage de 1884 ?",
+      "choix": ["Paul Verlaine", "Stéphane Mallarmé", "Théophile Gautier", "Victor Hugo"],
+      "fiche": {
+        "titre": "Paul Verlaine",
+        "texte": "Paul Verlaine publie en 1884 « Les Poètes maudits », une série d'études consacrées à des poètes qu'il juge méconnus : Tristan Corbière, Arthur Rimbaud et Stéphane Mallarmé. L'édition augmentée de 1888 y ajoute Marceline Desbordes-Valmore, Villiers de L'Isle-Adam et « Pauvre Lelian », anagramme de Paul Verlaine lui-même. L'auteur des « Poèmes saturniens » avait vécu une liaison tumultueuse avec Rimbaud, achevée en 1873 à Bruxelles lorsqu'il le blessa d'un coup de revolver, ce qui lui valut deux ans de prison.",
+        "wiki": "Paul Verlaine"
+      }
+    },
+    {
+      "q": "Pour quel délit Baudelaire est-il condamné en 1857 après la parution des Fleurs du mal ?",
+      "choix": ["Outrage à la morale publique", "Offense à l'Empereur", "Incitation à la révolte", "Diffamation"],
+      "fiche": {
+        "titre": "Le procès des Fleurs du mal",
+        "texte": "En août 1857, Baudelaire et ses éditeurs sont poursuivis devant le tribunal correctionnel de Paris par le procureur Ernest Pinard, qui avait déjà requis contre « Madame Bovary » de Flaubert. Le poète est condamné pour outrage à la morale publique et aux bonnes mœurs à une amende de 300 francs, et six poèmes jugés obscènes doivent être retirés du recueil. Ces « pièces condamnées » restent interdites en France jusqu'en 1949, date à laquelle la Cour de cassation réhabilite enfin l'auteur.",
+        "wiki": "Charles Baudelaire"
+      }
+    },
+    {
+      "q": "Quel poète, né à Montevideo, signa « Les Chants de Maldoror » sous le nom de comte de Lautréamont ?",
+      "choix": ["Isidore Ducasse", "Germain Nouveau", "Tristan Corbière", "Charles Cros"],
+      "fiche": {
+        "titre": "Lautréamont",
+        "texte": "Isidore Ducasse, né à Montevideo en 1846 et mort à Paris en 1870 à seulement vingt-quatre ans, est l'auteur des « Chants de Maldoror », publiés sous le pseudonyme de comte de Lautréamont. Cette œuvre en prose poétique, violente et hallucinée, met en scène Maldoror, figure du mal en révolte contre Dieu et l'humanité. Passée presque inaperçue de son vivant, elle est redécouverte par les surréalistes, qui voient en Lautréamont un précurseur. On lui doit l'image fameuse de la « rencontre fortuite sur une table de dissection d'une machine à coudre et d'un parapluie ».",
+        "wiki": "Lautréamont"
+      }
+    },
+    {
+      "q": "Sous quel titre sont réunis les poèmes en prose de Baudelaire, publiés après sa mort ?",
+      "choix": ["Le Spleen de Paris", "Gaspard de la nuit", "Les Illuminations", "Les Nuits de Paris"],
+      "fiche": {
+        "titre": "Le Spleen de Paris",
+        "texte": "Le Spleen de Paris, également intitulé « Petits poèmes en prose », est un recueil de cinquante textes de Charles Baudelaire publié à titre posthume en 1869. Dans la lignée de « Gaspard de la nuit » d'Aloysius Bertrand, qu'il cite comme modèle, Baudelaire y cherche « le miracle d'une prose poétique, musicale sans rythme et sans rime ». Il y évoque la grande ville moderne, ses foules, ses pauvres et ses solitudes, dans des pièces comme « Le Mauvais Vitrier » ou « Les Yeux des pauvres ».",
+        "wiki": "Le Spleen de Paris"
+      }
+    },
+    {
+      "q": "Quelle femme, surnommée la « Vénus noire », fut la compagne tumultueuse de Baudelaire ?",
+      "choix": ["Jeanne Duval", "Apollonie Sabatier", "Marie Daubrun", "Juliette Drouet"],
+      "fiche": {
+        "titre": "Jeanne Duval",
+        "texte": "Jeanne Duval est une actrice et danseuse métisse, aux origines mal connues, que Baudelaire rencontre vers 1842. Elle devient sa maîtresse et sa muse pendant une vingtaine d'années, au gré de ruptures et de réconciliations. Elle lui inspire plusieurs poèmes des Fleurs du mal, comme « La Chevelure » ou « Le Serpent qui danse », regroupés par la critique sous le nom de cycle de la « Vénus noire ». Malgré leurs déchirements, le poète continue longtemps de lui venir en aide financièrement.",
+        "wiki": "Jeanne Duval"
+      }
+    },
+    {
+      "q": "Comment s'appelait le général, beau-père de Baudelaire, avec qui le poète fut en conflit ?",
+      "choix": ["Jacques Aupick", "Ernest Pinard", "Narcisse Ancelle", "Auguste Poulet-Malassis"],
+      "fiche": {
+        "titre": "Jacques Aupick",
+        "texte": "Jacques Aupick est un officier français qui épouse en 1828 Caroline, la mère de Charles Baudelaire, veuve depuis l'année précédente. Brillant militaire, il devient général, puis ambassadeur à Constantinople et à Madrid, et enfin sénateur sous le Second Empire. Ses rapports avec son beau-fils sont très conflictuels : pour l'éloigner de la bohème parisienne, la famille l'embarque en 1841 pour un long voyage vers les Indes, que le jeune homme interrompt aux Mascareignes. Aupick meurt en 1857, l'année des Fleurs du mal.",
+        "wiki": "Charles Baudelaire"
+      }
+    }
+  ]
+}

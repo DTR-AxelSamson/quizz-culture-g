@@ -1,0 +1,99 @@
+{
+  "id": "de-funes",
+  "titre": "Louis de Funès",
+  "categorie": "Cinéma",
+  "emoji": "😤",
+  "accroche": "Colères homériques, grimaces et répliques cultes : retrouvez le roi de la comédie française et ses rôles inoubliables.",
+  "questions": [
+    {
+      "q": "Quel est le métier de Ludovic Cruchot, le personnage fétiche de Louis de Funès à Saint-Tropez ?",
+      "choix": ["Gendarme", "Douanier", "Facteur", "Instituteur"],
+      "fiche": {
+        "titre": "Le Gendarme de Saint-Tropez",
+        "texte": "« Le Gendarme de Saint-Tropez » est une comédie de Jean Girault sortie en 1964, dans laquelle Louis de Funès incarne Ludovic Cruchot, maréchal des logis-chef muté dans la célèbre station balnéaire varoise. Autoritaire avec ses subordonnés mais servile devant ses supérieurs, il doit en outre surveiller sa fille Nicole. Face à lui, Michel Galabru joue l'adjudant Gerber. Le succès est tel que le film donne naissance à une série de six films tournés entre 1964 et 1982.",
+        "wiki": "Le Gendarme de Saint-Tropez"
+      }
+    },
+    {
+      "q": "Avec quel acteur de Funès forme-t-il un duo culte dans « Le Corniaud » et « La Grande Vadrouille » ?",
+      "choix": ["Bourvil", "Fernandel", "Jean Gabin", "Jean Marais"],
+      "fiche": {
+        "titre": "Bourvil",
+        "texte": "Bourvil, de son vrai nom André Raimbourg, est un acteur et chanteur français né en Normandie en 1917 et mort en 1970. Il forme avec Louis de Funès un duo comique mémorable dans deux films de Gérard Oury : « Le Corniaud » (1965) et « La Grande Vadrouille » (1966). Ce dernier, où les deux compères aident des aviateurs anglais à fuir la France occupée, est resté pendant plus de trente ans le plus grand succès du cinéma en France, avec plus de 17 millions d'entrées.",
+        "wiki": "Bourvil"
+      }
+    },
+    {
+      "q": "Dans quelle comédie de 1973 de Funès joue-t-il un industriel raciste contraint de se déguiser en rabbin ?",
+      "choix": ["Les Aventures de Rabbi Jacob", "Oscar", "Le Grand Restaurant", "Hibernatus"],
+      "fiche": {
+        "titre": "Les Aventures de Rabbi Jacob",
+        "texte": "« Les Aventures de Rabbi Jacob » est une comédie de Gérard Oury sortie en 1973. Louis de Funès y incarne Victor Pivert, un industriel aux préjugés racistes et antisémites qui, poursuivi par des tueurs, se retrouve obligé de se faire passer pour un rabbin venu de New York. La scène où il improvise une danse hassidique lors de l'accueil festif que lui réserve la communauté juive est restée dans toutes les mémoires. Le film tourne en dérision l'intolérance et a connu un immense succès populaire.",
+        "wiki": "Les Aventures de Rabbi Jacob"
+      }
+    },
+    {
+      "q": "Quel génie du crime masqué le commissaire Juve, joué par de Funès, pourchasse-t-il dans les années 1960 ?",
+      "choix": ["Fantômas", "Arsène Lupin", "Belphégor", "Judex"],
+      "fiche": {
+        "titre": "Fantômas",
+        "texte": "Fantômas est un génie du crime créé en 1911 par les romanciers Pierre Souvestre et Marcel Allain. Entre 1964 et 1967, André Hunebelle en tire une trilogie de films d'aventure comiques dans lesquels Jean Marais interprète à la fois Fantômas, au masque bleu, et le journaliste Fandor. Louis de Funès y joue le commissaire Juve, policier vaniteux et colérique sans cesse ridiculisé par le criminel. Ses pitreries volent souvent la vedette et contribuent à faire de lui une star.",
+        "wiki": "Fantômas"
+      }
+    },
+    {
+      "q": "Quel humoriste joue le fils de Louis de Funès dans « L'Aile ou la Cuisse » (1976) ?",
+      "choix": ["Coluche", "Pierre Richard", "Gérard Depardieu", "Michel Blanc"],
+      "fiche": {
+        "titre": "L'Aile ou la Cuisse",
+        "texte": "« L'Aile ou la Cuisse » est une comédie de Claude Zidi sortie en 1976. Louis de Funès y incarne Charles Duchemin, directeur d'un célèbre guide gastronomique, en guerre contre Jacques Tricatel, roi de la restauration industrielle. Son fils Gérard, qu'il destine à lui succéder mais qui rêve d'être clown, est joué par Coluche. C'est le premier film de Louis de Funès après les graves problèmes cardiaques qui l'avaient éloigné des plateaux. La scène de la visite de l'usine Tricatel est restée célèbre.",
+        "wiki": "L'Aile ou la Cuisse"
+      }
+    },
+    {
+      "q": "Quel ministre cupide de Funès incarne-t-il dans « La Folie des grandeurs » (1971) ?",
+      "choix": ["Don Salluste", "Don Juan", "Don Diègue", "Don Camillo"],
+      "fiche": {
+        "titre": "La Folie des grandeurs",
+        "texte": "« La Folie des grandeurs » est une comédie de Gérard Oury sortie en 1971, librement inspirée de « Ruy Blas » de Victor Hugo. Louis de Funès y incarne Don Salluste, ministre avide et détesté du roi d'Espagne, qui, disgracié, cherche à se venger de la reine avec l'aide de son valet Blaze, joué par Yves Montand. Le rôle de Blaze était à l'origine destiné à Bourvil, mort en 1970. Le film regorge de répliques cultes, comme « Il est l'or, monseignor ! ».",
+        "wiki": "La Folie des grandeurs"
+      }
+    },
+    {
+      "q": "De quel instrument Louis de Funès jouait-il dans les bars parisiens avant de percer au cinéma ?",
+      "choix": ["Le piano", "Le saxophone", "La trompette", "L'accordéon"],
+      "fiche": {
+        "titre": "Louis de Funès pianiste",
+        "texte": "Né en 1914 à Courbevoie dans une famille d'origine espagnole, Louis de Funès enchaîne d'abord les petits métiers avant de gagner sa vie comme pianiste de bar, notamment dans les cabarets de Pigalle, pendant et après la guerre. Il suit en parallèle des cours de théâtre et décroche à partir de 1945 de nombreux petits rôles au cinéma. Il est remarqué en 1956 dans « La Traversée de Paris », puis triomphe au théâtre avec « Oscar », avant de devenir une star dans les années 1960.",
+        "wiki": "Louis de Funès"
+      }
+    },
+    {
+      "q": "Quelle passion Louis de Funès cultivait-il dans les jardins de son château de Clermont, près de Nantes ?",
+      "choix": ["Les roses", "Les orchidées", "Les bonsaïs", "Les tulipes"],
+      "fiche": {
+        "titre": "Le jardinier de Clermont",
+        "texte": "À partir de la fin des années 1960, Louis de Funès vit une grande partie de l'année au château de Clermont, au Cellier, en Loire-Atlantique, propriété de la famille de son épouse Jeanne. Loin de l'agitation des tournages, il s'y consacre à sa passion du jardinage, et tout particulièrement à la culture des roses, qu'il soigne avec un grand perfectionnisme. Une variété de rose a d'ailleurs été baptisée de son nom. L'acteur meurt à Nantes le 27 janvier 1983 et repose dans le cimetière du Cellier.",
+        "wiki": "Louis de Funès"
+      }
+    },
+    {
+      "q": "Quel surnom porte Claude Ratinier, le paysan joué par de Funès dans « La Soupe aux choux » (1981) ?",
+      "choix": ["Le Glaude", "Le Bombé", "La Denrée", "Le Pépère"],
+      "fiche": {
+        "titre": "La Soupe aux choux",
+        "texte": "« La Soupe aux choux » est une comédie de Jean Girault sortie en 1981, adaptée du roman de René Fallet. Louis de Funès y incarne Claude Ratinier, dit « le Glaude », un vieux paysan du Bourbonnais qui partage ses journées et ses litres de vin avec son voisin Francis Chérasse, « le Bombé », joué par Jean Carmet. Leur vie est bouleversée par l'arrivée d'un extraterrestre, « la Denrée », interprété par Jacques Villeret, qui tombe sous le charme de la soupe aux choux du Glaude.",
+        "wiki": "La Soupe aux choux (film)"
+      }
+    },
+    {
+      "q": "Quel film de 1982, dont le réalisateur meurt pendant le tournage, est le dernier de Louis de Funès ?",
+      "choix": ["Le Gendarme et les Gendarmettes", "Le Gendarme et les Extra-terrestres", "Le Gendarme se marie", "L'Avare"],
+      "fiche": {
+        "titre": "Le Gendarme et les Gendarmettes",
+        "texte": "« Le Gendarme et les Gendarmettes », sorti en 1982, est le sixième et dernier film de la série des « Gendarme » et le dernier long métrage de Louis de Funès. Cruchot et ses collègues y doivent encadrer quatre jeunes femmes affectées à la brigade de Saint-Tropez, qui sont bientôt enlevées. Le réalisateur Jean Girault, fidèle complice de l'acteur, meurt pendant le tournage et le film est achevé par son assistant Tony Aboyantz. Louis de Funès s'éteint quelques mois après la sortie, en janvier 1983.",
+        "wiki": "Le Gendarme et les Gendarmettes"
+      }
+    }
+  ]
+}

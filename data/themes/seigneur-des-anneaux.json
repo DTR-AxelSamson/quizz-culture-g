@@ -1,0 +1,99 @@
+{
+  "id": "seigneur-des-anneaux",
+  "titre": "Le Seigneur des anneaux",
+  "categorie": "Littérature",
+  "emoji": "💍",
+  "accroche": "Un anneau pour les gouverner tous : partez de la Comté vers le Mordor et prouvez que vous connaissez la Terre du Milieu.",
+  "questions": [
+    {
+      "q": "Qui a écrit « Le Seigneur des anneaux » ?",
+      "choix": ["J. R. R. Tolkien", "C. S. Lewis", "George R. R. Martin", "Terry Pratchett"],
+      "fiche": {
+        "titre": "J. R. R. Tolkien",
+        "texte": "John Ronald Reuel Tolkien (1892-1973) est un écrivain et philologue britannique, né en Afrique du Sud, spécialiste des langues anciennes et professeur à l'université d'Oxford. Après le succès de « Bilbo le Hobbit » en 1937, son éditeur lui réclame une suite : il lui faut plus de dix ans pour achever « Le Seigneur des anneaux », vaste épopée publiée en trois volumes. Créateur d'un monde complet, la Terre du Milieu, avec ses peuples, ses langues et sa mythologie, il est considéré comme le père de la fantasy moderne.",
+        "wiki": "J. R. R. Tolkien"
+      }
+    },
+    {
+      "q": "Quel hobbit se voit confier la mission de détruire l'Anneau unique ?",
+      "choix": ["Frodon", "Bilbon", "Merry", "Pippin"],
+      "fiche": {
+        "titre": "Frodon Sacquet",
+        "texte": "Frodon Sacquet est le héros du « Seigneur des anneaux ». Ce hobbit de la Comté, lointain cousin de Bilbon qui l'a adopté comme héritier, reçoit de lui l'Anneau unique, dont il découvre bientôt le terrible pouvoir. Lors du conseil réuni à Fondcombe, il accepte de porter l'Anneau jusqu'au cœur du pays ennemi pour l'y détruire, accompagné de son fidèle jardinier Samsagace Gamegie, dit Sam. Rongé par le fardeau de l'Anneau, il sort profondément blessé de sa quête. Dans la traduction récente de Daniel Lauzon, il s'appelle Frodo Bessac.",
+        "wiki": "Frodon Sacquet"
+      }
+    },
+    {
+      "q": "Quel magicien, d'abord surnommé « le Gris », accompagne la Communauté de l'Anneau ?",
+      "choix": ["Gandalf", "Saroumane", "Radagast", "Elrond"],
+      "fiche": {
+        "titre": "Gandalf",
+        "texte": "Gandalf est l'un des magiciens, ou Istari, envoyés en Terre du Milieu pour aider les peuples libres. Ami des hobbits, connu pour ses feux d'artifice, il guide la Communauté de l'Anneau au début de la quête. Dans les mines de la Moria, il affronte un Balrog sur le pont de Khazad-dûm et chute avec lui dans l'abîme. Il revient plus tard sous le nom de Gandalf le Blanc, plus puissant encore. Au cinéma, il est incarné par l'acteur britannique Ian McKellen.",
+        "wiki": "Gandalf"
+      }
+    },
+    {
+      "q": "Quel Seigneur des ténèbres a forgé l'Anneau unique pour dominer la Terre du Milieu ?",
+      "choix": ["Sauron", "Saroumane", "Morgoth", "Le Roi-Sorcier d'Angmar"],
+      "fiche": {
+        "titre": "Sauron",
+        "texte": "Sauron est le grand ennemi du « Seigneur des anneaux ». Ancien serviteur de Morgoth, il forge en secret l'Anneau unique au cours du Deuxième Âge, afin de contrôler les autres anneaux de pouvoir et ceux qui les portent, en y transférant une grande partie de sa puissance. Vaincu une première fois, il perd l'Anneau, que le prince Isildur lui arrache en tranchant son doigt. Revenu en force, il règne depuis la tour de Barad-dûr et apparaît sous la forme d'un grand Œil enflammé.",
+        "wiki": "Sauron"
+      }
+    },
+    {
+      "q": "Dans quel volcan l'Anneau unique doit-il être jeté pour être détruit ?",
+      "choix": ["La Montagne du Destin", "Le Mont Solitaire", "Le Caradhras", "Le Mont Venteux"],
+      "fiche": {
+        "titre": "La Montagne du Destin",
+        "texte": "La Montagne du Destin, ou Orodruin, est un volcan du Mordor, le royaume de Sauron. C'est dans ses feux que l'Anneau unique a été forgé, et c'est le seul endroit où il peut être détruit : il doit être jeté dans les Crevasses du Destin, au cœur de la montagne. Au terme d'un épuisant voyage à travers un pays hostile, Frodon et Sam atteignent son sommet. Au moment décisif, Frodon cède pourtant à l'Anneau, qui finit malgré tout par tomber dans la lave.",
+        "wiki": "Mordor"
+      }
+    },
+    {
+      "q": "Quel réalisateur néo-zélandais a adapté la trilogie au cinéma entre 2001 et 2003 ?",
+      "choix": ["Peter Jackson", "Jane Campion", "Guillermo del Toro", "Ridley Scott"],
+      "fiche": {
+        "titre": "Peter Jackson",
+        "texte": "Peter Jackson est un réalisateur néo-zélandais, d'abord connu pour des films d'horreur à petit budget. Il réalise l'adaptation du « Seigneur des anneaux » en trois films tournés simultanément en Nouvelle-Zélande et sortis entre 2001 et 2003. Le dernier volet, « Le Retour du roi », remporte onze Oscars, dont ceux du meilleur film et du meilleur réalisateur. Le succès planétaire de la trilogie a fait de la Nouvelle-Zélande une destination touristique prisée des fans. Il a ensuite adapté « Le Hobbit » en trois films.",
+        "wiki": "Peter Jackson"
+      }
+    },
+    {
+      "q": "Combien de membres compte la Communauté de l'Anneau lorsqu'elle quitte Fondcombe ?",
+      "choix": ["Neuf", "Sept", "Douze", "Treize"],
+      "fiche": {
+        "titre": "La Communauté de l'Anneau",
+        "texte": "La Communauté de l'Anneau réunit neuf compagnons chargés d'escorter le porteur de l'Anneau. Elle compte quatre hobbits, Frodon, Sam, Merry et Pippin, le magicien Gandalf, deux hommes, Aragorn et Boromir de Gondor, l'elfe Legolas et le nain Gimli. Ce nombre est choisi par Elrond pour répondre aux neuf Cavaliers noirs, les Nazgûl, serviteurs de l'ennemi. La Communauté se disperse à la fin du premier volume, lorsque Frodon et Sam partent seuls vers le Mordor ; Boromir meurt peu après, et les autres membres poursuivent leur combat sur différents fronts.",
+        "wiki": "La Communauté de l'anneau"
+      }
+    },
+    {
+      "q": "Quel était le nom de Gollum avant que l'Anneau ne le corrompe ?",
+      "choix": ["Sméagol", "Déagol", "Gríma", "Grishnákh"],
+      "fiche": {
+        "titre": "Gollum",
+        "texte": "Gollum s'appelait à l'origine Sméagol et appartenait à un peuple proche des hobbits vivant au bord d'un fleuve. Le jour de son anniversaire, son ami Déagol découvre l'Anneau en pêchant ; Sméagol le tue pour s'en emparer. Rejeté par les siens, il se réfugie dans les cavernes des Monts Brumeux, où l'Anneau prolonge sa vie pendant des siècles et le transforme en créature misérable. Son surnom vient du bruit de gorge qu'il émet, et il appelle l'Anneau « mon précieux ».",
+        "wiki": "Gollum"
+      }
+    },
+    {
+      "q": "En quelle année paraît en Angleterre le premier tome, « La Communauté de l'anneau » ?",
+      "choix": ["1954", "1937", "1949", "1966"],
+      "fiche": {
+        "titre": "Publication du Seigneur des anneaux",
+        "texte": "« Le Seigneur des anneaux » est publié au Royaume-Uni par la maison Allen & Unwin en trois volumes : « La Communauté de l'anneau » en juillet 1954, « Les Deux Tours » en novembre 1954 et « Le Retour du roi » en octobre 1955. Ce découpage est une décision éditoriale liée au coût du papier, Tolkien considérant son œuvre comme un seul roman. Le livre devient un phénomène dans les années 1960, notamment sur les campus américains. La première traduction française, due à Francis Ledoux, paraît au début des années 1970.",
+        "wiki": "Le Seigneur des anneaux"
+      }
+    },
+    {
+      "q": "Quelle langue elfique inventée par Tolkien s'inspire principalement du finnois ?",
+      "choix": ["Le quenya", "Le sindarin", "Le noir parler", "Le khuzdul"],
+      "fiche": {
+        "titre": "Quenya",
+        "texte": "Le quenya est l'une des langues elfiques imaginées par Tolkien, qui avait commencé à l'élaborer dès les années 1910. Fasciné par le finnois, découvert en lisant le Kalevala, il s'en inspire pour sa phonétique et sa grammaire, avec des apports du latin et du grec. Langue ancienne et savante, le « haut-elfique » joue en Terre du Milieu un rôle comparable au latin dans l'Europe médiévale. Le poème « Namárië », la lamentation de Galadriel, en est le plus long texte publié dans le roman.",
+        "wiki": "Quenya"
+      }
+    }
+  ]
+}

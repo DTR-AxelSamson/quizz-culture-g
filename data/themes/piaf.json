@@ -1,0 +1,99 @@
+{
+  "id": "piaf",
+  "titre": "Édith Piaf",
+  "categorie": "Musique",
+  "emoji": "🌹",
+  "accroche": "Des trottoirs de Paris aux plus grandes scènes du monde : la voix brisée et la vie romanesque d'une légende.",
+  "questions": [
+    {
+      "q": "Quelle chanson d'Édith Piaf, enregistrée en 1960, proclame « Non, rien de rien » ?",
+      "choix": ["« Non, je ne regrette rien »", "« Padam padam »", "« Milord »", "« L'Hymne à l'amour »"],
+      "fiche": {
+        "titre": "Non, je ne regrette rien",
+        "texte": "« Non, je ne regrette rien » est une chanson composée par Charles Dumont sur des paroles de Michel Vaucaire, enregistrée par Édith Piaf en novembre 1960. La chanteuse, alors très affaiblie par la maladie, en fait l'emblème de son retour sur scène et la dédie à la Légion étrangère. Son refrain, qui affirme l'absence de tout regret malgré les épreuves, est devenu indissociable de la vie tumultueuse de l'interprète. C'est aujourd'hui l'une des chansons françaises les plus connues dans le monde.",
+        "wiki": "Non, je ne regrette rien"
+      }
+    },
+    {
+      "q": "Que désigne le mot d'argot « piaf », qui a donné son nom de scène à la chanteuse ?",
+      "choix": ["Un moineau", "Un pigeon", "Une hirondelle", "Un rossignol"],
+      "fiche": {
+        "titre": "La Môme Piaf",
+        "texte": "En argot parisien, le mot « piaf » désigne un moineau. Née à Paris le 19 décembre 1915, la jeune chanteuse de rue, frêle et mesurant à peine un mètre quarante-sept, est surnommée « la Môme Piaf » lorsqu'elle débute en cabaret en 1935. Le petit oiseau des faubourgs, à la fois fragile et gouailleur, colle parfaitement à son image. Elle adopte ensuite le nom d'Édith Piaf, sous lequel elle devient la plus grande chanteuse réaliste de son temps.",
+        "wiki": "Édith Piaf"
+      }
+    },
+    {
+      "q": "Quelle actrice a reçu l'Oscar de la meilleure actrice pour son rôle de Piaf dans « La Môme » ?",
+      "choix": ["Marion Cotillard", "Audrey Tautou", "Juliette Binoche", "Sylvie Testud"],
+      "fiche": {
+        "titre": "La Môme",
+        "texte": "« La Môme » est un film biographique d'Olivier Dahan sorti en 2007, retraçant la vie d'Édith Piaf de son enfance misérable à sa mort. Marion Cotillard y incarne la chanteuse à tous les âges, au prix d'une transformation physique spectaculaire. Sa performance lui vaut en 2008 l'Oscar de la meilleure actrice, le premier décerné à une actrice pour un rôle en langue française. Elle reçoit également le César et le BAFTA de la meilleure actrice pour ce rôle.",
+        "wiki": "La Môme"
+      }
+    },
+    {
+      "q": "Quel champion de boxe, grand amour de Piaf, meurt dans un accident d'avion en 1949 ?",
+      "choix": ["Marcel Cerdan", "Georges Carpentier", "Eugène Criqui", "Jean-Claude Bouttier"],
+      "fiche": {
+        "titre": "Marcel Cerdan",
+        "texte": "Marcel Cerdan est un boxeur français né en 1916 en Algérie et élevé au Maroc, surnommé « le Bombardier marocain ». Champion du monde des poids moyens en 1948 après sa victoire sur Tony Zale, il vit une liaison passionnée avec Édith Piaf, alors qu'il est marié. Le 28 octobre 1949, il périt dans le crash de l'avion qui l'emmenait à New York pour la rejoindre, sur une montagne des Açores. La violoniste Ginette Neveu meurt dans le même accident.",
+        "wiki": "Marcel Cerdan"
+      }
+    },
+    {
+      "q": "Quelle salle parisienne, dirigée par Bruno Coquatrix, Piaf sauve-t-elle de la faillite en 1960-1961 ?",
+      "choix": ["L'Olympia", "Bobino", "Le Casino de Paris", "L'Alhambra"],
+      "fiche": {
+        "titre": "L'Olympia",
+        "texte": "L'Olympia est une célèbre salle de spectacle du boulevard des Capucines, à Paris, reprise en 1954 par Bruno Coquatrix pour en faire un music-hall. À la fin de l'année 1960, la salle connaît de graves difficultés financières. Édith Piaf, pourtant malade, accepte d'y donner une longue série de récitals à partir du 29 décembre 1960, qui attirent les foules et renflouent l'établissement. Elle y crée plusieurs succès et l'Olympia reste depuis associé à sa légende.",
+        "wiki": "Bruno Coquatrix"
+      }
+    },
+    {
+      "q": "Selon la légende, dans quelle rue Piaf serait-elle née, sur les marches d'un immeuble ?",
+      "choix": ["La rue de Belleville", "La rue Lepic", "La rue Mouffetard", "La rue de la Gaîté"],
+      "fiche": {
+        "titre": "Rue de Belleville",
+        "texte": "La rue de Belleville est une voie populaire de l'est parisien, qui sépare les 19e et 20e arrondissements. Selon une légende entretenue par la chanteuse elle-même, Édith Giovanna Gassion serait née le 19 décembre 1915 sur les marches du numéro 72 de cette rue, où une plaque rappelle l'événement. Son acte de naissance indique en réalité qu'elle a vu le jour à l'hôpital Tenon, tout proche. Cette naissance supposée sur le trottoir a nourri le mythe de l'enfant des rues.",
+        "wiki": "Rue de Belleville"
+      }
+    },
+    {
+      "q": "Quel jeune chanteur d'origine grecque Piaf épouse-t-elle en 1962, un an avant sa mort ?",
+      "choix": ["Théo Sarapo", "Jacques Pills", "Charles Aznavour", "Gilbert Bécaud"],
+      "fiche": {
+        "titre": "Théo Sarapo",
+        "texte": "Théo Sarapo, de son vrai nom Théophanis Lamboukas, est un chanteur et acteur français d'origine grecque, né en 1936. De plus de vingt ans plus jeune qu'Édith Piaf, il l'épouse le 9 octobre 1962, ce qui suscite les railleries d'une partie de la presse. Le couple enregistre en duo « À quoi ça sert l'amour ? ». C'est Piaf qui lui a choisi son nom de scène, inspiré du mot grec signifiant « je t'aime ». Il meurt dans un accident de voiture en 1970.",
+        "wiki": "Théo Sarapo"
+      }
+    },
+    {
+      "q": "Quelle compositrice a signé la musique de nombreux succès de Piaf, dont « Milord » ?",
+      "choix": ["Marguerite Monnot", "Nadia Boulanger", "Germaine Tailleferre", "Cécile Chaminade"],
+      "fiche": {
+        "titre": "Marguerite Monnot",
+        "texte": "Marguerite Monnot (1903-1961) est une compositrice française, pianiste de formation classique, qui fut la principale complice musicale d'Édith Piaf. Elle compose pour elle des chansons majeures comme « Mon légionnaire », « L'Hymne à l'amour » ou « Milord », écrite en 1959 sur des paroles de Georges Moustaki. Elle signe également la musique de la comédie musicale « Irma la Douce », créée en 1956. Sa mort en 1961 affecta profondément la chanteuse, son amie de longue date.",
+        "wiki": "Marguerite Monnot"
+      }
+    },
+    {
+      "q": "Quel poète a écrit pour Piaf la pièce « Le Bel Indifférent », créée en 1940 ?",
+      "choix": ["Jean Cocteau", "Jacques Prévert", "Louis Aragon", "Paul Éluard"],
+      "fiche": {
+        "titre": "Jean Cocteau",
+        "texte": "Jean Cocteau (1889-1963), poète, dramaturge et cinéaste, était un ami proche d'Édith Piaf. Il écrit pour elle « Le Bel Indifférent », un court monologue créé en 1940 au théâtre des Bouffes-Parisiens, dans lequel la chanteuse fait ses débuts de comédienne face à un amant muet et distant. Cocteau meurt le 11 octobre 1963 à Milly-la-Forêt, le jour même de l'annonce officielle de la mort de Piaf, une coïncidence qui a beaucoup frappé les esprits.",
+        "wiki": "Jean Cocteau"
+      }
+    },
+    {
+      "q": "Quel patron de cabaret, assassiné en 1936, a découvert la jeune Piaf chantant dans la rue ?",
+      "choix": ["Louis Leplée", "Raymond Asso", "Bruno Coquatrix", "Paul Meurisse"],
+      "fiche": {
+        "titre": "Louis Leplée",
+        "texte": "Louis Leplée était le patron du Gerny's, un cabaret chic proche des Champs-Élysées. En 1935, il remarque Édith Gassion qui chante dans la rue, l'engage et lui donne son surnom de scène, lançant ainsi sa carrière. Le 6 avril 1936, Leplée est retrouvé assassiné à son domicile. Interrogée par la police en raison de ses fréquentations du milieu, la jeune chanteuse est mise hors de cause, mais le scandale menace sa carrière. Le parolier Raymond Asso la prend alors en main.",
+        "wiki": "Édith Piaf"
+      }
+    }
+  ]
+}

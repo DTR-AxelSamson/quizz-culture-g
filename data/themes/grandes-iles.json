@@ -1,0 +1,99 @@
+{
+  "id": "grandes-iles",
+  "titre": "Les grandes îles du monde",
+  "categorie": "Géographie",
+  "emoji": "🏝️",
+  "accroche": "Banquises, jungles et volcans : embarquez pour un tour du monde des îles géantes.",
+  "questions": [
+    {
+      "q": "Quelle est la plus grande île du monde, l'Australie étant considérée comme un continent ?",
+      "choix": ["Le Groenland", "Madagascar", "Sumatra", "Honshū"],
+      "fiche": {
+        "titre": "Groenland",
+        "texte": "Le Groenland est la plus grande île du monde, avec plus de 2,1 millions de kilomètres carrés, l'Australie étant considérée comme un continent. Situé entre l'océan Arctique et l'Atlantique Nord, il est recouvert à environ 80 % par un immense inlandsis, la deuxième plus grande calotte glaciaire du globe après celle de l'Antarctique. Territoire autonome rattaché au royaume de Danemark, il est très peu peuplé, majoritairement par des Inuits. Son nom, « terre verte », lui aurait été donné par le Viking Erik le Rouge pour attirer des colons.",
+        "wiki": "Groenland"
+      }
+    },
+    {
+      "q": "Quelle grande île se trouve au large de la côte sud-est de l'Afrique ?",
+      "choix": ["Madagascar", "Maurice", "La Réunion", "Zanzibar"],
+      "fiche": {
+        "titre": "Madagascar",
+        "texte": "Madagascar est une grande île de l'océan Indien, séparée du continent africain par le canal du Mozambique. Quatrième plus grande île du monde, elle forme un État indépendant depuis 1960, dont la capitale est Antananarivo. Isolée depuis des dizaines de millions d'années, elle abrite une faune et une flore exceptionnelles, en grande partie endémiques, comme les lémuriens, les caméléons ou les baobabs. Elle est parfois surnommée « la Grande Île » ou « l'île Rouge », en raison de la couleur de ses sols latéritiques.",
+        "wiki": "Madagascar"
+      }
+    },
+    {
+      "q": "Quelle est la plus grande île d'Europe ?",
+      "choix": ["La Grande-Bretagne", "L'Islande", "L'Irlande", "La Sardaigne"],
+      "fiche": {
+        "titre": "Grande-Bretagne",
+        "texte": "La Grande-Bretagne est la plus grande île d'Europe et la neuvième du monde, avec environ 209 000 kilomètres carrés. Séparée du continent par la Manche et la mer du Nord, elle regroupe trois nations constitutives du Royaume-Uni : l'Angleterre, l'Écosse et le pays de Galles. Elle ne doit pas être confondue avec le Royaume-Uni, qui comprend aussi l'Irlande du Nord. Depuis 1994, elle est reliée à la France par le tunnel sous la Manche. Son point culminant est le Ben Nevis, en Écosse.",
+        "wiki": "Grande-Bretagne"
+      }
+    },
+    {
+      "q": "Quelle est la plus grande île de la mer Méditerranée ?",
+      "choix": ["La Sicile", "La Sardaigne", "Chypre", "La Corse"],
+      "fiche": {
+        "titre": "Sicile",
+        "texte": "La Sicile est la plus grande île de la Méditerranée, avec environ 25 700 kilomètres carrés, devant la Sardaigne. Séparée de la péninsule italienne par le détroit de Messine, elle forme une région autonome d'Italie dont le chef-lieu est Palerme. Carrefour des civilisations, elle a été tour à tour grecque, romaine, byzantine, arabe, normande et espagnole, comme en témoignent les temples d'Agrigente ou la chapelle Palatine de Palerme. Elle est dominée par l'Etna, le plus haut volcan actif d'Europe.",
+        "wiki": "Sicile"
+      }
+    },
+    {
+      "q": "Quelle île est partagée entre l'Indonésie, la Malaisie et le Brunei ?",
+      "choix": ["Bornéo", "Sumatra", "Mindanao", "Luçon"],
+      "fiche": {
+        "titre": "Bornéo",
+        "texte": "Bornéo est la troisième plus grande île du monde, située en Asie du Sud-Est. Elle est la seule île partagée entre trois États : l'Indonésie, dont la partie, la plus vaste, est appelée Kalimantan, la Malaisie, avec les États de Sabah et du Sarawak, et le petit sultanat de Brunei. Couverte de forêts tropicales parmi les plus anciennes du monde, elle abrite une biodiversité remarquable, dont l'orang-outan. Ces forêts sont toutefois menacées par la déforestation et les plantations de palmiers à huile.",
+        "wiki": "Bornéo"
+      }
+    },
+    {
+      "q": "Sur quelle île des Caraïbes se trouvent Haïti et la République dominicaine ?",
+      "choix": ["Hispaniola", "Cuba", "Porto Rico", "La Jamaïque"],
+      "fiche": {
+        "titre": "Hispaniola",
+        "texte": "Hispaniola est une île des Grandes Antilles, dans la mer des Caraïbes, partagée entre deux États : Haïti à l'ouest et la République dominicaine à l'est. Christophe Colomb y aborde lors de son premier voyage, en décembre 1492, et la baptise « La Isla Española », l'île espagnole. Elle devient la base de la colonisation espagnole en Amérique. La partie occidentale, devenue la colonie française de Saint-Domingue, proclame son indépendance en 1804 sous le nom d'Haïti. L'île culmine au pic Duarte, point le plus haut des Caraïbes.",
+        "wiki": "Hispaniola"
+      }
+    },
+    {
+      "q": "Quelle est la deuxième plus grande île du monde ?",
+      "choix": ["La Nouvelle-Guinée", "Sumatra", "Honshū", "La Grande-Bretagne"],
+      "fiche": {
+        "titre": "Nouvelle-Guinée",
+        "texte": "La Nouvelle-Guinée est la deuxième plus grande île du monde, après le Groenland, avec environ 785 000 kilomètres carrés. Située au nord de l'Australie, elle est partagée entre l'Indonésie, à l'ouest, et la Papouasie-Nouvelle-Guinée, à l'est. Montagneuse et couverte de forêts tropicales, elle abrite une extraordinaire diversité culturelle, avec plusieurs centaines de langues, et des oiseaux spectaculaires comme les paradisiers. Son point culminant, le Puncak Jaya, dépasse 4 800 mètres d'altitude.",
+        "wiki": "Nouvelle-Guinée"
+      }
+    },
+    {
+      "q": "Quelle est l'île la plus peuplée du monde ?",
+      "choix": ["Java", "Honshū", "La Grande-Bretagne", "Luçon"],
+      "fiche": {
+        "titre": "Java",
+        "texte": "Java est une île d'Indonésie et l'île la plus peuplée du monde, avec plus de 150 millions d'habitants, soit plus de la moitié de la population du pays, sur une superficie comparable à celle de l'Angleterre. Elle abrite Jakarta, la plus grande ville d'Indonésie, ainsi que des villes comme Surabaya, Bandung et Yogyakarta. Bordée par une chaîne de volcans actifs, comme le Merapi et le Bromo, elle possède des sols fertiles propices à la riziculture. On y trouve aussi les temples de Borobudur et de Prambanan.",
+        "wiki": "Java (île)"
+      }
+    },
+    {
+      "q": "Quelle est la plus grande île du Canada ?",
+      "choix": ["La terre de Baffin", "L'île Victoria", "L'île d'Ellesmere", "Terre-Neuve"],
+      "fiche": {
+        "titre": "Terre de Baffin",
+        "texte": "La terre de Baffin est la plus grande île du Canada et la cinquième du monde, avec environ 507 000 kilomètres carrés. Située dans l'archipel arctique canadien, au sein du territoire du Nunavut, elle est séparée du Groenland par la baie de Baffin et le détroit de Davis. Elle porte le nom de l'explorateur anglais William Baffin, qui en explora les côtes au début du XVIIe siècle en cherchant le passage du Nord-Ouest. Très peu peuplée, majoritairement par des Inuits, elle abrite la ville d'Iqaluit.",
+        "wiki": "Terre de Baffin"
+      }
+    },
+    {
+      "q": "Quelle île indonésienne se distingue par sa forme singulière, faite de quatre longues péninsules ?",
+      "choix": ["Célèbes", "Sumatra", "Florès", "Timor"],
+      "fiche": {
+        "titre": "Célèbes",
+        "texte": "Célèbes, appelée Sulawesi en indonésien, est une grande île d'Indonésie reconnaissable à sa forme très découpée, composée de quatre longues péninsules montagneuses réunies en un centre, parfois comparée à une orchidée ou à une étoile de mer. Elle se situe à l'est de la ligne Wallace, frontière biogéographique entre les faunes d'Asie et d'Australie, et abrite des espèces endémiques comme le babiroussa ou l'anoa. Sa plus grande ville est Makassar. Elle est notamment connue pour la culture des Toraja et leurs rites funéraires.",
+        "wiki": "Célèbes"
+      }
+    }
+  ]
+}
