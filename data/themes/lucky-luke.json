@@ -1,0 +1,99 @@
+{
+  "id": "lucky-luke",
+  "titre": "Lucky Luke",
+  "categorie": "BD",
+  "emoji": "🤠",
+  "accroche": "Plus rapide que son ombre : chevauchez aux côtés du cow-boy solitaire le plus célèbre de la bande dessinée.",
+  "questions": [
+    {
+      "q": "Comment s'appelle le fidèle cheval de Lucky Luke ?",
+      "choix": ["Jolly Jumper", "Silver", "Tornado", "Trigger"],
+      "fiche": {
+        "titre": "Jolly Jumper",
+        "texte": "Jolly Jumper est le cheval de Lucky Luke, son compagnon inséparable depuis les débuts de la série. Bien plus qu'une simple monture, il est doté d'une intelligence remarquable et commente avec humour, dans ses propres bulles, les situations dans lesquelles se retrouve son maître. Rapide, endurant et fidèle, il le tire d'affaire à de nombreuses reprises. Le duo qu'il forme avec le cow-boy solitaire, s'éloignant ensemble vers l'horizon, est devenu l'image emblématique de la série.",
+        "wiki": "Jolly Jumper"
+      }
+    },
+    {
+      "q": "Comment s'appellent les quatre frères bandits, ennemis jurés de Lucky Luke ?",
+      "choix": ["Les Dalton", "Les James", "Les Clanton", "Les Younger"],
+      "fiche": {
+        "titre": "Les Dalton",
+        "texte": "Les Dalton sont quatre frères bandits, ennemis récurrents de Lucky Luke, reconnaissables à leurs tailles croissantes et à leurs visages identiques. Sans cesse arrêtés puis évadés du pénitencier, ils peuvent compter sur le soutien de leur mère, Ma Dalton. Dans la série, ils sont présentés comme les cousins des véritables frères Dalton, des hors-la-loi américains décimés lors d'une double attaque de banques à Coffeyville, au Kansas, en 1892. Ces derniers étaient apparus dans un album antérieur, « Hors-la-loi ».",
+        "wiki": "Les Dalton"
+      }
+    },
+    {
+      "q": "Quel chien de pénitencier, réputé le plus stupide de l'Ouest, croise souvent la route de Lucky Luke ?",
+      "choix": ["Rantanplan", "Idéfix", "Milou", "Pif"],
+      "fiche": {
+        "titre": "Rantanplan",
+        "texte": "Rantanplan est un chien de garde de pénitencier apparu dans la série Lucky Luke au début des années 1960. Réputé être le chien le plus stupide de l'Ouest, il se trompe systématiquement, prend les bandits pour ses amis et accompagne volontiers les Dalton dans leurs évasions. Son nom fait référence à Rintintin, le chien héroïque des films et séries américaines, dont il est une parodie. Très populaire, il a obtenu sa propre série de bandes dessinées à la fin des années 1980.",
+        "wiki": "Rantanplan"
+      }
+    },
+    {
+      "q": "Quelle chanson Lucky Luke fredonne-t-il en s'éloignant vers le soleil couchant ?",
+      "choix": ["« I'm a poor lonesome cowboy »", "« Oh! Susanna »", "« Home on the Range »", "« Red River Valley »"],
+      "fiche": {
+        "titre": "I'm a poor lonesome cowboy",
+        "texte": "La plupart des albums de Lucky Luke se terminent par la même image : le héros s'éloigne vers le soleil couchant sur son cheval en chantant « I'm a poor lonesome cowboy ». Ce refrain résume le personnage, cow-boy solitaire et justicier sans attaches qui repart toujours seul après avoir rétabli l'ordre. Créée en 1946 par un dessinateur belge, la série est devenue l'un des plus grands succès de la bande dessinée franco-belge, traduite dans de nombreuses langues et adaptée en dessins animés et en films.",
+        "wiki": "Lucky Luke"
+      }
+    },
+    {
+      "q": "Sous quel pseudonyme est connu le dessinateur belge qui a créé Lucky Luke ?",
+      "choix": ["Morris", "Hergé", "Franquin", "Peyo"],
+      "fiche": {
+        "titre": "Morris",
+        "texte": "Morris, de son vrai nom Maurice De Bevere, est un dessinateur belge né en 1923 et mort en 2001. Il crée Lucky Luke en 1946, dans l'Almanach 1947 du journal Spirou, avec l'histoire « Arizona 1880 ». De 1955 à 1977, il travaille avec le scénariste René Goscinny, qui donne à la série son humour et sa galerie de personnages truculents. Morris a dessiné les aventures de son cow-boy pendant plus de cinquante ans, jusqu'à sa mort.",
+        "wiki": "Morris (dessinateur)"
+      }
+    },
+    {
+      "q": "Comment s'appelle le plus petit et le plus colérique des frères Dalton ?",
+      "choix": ["Joe", "Averell", "William", "Jack"],
+      "fiche": {
+        "titre": "Joe Dalton",
+        "texte": "Joe Dalton est le plus petit des quatre frères Dalton, mais aussi le chef de la bande. Colérique et rancunier, il voue une haine féroce à Lucky Luke et pique des crises de rage dès qu'on prononce son nom. Viennent ensuite William et Jack, presque indiscernables, puis Averell, le plus grand, aussi naïf que gourmand, connu pour sa question récurrente : « Quand est-ce qu'on mange ? ». Les frères sont toujours représentés alignés par ordre de taille, de Joe à Averell.",
+        "wiki": "Les Dalton"
+      }
+    },
+    {
+      "q": "Par quoi la cigarette de Lucky Luke a-t-elle été remplacée dans les années 1980 ?",
+      "choix": ["Un brin d'herbe", "Une allumette", "Un cure-dent", "Une sucette"],
+      "fiche": {
+        "titre": "La cigarette de Lucky Luke",
+        "texte": "Pendant près de quarante ans, Lucky Luke a été dessiné une cigarette roulée au coin des lèvres. En 1983, Morris décide de la remplacer par un brin d'herbe, à partir de l'album « Fingers », afin de ne pas donner le mauvais exemple aux jeunes lecteurs. Ce choix lui vaut en 1988 une distinction de l'Organisation mondiale de la santé. Le cow-boy qui tire plus vite que son ombre est ainsi devenu un symbole de la lutte contre le tabagisme dans la bande dessinée.",
+        "wiki": "Lucky Luke"
+      }
+    },
+    {
+      "q": "Quelle aventurière de l'Ouest, au caractère bien trempé, donne son nom à un album de Lucky Luke ?",
+      "choix": ["Calamity Jane", "Annie Oakley", "Belle Starr", "Pearl Hart"],
+      "fiche": {
+        "titre": "Calamity Jane",
+        "texte": "Calamity Jane, de son vrai nom Martha Jane Cannary, est une aventurière américaine du XIXe siècle, figure légendaire de la conquête de l'Ouest. Conductrice d'attelages, éclaireuse à ses dires et amie supposée de Wild Bill Hickok, elle a nourri sa propre légende par des récits largement enjolivés. Dans Lucky Luke, elle apparaît en femme au caractère bien trempé, qui boit, jure et tire mieux que la plupart des hommes, notamment dans l'album qui porte son nom, paru dans les années 1960.",
+        "wiki": "Calamity Jane"
+      }
+    },
+    {
+      "q": "Quel juge excentrique, qui se proclamait « la loi à l'ouest du Pecos », apparaît dans Lucky Luke ?",
+      "choix": ["Roy Bean", "Isaac Parker", "Wyatt Earp", "Pat Garrett"],
+      "fiche": {
+        "titre": "Roy Bean",
+        "texte": "Roy Bean est un personnage réel de l'Ouest américain, juge de paix qui se présentait comme « la loi à l'ouest du Pecos », au Texas. Il rendait la justice dans son saloon de Langtry, baptisé « Jersey Lilly » en hommage à l'actrice britannique Lillie Langtry, dont il était un fervent admirateur. Ses jugements expéditifs et fantaisistes, souvent assortis d'amendes à son profit, ont fait sa légende. Dans Lucky Luke, il apparaît notamment dans l'album « Le Juge », caricaturé en magistrat roublard et truculent.",
+        "wiki": "Roy Bean"
+      }
+    },
+    {
+      "q": "Quel est le titre du premier long métrage d'animation consacré à Lucky Luke, sorti en 1971 ?",
+      "choix": ["Daisy Town", "La Ballade des Dalton", "Les Dalton en cavale", "Tous à l'Ouest"],
+      "fiche": {
+        "titre": "Daisy Town",
+        "texte": "Daisy Town est un film d'animation franco-belge sorti en 1971, réalisé par René Goscinny d'après la série de Morris, avec les studios Belvision. Lucky Luke y arrive dans une petite ville de l'Ouest gangrenée par les bandits, dont il devient le shérif, avant d'affronter les Dalton. C'est le premier long métrage consacré au cow-boy, suivi en 1978 par « La Ballade des Dalton ». L'histoire du film a ensuite été adaptée en bande dessinée dans un album portant le même titre.",
+        "wiki": "Lucky Luke"
+      }
+    }
+  ]
+}

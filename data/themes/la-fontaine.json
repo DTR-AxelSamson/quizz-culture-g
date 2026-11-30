@@ -1,0 +1,99 @@
+{
+  "id": "la-fontaine",
+  "titre": "Les Fables de La Fontaine",
+  "categorie": "Littérature",
+  "emoji": "🦊",
+  "accroche": "Corbeaux flattés, loups cruels et cigales imprévoyantes : revisitez les fables qui ont bercé des générations d'écoliers.",
+  "questions": [
+    {
+      "q": "Dans « Le Corbeau et le Renard », que tient le corbeau en son bec ?",
+      "choix": ["Un fromage", "Un morceau de pain", "Une saucisse", "Une noix"],
+      "fiche": {
+        "titre": "Le Corbeau et le Renard",
+        "texte": "« Le Corbeau et le Renard » est la deuxième fable du premier livre des Fables de Jean de La Fontaine, publié en 1668. Un corbeau perché sur un arbre tient en son bec un fromage, que convoite un renard. Par ses flatteries sur le plumage et la voix de l'oiseau, le rusé renard le pousse à ouvrir le bec pour chanter, et s'empare du fromage tombé à terre. La morale est restée célèbre : « Apprenez que tout flatteur vit aux dépens de celui qui l'écoute ».",
+        "wiki": "Le Corbeau et le Renard"
+      }
+    },
+    {
+      "q": "Chez quelle voisine la Cigale, dépourvue de nourriture, va-t-elle crier famine ?",
+      "choix": ["La Fourmi", "L'Abeille", "La Sauterelle", "La Coccinelle"],
+      "fiche": {
+        "titre": "La Cigale et la Fourmi",
+        "texte": "« La Cigale et la Fourmi » est la fable qui ouvre le premier livre des Fables de La Fontaine. Après avoir chanté tout l'été, la Cigale se trouve fort dépourvue quand vient l'hiver et va crier famine chez la Fourmi, sa voisine, pour lui emprunter quelques grains. Mais la Fourmi, travailleuse et économe, n'est pas prêteuse et lui répond avec ironie : « Vous chantiez ? j'en suis fort aise. Eh bien ! dansez maintenant. » La fable oppose l'insouciance à la prévoyance.",
+        "wiki": "La Cigale et la Fourmi"
+      }
+    },
+    {
+      "q": "« Rien ne sert de courir ; il faut partir à point » : de quelle fable est tirée cette morale ?",
+      "choix": ["Le Lièvre et la Tortue", "Le Lièvre et les Grenouilles", "La Tortue et les deux Canards", "Le Renard et la Cigogne"],
+      "fiche": {
+        "titre": "Le Lièvre et la Tortue",
+        "texte": "« Le Lièvre et la Tortue » est une fable de La Fontaine figurant dans le livre VI. Une tortue lance un pari à un lièvre : elle atteindra le but avant lui. Sûr de sa rapidité, le lièvre prend tout son temps, broute et s'amuse, et ne s'élance que lorsque la tortue est presque arrivée ; il a beau courir, elle gagne la course. La morale, placée dès le premier vers, « Rien ne sert de courir ; il faut partir à point », souligne la valeur de la persévérance et le danger de l'excès de confiance.",
+        "wiki": "Le Lièvre et la Tortue"
+      }
+    },
+    {
+      "q": "Quelle fable s'ouvre sur la morale « La raison du plus fort est toujours la meilleure » ?",
+      "choix": ["Le Loup et l'Agneau", "Le Loup et le Chien", "Les Animaux malades de la peste", "Le Loup et la Cigogne"],
+      "fiche": {
+        "titre": "Le Loup et l'Agneau",
+        "texte": "« Le Loup et l'Agneau » est la dixième fable du livre I de La Fontaine. Un agneau se désaltère dans un ruisseau quand survient un loup affamé qui l'accuse de troubler son eau, puis d'avoir médit de lui l'an passé. L'agneau réfute chaque accusation avec logique, mais le loup, à court d'arguments, finit par l'emporter au fond des bois et le mange « sans autre forme de procès ». La morale, annoncée dès le premier vers, dénonce la loi du plus fort face à l'innocence sans défense.",
+        "wiki": "Le Loup et l'Agneau"
+      }
+    },
+    {
+      "q": "De quel fabuliste grec de l'Antiquité La Fontaine s'est-il largement inspiré ?",
+      "choix": ["Ésope", "Homère", "Hésiode", "Plutarque"],
+      "fiche": {
+        "titre": "Ésope",
+        "texte": "Ésope est un fabuliste grec qui aurait vécu au VIe siècle av. J.-C. Sa vie est entourée de légendes : la tradition en fait un esclave d'origine phrygienne, laid mais d'une grande intelligence, qui aurait été affranchi. Les fables qui lui sont attribuées, transmises oralement puis rassemblées dans des recueils, mettent en scène des animaux pour délivrer une leçon de morale. La Fontaine y puise une grande partie des sujets de ses premiers livres, comme chez le fabuliste latin Phèdre, en les transformant par son art du récit et du vers.",
+        "wiki": "Ésope"
+      }
+    },
+    {
+      "q": "Dans quelle fable un personnage affirme-t-il : « Je plie, et ne romps pas » ?",
+      "choix": ["Le Chêne et le Roseau", "Le Saule et le Vent", "L'Arbre et la Tempête", "Le Roseau et l'Olivier"],
+      "fiche": {
+        "titre": "Le Chêne et le Roseau",
+        "texte": "« Le Chêne et le Roseau » est la vingt-deuxième et dernière fable du livre I de La Fontaine. Le chêne, imposant et fier, plaint le roseau, que le moindre vent fait plier. Le roseau lui répond qu'il craint moins les vents que lui : « Je plie, et ne romps pas ». Survient alors une violente tempête : le roseau ploie, tandis que le chêne résiste, puis est déraciné, lui « de qui la tête au ciel était voisine ». La fable oppose la souplesse à la rigidité orgueilleuse.",
+        "wiki": "Le Chêne et le Roseau"
+      }
+    },
+    {
+      "q": "Dans quelle ville Jean de La Fontaine est-il né en 1621 ?",
+      "choix": ["Château-Thierry", "Reims", "Troyes", "Soissons"],
+      "fiche": {
+        "titre": "Jean de La Fontaine",
+        "texte": "Jean de La Fontaine naît le 8 juillet 1621 à Château-Thierry, en Champagne, dans l'actuel département de l'Aisne. Fils d'un maître des eaux et forêts, il reprend lui-même cette charge, qui lui permet d'observer la nature et les animaux. Après des études de théologie puis de droit, il se consacre à la littérature et fréquente les salons parisiens. Sa maison natale abrite aujourd'hui un musée qui lui est consacré. Il meurt à Paris en 1695.",
+        "wiki": "Jean de La Fontaine"
+      }
+    },
+    {
+      "q": "Quel surintendant des Finances fut le protecteur de La Fontaine avant sa disgrâce en 1661 ?",
+      "choix": ["Nicolas Fouquet", "Jean-Baptiste Colbert", "Michel Le Tellier", "Louvois"],
+      "fiche": {
+        "titre": "Nicolas Fouquet",
+        "texte": "Nicolas Fouquet, surintendant des Finances de Louis XIV, est un grand mécène qui accorde à La Fontaine une pension en échange de poèmes réguliers. Le poète entreprend notamment pour lui « Le Songe de Vaux », en l'honneur de son somptueux château de Vaux-le-Vicomte. Lorsque Fouquet est arrêté en septembre 1661 sur ordre du roi, La Fontaine lui reste fidèle et plaide sa cause dans l'« Élégie aux nymphes de Vaux ». Cette fidélité lui vaut longtemps la méfiance de Colbert.",
+        "wiki": "Nicolas Fouquet"
+      }
+    },
+    {
+      "q": "À qui La Fontaine dédie-t-il le premier recueil de ses Fables, en 1668 ?",
+      "choix": ["Au Dauphin", "À Louis XIV", "À Colbert", "À Madame de Montespan"],
+      "fiche": {
+        "titre": "Le premier recueil des Fables",
+        "texte": "Le premier recueil des Fables de La Fontaine, paru en 1668, rassemble 124 fables réparties en six livres. Il est dédié à Monseigneur le Dauphin, Louis de France, fils aîné de Louis XIV, alors âgé de six ans. Dans le poème de dédicace, La Fontaine déclare : « Je me sers d'animaux pour instruire les hommes ». Le deuxième recueil, publié dix ans plus tard, est dédié à Madame de Montespan, et le dernier livre, paru en 1694, au jeune duc de Bourgogne, petit-fils du roi.",
+        "wiki": "Fables de La Fontaine"
+      }
+    },
+    {
+      "q": "De quelle fable vient la morale « Patience et longueur de temps font plus que force ni que rage » ?",
+      "choix": ["Le Lion et le Rat", "Le Lion et le Moucheron", "Le Rat des villes et le Rat des champs", "Le Lion amoureux"],
+      "fiche": {
+        "titre": "Le Lion et le Rat",
+        "texte": "« Le Lion et le Rat » est une fable de La Fontaine, la onzième du livre II, inspirée d'une fable antique. Un rat sort étourdiment de terre entre les pattes d'un lion, qui l'épargne généreusement. Plus tard, le lion se retrouve pris dans des rets, dont ses rugissements ne peuvent le libérer ; le rat accourt alors et ronge une maille, défaisant tout l'ouvrage. La fable illustre deux morales : « On a souvent besoin d'un plus petit que soi » et « Patience et longueur de temps font plus que force ni que rage ».",
+        "wiki": "Le Lion et le Rat"
+      }
+    }
+  ]
+}

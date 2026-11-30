@@ -1,0 +1,99 @@
+{
+  "id": "louvre",
+  "titre": "Les chefs-d'œuvre du Louvre",
+  "categorie": "Arts",
+  "emoji": "🖼️",
+  "accroche": "Statues antiques, toiles monumentales et trésors millénaires : partez à la découverte du Louvre, bien au-delà de La Joconde.",
+  "questions": [
+    {
+      "q": "Quel tableau d'Eugène Delacroix montre une femme brandissant le drapeau tricolore sur une barricade ?",
+      "choix": ["La Liberté guidant le peuple", "La Mort de Sardanapale", "Les Massacres de Scio", "Le Serment des Horaces"],
+      "fiche": {
+        "titre": "La Liberté guidant le peuple",
+        "texte": "La Liberté guidant le peuple est un tableau peint par Eugène Delacroix en 1830, inspiré par les Trois Glorieuses, les journées révolutionnaires de juillet 1830 qui renversent Charles X. Au centre, une femme du peuple coiffée d'un bonnet phrygien, allégorie de la Liberté, brandit le drapeau tricolore et entraîne les insurgés par-dessus une barricade. À ses côtés, un gamin armé de pistolets aurait inspiré le personnage de Gavroche à Victor Hugo. Acquis par l'État, le tableau est conservé au musée du Louvre.",
+        "wiki": "La Liberté guidant le peuple"
+      }
+    },
+    {
+      "q": "Quelle statue d'Aphrodite sans bras, découverte en 1820 dans les Cyclades, est exposée au Louvre ?",
+      "choix": ["La Vénus de Milo", "La Vénus de Médicis", "La Vénus d'Arles", "La Vénus Callipyge"],
+      "fiche": {
+        "titre": "La Vénus de Milo",
+        "texte": "La Vénus de Milo est une statue grecque en marbre représentant probablement la déesse Aphrodite, datée de la fin du IIe siècle av. J.-C. Elle est découverte en 1820 par un paysan sur l'île de Milo, dans les Cyclades, puis acquise par l'ambassadeur de France à Constantinople, le marquis de Rivière, qui l'offre au roi Louis XVIII. Celui-ci la donne au Louvre en 1821. Ses bras n'ont jamais été retrouvés, et leur position d'origine fait encore l'objet d'hypothèses.",
+        "wiki": "Vénus de Milo"
+      }
+    },
+    {
+      "q": "Quel peintre a réalisé « Le Radeau de la Méduse », exposé au Salon de 1819 ?",
+      "choix": ["Théodore Géricault", "Eugène Delacroix", "Jacques-Louis David", "Antoine-Jean Gros"],
+      "fiche": {
+        "titre": "Le Radeau de la Méduse",
+        "texte": "Le Radeau de la Méduse est un immense tableau de Théodore Géricault, présenté au Salon de 1819 et conservé au musée du Louvre. Il s'inspire du naufrage de la frégate « La Méduse » au large de la Mauritanie en 1816 : abandonnés sur un radeau de fortune, près de cent cinquante passagers dérivent pendant treize jours, et seule une poignée survit, au prix de scènes de folie et de cannibalisme. Pour se documenter, Géricault interroge des rescapés et étudie des cadavres. Le peintre meurt en 1824, à trente-deux ans.",
+        "wiki": "Le Radeau de la Méduse"
+      }
+    },
+    {
+      "q": "Quelle statue grecque du Louvre représente une déesse ailée posée sur une proue de navire ?",
+      "choix": ["La Victoire de Samothrace", "L'Aurore de Rhodes", "La Nikê de Paros", "L'Iris de Délos"],
+      "fiche": {
+        "titre": "La Victoire de Samothrace",
+        "texte": "La Victoire de Samothrace est une statue hellénistique en marbre représentant Nikê, déesse ailée de la victoire, posée sur la proue d'un navire de guerre. Datée du début du IIe siècle av. J.-C., elle est découverte en 1863 sur l'île de Samothrace, en mer Égée, par le consul français Charles Champoiseau. Privée de tête et de bras, elle impressionne par le mouvement de ses ailes déployées et de ses drapés plaqués par le vent. Elle domine depuis la fin du XIXe siècle le grand escalier Daru du Louvre.",
+        "wiki": "Victoire de Samothrace"
+      }
+    },
+    {
+      "q": "Quel célèbre recueil de lois babylonien est gravé sur une stèle de basalte conservée au Louvre ?",
+      "choix": ["Le code de Hammurabi", "Le code Justinien", "La loi des Douze Tables", "Les lois de Manu"],
+      "fiche": {
+        "titre": "Le code de Hammurabi",
+        "texte": "Le code de Hammurabi est un texte juridique babylonien gravé vers 1750 av. J.-C. sur une stèle de basalte noir de plus de deux mètres de haut, sous le règne du roi Hammurabi. Son sommet montre le souverain debout devant le dieu Shamash, divinité de la justice. Rédigé en écriture cunéiforme, il compte près de 300 articles sur la famille, le commerce ou les délits, dont certains appliquent la loi du talion. La stèle a été découverte à Suse, en Iran, par une mission archéologique française en 1901-1902.",
+        "wiki": "Code de Hammurabi"
+      }
+    },
+    {
+      "q": "En quelle année le palais du Louvre ouvre-t-il ses portes au public en tant que musée ?",
+      "choix": ["1793", "1682", "1815", "1848"],
+      "fiche": {
+        "titre": "Naissance du musée du Louvre",
+        "texte": "Le musée du Louvre ouvre ses portes le 10 août 1793, sous la Révolution française, sous le nom de « Muséum central des arts de la République ». Le palais, ancienne forteresse bâtie à la fin du XIIe siècle sous Philippe Auguste puis résidence royale, avait perdu sa fonction principale depuis l'installation de Louis XIV à Versailles en 1682. Les collections, issues des biens de la Couronne, de l'Église et des émigrés, s'enrichissent ensuite considérablement des saisies opérées lors des campagnes de Bonaparte. Le musée porte un temps le nom de musée Napoléon.",
+        "wiki": "Musée du Louvre"
+      }
+    },
+    {
+      "q": "Comment s'appelle la statue égyptienne d'un fonctionnaire assis en tailleur, aux yeux incrustés ?",
+      "choix": ["Le Scribe accroupi", "Le Cheikh el-Beled", "Le Prêtre agenouillé", "Le Vizir assis"],
+      "fiche": {
+        "titre": "Le Scribe accroupi",
+        "texte": "Le Scribe accroupi est une statue égyptienne en calcaire peint, datée de l'Ancien Empire, vers la IVe ou la Ve dynastie. Elle représente un homme assis en tailleur, un rouleau de papyrus déroulé sur les genoux, dans l'attitude d'un scribe prêt à écrire. Ses yeux, faits de cristal de roche, de magnésite et de cuivre, lui donnent un regard d'un réalisme saisissant. Découverte en 1850 à Saqqarah par l'archéologue français Auguste Mariette, elle est l'un des chefs-d'œuvre du département des Antiquités égyptiennes du Louvre.",
+        "wiki": "Le Scribe accroupi"
+      }
+    },
+    {
+      "q": "Quel immense tableau de Véronèse fait face à La Joconde dans la salle des États ?",
+      "choix": ["Les Noces de Cana", "Le Repas chez Lévi", "La Cène", "Le Festin d'Hérode"],
+      "fiche": {
+        "titre": "Les Noces de Cana",
+        "texte": "Les Noces de Cana est un tableau peint par Véronèse en 1562-1563 pour le réfectoire du monastère bénédictin de San Giorgio Maggiore, à Venise. Avec près de dix mètres de large, c'est la plus grande toile du Louvre. Il représente le premier miracle du Christ, changeant l'eau en vin lors d'un mariage, transposé dans un somptueux banquet vénitien réunissant plus d'une centaine de personnages. Saisi par les troupes de Bonaparte en 1797, il n'est jamais retourné en Italie et fait face à La Joconde dans la salle des États.",
+        "wiki": "Les Noces de Cana (Véronèse)"
+      }
+    },
+    {
+      "q": "Pour le tombeau de quel pape Michel-Ange a-t-il sculpté les deux « Esclaves » du Louvre ?",
+      "choix": ["Jules II", "Léon X", "Paul III", "Sixte IV"],
+      "fiche": {
+        "titre": "Les Esclaves de Michel-Ange",
+        "texte": "L'Esclave mourant et l'Esclave rebelle sont deux sculptures en marbre réalisées par Michel-Ange vers 1513-1516 pour le tombeau monumental du pape Jules II, à Rome. Le projet, sans cesse réduit au fil des décennies, ne les a finalement pas intégrées. Michel-Ange les offre à l'exilé florentin Roberto Strozzi, qui les donne au roi de France François Ier. Après être passées par les collections du connétable de Montmorency puis du cardinal de Richelieu, elles entrent au Louvre sous la Révolution.",
+        "wiki": "Michel-Ange"
+      }
+    },
+    {
+      "q": "Quel chancelier du duc de Bourgogne figure agenouillé devant la Vierge dans un tableau de Jan van Eyck ?",
+      "choix": ["Nicolas Rolin", "Philippe Pot", "Jacques Cœur", "Guillaume Hugonet"],
+      "fiche": {
+        "titre": "La Vierge du chancelier Rolin",
+        "texte": "La Vierge du chancelier Rolin est un tableau peint par Jan van Eyck vers 1435 et conservé au musée du Louvre. Il représente Nicolas Rolin, puissant chancelier du duc de Bourgogne Philippe le Bon, agenouillé en prière face à la Vierge qui tient l'Enfant Jésus sur ses genoux, tandis qu'un ange s'apprête à la couronner. Derrière eux s'ouvre un paysage d'une minutie extraordinaire, avec une ville traversée par un fleuve. Nicolas Rolin est aussi connu pour avoir fondé en 1443 les Hospices de Beaune.",
+        "wiki": "La Vierge du chancelier Rolin"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "mythologie-nordique",
+  "titre": "La mythologie nordique",
+  "categorie": "Mythologie",
+  "emoji": "🌳",
+  "accroche": "Ases, géants et loups monstrueux : partez pour Asgard à la découverte des mythes des anciens Scandinaves.",
+  "questions": [
+    {
+      "q": "Quel dieu borgne règne sur les Ases, les principaux dieux nordiques ?",
+      "choix": ["Odin", "Thor", "Tyr", "Freyr"],
+      "fiche": {
+        "titre": "Odin",
+        "texte": "Odin est le dieu principal de la mythologie nordique, souverain des Ases, dieu de la sagesse, de la poésie, de la guerre et de la magie. Selon le mythe, il aurait sacrifié l'un de ses yeux pour boire à la source de Mímir et obtenir la connaissance. Il se serait aussi pendu neuf nuits durant à un arbre pour découvrir le secret des runes. Deux corbeaux, Hugin et Munin, parcourent chaque jour le monde pour lui en rapporter les nouvelles. Sous sa forme anglo-saxonne, Woden, son nom a donné le mot anglais Wednesday.",
+        "wiki": "Odin"
+      }
+    },
+    {
+      "q": "Quel dieu rusé, maître des métamorphoses, est enchaîné par les Ases jusqu'à la fin des temps ?",
+      "choix": ["Loki", "Heimdall", "Bragi", "Njörd"],
+      "fiche": {
+        "titre": "Loki",
+        "texte": "Loki est une figure ambiguë de la mythologie nordique, fils de géant admis parmi les Ases, dont il est tour à tour le compagnon et l'ennemi. Rusé, menteur et capable de changer de forme, il tire souvent les dieux d'embarras après les y avoir lui-même plongés. Pour le punir de ses crimes, les Ases l'enchaînent dans une caverne, sous un serpent dont le venin lui coule sur le visage. Son épouse Sigyn recueille ce venin dans une coupe ; lorsqu'elle la vide, les convulsions de Loki provoqueraient les tremblements de terre.",
+        "wiki": "Loki"
+      }
+    },
+    {
+      "q": "Comment se nomme le frêne géant qui relie les neuf mondes de la mythologie nordique ?",
+      "choix": ["Yggdrasil", "Gungnir", "Midgard", "Ginnungagap"],
+      "fiche": {
+        "titre": "Yggdrasil",
+        "texte": "Yggdrasil est l'arbre cosmique de la mythologie nordique, un frêne gigantesque dont les branches et les racines relient les neuf mondes, parmi lesquels Asgard, le domaine des dieux, et Midgard, celui des hommes. Ses trois racines plongent vers des sources sacrées. Un aigle se tient à son sommet, tandis que le dragon Nidhögg ronge l'une de ses racines ; l'écureuil Ratatosk court le long du tronc pour porter leurs insultes de l'un à l'autre. L'arbre doit trembler lorsque viendra la fin du monde.",
+        "wiki": "Yggdrasil"
+      }
+    },
+    {
+      "q": "Quel nom porte la fin du monde, marquée par une bataille entre dieux et géants, dans la mythologie nordique ?",
+      "choix": ["Le Ragnarök", "Le Niflheim", "Le Jötunheim", "Le Muspellheim"],
+      "fiche": {
+        "titre": "Le Ragnarök",
+        "texte": "Le Ragnarök, souvent traduit par « destin des dieux » ou « crépuscule des dieux », désigne la fin du monde dans la mythologie nordique. Annoncé par un terrible hiver de trois ans, le Fimbulvetr, il voit les géants, les monstres et les morts se lancer à l'assaut des dieux. Odin est englouti par un loup gigantesque, Thor tue le serpent de Midgard avant de succomber à son venin, et le géant de feu Surt embrase l'univers. Un monde nouveau doit ensuite renaître des eaux, repeuplé par quelques dieux et un couple humain survivant.",
+        "wiki": "Ragnarök"
+      }
+    },
+    {
+      "q": "Comment s'appelle le cheval à huit jambes monté par Odin ?",
+      "choix": ["Sleipnir", "Grani", "Skinfaxi", "Gullfaxi"],
+      "fiche": {
+        "titre": "Sleipnir",
+        "texte": "Sleipnir est le cheval à huit jambes d'Odin, le plus rapide de tous les chevaux, capable de galoper sur terre, sur mer et dans les airs. Selon le mythe, il est né d'une ruse : pour retarder un géant bâtisseur qui construisait la muraille d'Asgard, Loki se transforma en jument et attira son étalon, Svadilfari, avant de donner naissance au poulain. Odin monte Sleipnir notamment pour se rendre au royaume des morts. Des pierres gravées de l'île de Gotland, en Suède, semblent représenter ce coursier fabuleux.",
+        "wiki": "Sleipnir"
+      }
+    },
+    {
+      "q": "Quel pont arc-en-ciel relie Asgard, le monde des dieux, à Midgard, celui des hommes ?",
+      "choix": ["Bifröst", "Gjallarbrú", "Vigrid", "Bilskirnir"],
+      "fiche": {
+        "titre": "Bifröst",
+        "texte": "Bifröst est, dans la mythologie nordique, le pont arc-en-ciel qui relie Midgard, le monde des hommes, à Asgard, le domaine des dieux. Il est gardé par le dieu Heimdall, doté d'une vue et d'une ouïe exceptionnelles, qui veille jour et nuit à son extrémité. Lorsque viendra la fin des temps, Heimdall sonnera de son cor, le Gjallarhorn, pour alerter les dieux, et le pont s'effondrera sous les pas des géants de feu. Son nom est parfois traduit par « chemin tremblant ».",
+        "wiki": "Bifröst"
+      }
+    },
+    {
+      "q": "Quel loup monstrueux, enchaîné par les dieux, arracha la main du dieu Tyr ?",
+      "choix": ["Fenrir", "Sköll", "Hati", "Garm"],
+      "fiche": {
+        "titre": "Fenrir",
+        "texte": "Fenrir est un loup gigantesque de la mythologie nordique, fils de Loki et de la géante Angrboda. Inquiets de sa croissance et de sa force, les dieux tentent de l'enchaîner, mais il brise tous les liens jusqu'à ce que les nains forgent Gleipnir, un ruban magique. Méfiant, Fenrir n'accepte de se laisser attacher que si un dieu place la main dans sa gueule en gage de bonne foi : seul Tyr ose le faire, et il y perd la main. Libéré lors du Ragnarök, Fenrir dévore Odin.",
+        "wiki": "Fenrir"
+      }
+    },
+    {
+      "q": "Avec quelle plante le dieu Baldr est-il tué, à l'instigation de Loki ?",
+      "choix": ["Le gui", "Le houx", "Le lierre", "L'if"],
+      "fiche": {
+        "titre": "La mort de Baldr",
+        "texte": "Baldr, fils d'Odin et de Frigg, est le plus beau et le plus aimé des dieux nordiques. Inquiète de rêves annonçant sa mort, sa mère obtient de toutes les choses de la nature le serment de ne jamais lui nuire, mais néglige le gui, qu'elle juge trop jeune. Les dieux s'amusent alors à lancer des objets sur Baldr, devenu invulnérable. Loki façonne un trait de gui et le fait lancer par Höd, le frère aveugle de Baldr, qui le tue sur le coup. Sa mort annonce le Ragnarök.",
+        "wiki": "Baldr"
+      }
+    },
+    {
+      "q": "Quel lettré islandais du XIIIe siècle a rédigé l'Edda en prose ?",
+      "choix": ["Snorri Sturluson", "Egill Skallagrímsson", "Saxo Grammaticus", "Ari Thorgilsson"],
+      "fiche": {
+        "titre": "Snorri Sturluson",
+        "texte": "Snorri Sturluson est un poète, historien et homme politique islandais, né en 1179 et assassiné en 1241. Vers 1220, il rédige l'Edda en prose, un traité de poétique destiné aux scaldes, qui expose de manière détaillée les mythes nordiques, de la création du monde au Ragnarök. On lui doit aussi la « Heimskringla », vaste histoire des rois de Norvège. Avec l'Edda poétique, recueil de poèmes anonymes, son œuvre constitue la principale source de notre connaissance de la mythologie scandinave.",
+        "wiki": "Snorri Sturluson"
+      }
+    },
+    {
+      "q": "Quel géant primordial, tué par Odin et ses frères, donna son corps pour former le monde ?",
+      "choix": ["Ymir", "Surt", "Thrym", "Mímir"],
+      "fiche": {
+        "titre": "Ymir",
+        "texte": "Ymir est le premier des géants dans la mythologie nordique. Il naît dans le Ginnungagap, le vide originel, de la rencontre entre les glaces du Niflheim et la chaleur du Muspellheim, et se nourrit du lait de la vache primordiale Audhumla. Odin et ses frères Vili et Vé le tuent et façonnent l'univers à partir de son corps : sa chair devient la terre, son sang les mers, ses os les montagnes et son crâne la voûte céleste. De ses sourcils, ils font l'enceinte de Midgard.",
+        "wiki": "Ymir"
+      }
+    }
+  ]
+}

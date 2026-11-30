@@ -1,0 +1,99 @@
+{
+  "id": "van-gogh",
+  "titre": "Vincent van Gogh",
+  "categorie": "Arts",
+  "emoji": "🌻",
+  "accroche": "Tournesols, nuits étoilées et champs de blé : suivez le destin tourmenté du génie néerlandais de la couleur.",
+  "questions": [
+    {
+      "q": "Quelle partie de son corps Vincent van Gogh s'est-il mutilée en 1888 ?",
+      "choix": ["Une oreille", "Un doigt", "Une main", "Le nez"],
+      "fiche": {
+        "titre": "L'oreille coupée",
+        "texte": "Le 23 décembre 1888, à Arles, Vincent van Gogh se tranche tout ou partie de l'oreille gauche avec un rasoir, à la suite d'une violente dispute avec le peintre Paul Gauguin, venu le rejoindre deux mois plus tôt. Il aurait ensuite remis le morceau d'oreille à une jeune femme d'une maison close. Hospitalisé, il peint peu après son célèbre « Autoportrait à l'oreille bandée ». Cet épisode, marqué par de graves troubles psychiques, met fin au projet d'atelier commun dont Van Gogh rêvait dans sa « Maison jaune ».",
+        "wiki": "Vincent van Gogh"
+      }
+    },
+    {
+      "q": "Quelles fleurs jaunes Van Gogh a-t-il peintes dans une célèbre série de tableaux ?",
+      "choix": ["Des tournesols", "Des jonquilles", "Des mimosas", "Des boutons-d'or"],
+      "fiche": {
+        "titre": "Les Tournesols",
+        "texte": "Les Tournesols est une série de natures mortes peintes par Vincent van Gogh à Paris, puis à Arles en 1888 et 1889. Les plus célèbres, représentant des bouquets de tournesols dans un vase, devaient décorer la chambre destinée à son ami Paul Gauguin dans la « Maison jaune ». Peintes dans une gamme éclatante de jaunes, elles témoignent de l'usage audacieux que l'artiste fait de la couleur. Plusieurs versions sont aujourd'hui conservées dans de grands musées, comme la National Gallery de Londres.",
+        "wiki": "Les Tournesols"
+      }
+    },
+    {
+      "q": "De quel pays Vincent van Gogh était-il originaire ?",
+      "choix": ["Les Pays-Bas", "La Belgique", "L'Allemagne", "Le Danemark"],
+      "fiche": {
+        "titre": "Origines de Van Gogh",
+        "texte": "Vincent van Gogh naît le 30 mars 1853 à Groot-Zundert, dans le Brabant-Septentrional, aux Pays-Bas, dans la famille d'un pasteur protestant. Avant de devenir peintre, il travaille pour la maison de marchands d'art Goupil, à La Haye, Londres et Paris, puis tente une carrière religieuse comme prédicateur auprès des mineurs du Borinage, en Belgique. Ce n'est qu'en 1880, à vingt-sept ans, qu'il décide de se consacrer à l'art. En une dizaine d'années, il réalise plus de 800 tableaux et plus d'un millier de dessins.",
+        "wiki": "Vincent van Gogh"
+      }
+    },
+    {
+      "q": "Quel tableau de 1889 représente un ciel nocturne tourbillonnant au-dessus d'un village ?",
+      "choix": ["La Nuit étoilée", "Le Café de nuit", "La Chambre à Arles", "Le Semeur"],
+      "fiche": {
+        "titre": "La Nuit étoilée",
+        "texte": "La Nuit étoilée est un tableau peint par Vincent van Gogh en juin 1889, alors qu'il séjourne à l'asile de Saint-Paul-de-Mausole, à Saint-Rémy-de-Provence, où il s'est fait interner volontairement. Il représente un ciel nocturne animé de spirales et d'étoiles éclatantes, au-dessus d'un village paisible dominé par un clocher, avec au premier plan un cyprès en forme de flamme. Composée en partie de mémoire à partir de la vue de sa fenêtre, l'œuvre est conservée au Museum of Modern Art de New York.",
+        "wiki": "La Nuit étoilée"
+      }
+    },
+    {
+      "q": "Dans quelle ville se trouve le musée Van Gogh, qui possède la plus grande collection de ses œuvres ?",
+      "choix": ["Amsterdam", "La Haye", "Rotterdam", "Utrecht"],
+      "fiche": {
+        "titre": "Musée Van Gogh",
+        "texte": "Le musée Van Gogh est situé à Amsterdam, sur la Museumplein, non loin du Rijksmuseum. Inauguré en 1973, il abrite la plus grande collection au monde d'œuvres de Vincent van Gogh, avec environ 200 tableaux, 500 dessins et une grande partie de sa correspondance. Ce fonds provient pour l'essentiel de la collection conservée par la famille du peintre, confiée à une fondation créée à cet effet. Le musée compte parmi les plus visités des Pays-Bas.",
+        "wiki": "Musée Van Gogh"
+      }
+    },
+    {
+      "q": "Quel frère de Vincent van Gogh l'a soutenu financièrement pendant toute sa carrière ?",
+      "choix": ["Théo", "Willem", "Anton", "Pieter"],
+      "fiche": {
+        "titre": "Théo van Gogh",
+        "texte": "Théodore van Gogh, dit Théo, est le frère cadet de Vincent, né en 1857. Marchand d'art à Paris pour la maison Goupil, devenue Boussod, Valadon et Cie, il soutient financièrement son frère pendant toute sa carrière d'artiste et défend la peinture moderne. Leur abondante correspondance, dont plusieurs centaines de lettres de Vincent ont été conservées, constitue une source essentielle pour comprendre l'œuvre du peintre. Gravement malade, Théo meurt aux Pays-Bas en janvier 1891, six mois seulement après son frère, auprès duquel il repose.",
+        "wiki": "Théo van Gogh"
+      }
+    },
+    {
+      "q": "Dans quel village d'Île-de-France Van Gogh meurt-il en juillet 1890 ?",
+      "choix": ["Auvers-sur-Oise", "Barbizon", "Chatou", "Moret-sur-Loing"],
+      "fiche": {
+        "titre": "Auvers-sur-Oise",
+        "texte": "Auvers-sur-Oise est un village du Val-d'Oise où Vincent van Gogh s'installe en mai 1890, à sa sortie de l'asile, pour être suivi par le docteur Paul Gachet, ami des artistes. Logé à l'auberge Ravoux, il y peint à un rythme effréné plus de soixante-dix toiles en à peine deux mois, dont « L'Église d'Auvers-sur-Oise ». Le 27 juillet 1890, il est blessé par une balle de revolver, vraisemblablement tirée par lui-même, et meurt deux jours plus tard. Il est enterré dans le cimetière du village.",
+        "wiki": "Auvers-sur-Oise"
+      }
+    },
+    {
+      "q": "Quel tableau de Van Gogh, peint en 1885, montre une famille de paysans attablée à la lueur d'une lampe ?",
+      "choix": ["Les Mangeurs de pommes de terre", "Le Repas des paysans", "Le Souper des tisserands", "La Soupe du soir"],
+      "fiche": {
+        "titre": "Les Mangeurs de pommes de terre",
+        "texte": "Les Mangeurs de pommes de terre est un tableau peint par Vincent van Gogh en avril 1885 à Nuenen, aux Pays-Bas, où vivaient alors ses parents. Il représente cinq paysans réunis à la lueur d'une lampe à pétrole autour d'un plat de pommes de terre. Van Gogh voulait montrer que ces gens, qui mangent avec les mains qui ont travaillé la terre, ont « honnêtement gagné leur nourriture ». Considéré par l'artiste comme sa première œuvre majeure, ce tableau aux tons sombres contraste fortement avec la palette éclatante de ses années françaises.",
+        "wiki": "Les Mangeurs de pommes de terre"
+      }
+    },
+    {
+      "q": "Quel tableau, acheté par Anna Boch en 1890, passe pour le seul vendu par Van Gogh de son vivant ?",
+      "choix": ["La Vigne rouge", "Les Iris", "Champ de blé aux corbeaux", "L'Arlésienne"],
+      "fiche": {
+        "titre": "La Vigne rouge",
+        "texte": "La Vigne rouge est un tableau peint par Vincent van Gogh à Arles en novembre 1888, représentant des vendangeuses dans un vignoble aux couleurs flamboyantes sous un soleil couchant. Exposé à Bruxelles au Salon des XX en 1890, il est acheté pour 400 francs par la peintre belge Anna Boch, sœur du peintre Eugène Boch, ami de Van Gogh. Il est souvent présenté comme le seul tableau vendu par l'artiste de son vivant, même si quelques autres ventes plus modestes sont attestées. Il est conservé au musée Pouchkine de Moscou.",
+        "wiki": "La Vigne rouge"
+      }
+    },
+    {
+      "q": "Quel métier exerçait le « père Tanguy », dont Van Gogh a peint plusieurs portraits ?",
+      "choix": ["Marchand de couleurs", "Facteur", "Médecin", "Aubergiste"],
+      "fiche": {
+        "titre": "Le père Tanguy",
+        "texte": "Julien Tanguy, surnommé le « père Tanguy », est un marchand de couleurs installé rue Clauzel, à Paris, au pied de Montmartre. Ancien communard au grand cœur, il fournit en toiles et en pigments de jeunes peintres désargentés, comme Cézanne, Gauguin ou Van Gogh, acceptant souvent des tableaux en paiement, qu'il expose dans sa boutique. Van Gogh fait son portrait à plusieurs reprises en 1887, notamment sur un fond couvert d'estampes japonaises. L'une de ces versions est conservée au musée Rodin, à Paris.",
+        "wiki": "Julien Tanguy"
+      }
+    }
+  ]
+}

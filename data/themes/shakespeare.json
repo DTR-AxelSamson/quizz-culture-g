@@ -1,0 +1,99 @@
+{
+  "id": "shakespeare",
+  "titre": "William Shakespeare",
+  "categorie": "Littérature",
+  "emoji": "🎭",
+  "accroche": "Amours tragiques, rois sanguinaires et fées facétieuses : entrez dans le théâtre du plus célèbre dramaturge anglais.",
+  "questions": [
+    {
+      "q": "Dans quelle pièce de Shakespeare deux jeunes amants de Vérone sont-ils séparés par la haine de leurs familles ?",
+      "choix": ["Roméo et Juliette", "Othello", "Le Conte d'hiver", "La Tempête"],
+      "fiche": {
+        "titre": "Roméo et Juliette",
+        "texte": "Roméo et Juliette est une tragédie de William Shakespeare écrite vers 1595. À Vérone, deux jeunes gens, Roméo Montaigu et Juliette Capulet, tombent amoureux alors que leurs familles se vouent une haine ancestrale. Mariés en secret par frère Laurent, ils sont séparés par l'exil de Roméo, puis victimes d'un tragique malentendu qui les conduit tous deux au suicide. La scène du balcon est devenue un symbole universel de l'amour, et la pièce a inspiré d'innombrables adaptations, dont la comédie musicale « West Side Story ».",
+        "wiki": "Roméo et Juliette"
+      }
+    },
+    {
+      "q": "Quel personnage de Shakespeare prononce la célèbre tirade « Être ou ne pas être » ?",
+      "choix": ["Hamlet", "Macbeth", "Le roi Lear", "Othello"],
+      "fiche": {
+        "titre": "Hamlet",
+        "texte": "Hamlet est le héros de la tragédie du même nom, écrite par Shakespeare vers 1600. Prince du Danemark, il apprend du spectre de son père que celui-ci a été assassiné par son propre frère Claudius, qui a ensuite épousé la reine Gertrude et pris le trône. Rongé par le doute, Hamlet feint la folie pour préparer sa vengeance. Son monologue « Être ou ne pas être, telle est la question » est l'un des passages les plus célèbres du théâtre. La pièce se déroule au château d'Elseneur.",
+        "wiki": "Hamlet"
+      }
+    },
+    {
+      "q": "Dans quelle ville anglaise William Shakespeare est-il né en 1564 ?",
+      "choix": ["Stratford-upon-Avon", "Londres", "Oxford", "Canterbury"],
+      "fiche": {
+        "titre": "Stratford-upon-Avon",
+        "texte": "Stratford-upon-Avon est une ville du Warwickshire, dans le centre de l'Angleterre, où William Shakespeare est né en avril 1564 et a été baptisé le 26 avril. Fils d'un gantier, John Shakespeare, il y grandit avant de partir tenter sa chance à Londres comme acteur et auteur. Devenu prospère, il revient s'installer dans sa ville natale, où il est enterré dans l'église de la Sainte-Trinité. Sa maison natale, sur Henley Street, attire chaque année de nombreux visiteurs.",
+        "wiki": "Stratford-upon-Avon"
+      }
+    },
+    {
+      "q": "Comment s'appelle le théâtre londonien construit en 1599 où la troupe de Shakespeare jouait ses pièces ?",
+      "choix": ["Le Globe", "Le Rose", "Le Swan", "Le Hope"],
+      "fiche": {
+        "titre": "Le Globe",
+        "texte": "Le Globe est un théâtre élisabéthain construit en 1599 sur la rive sud de la Tamise, à Southwark, par la troupe de Shakespeare, les Lord Chamberlain's Men. De forme circulaire et à ciel ouvert, il pouvait accueillir environ 3 000 spectateurs, dont les plus modestes restaient debout autour de la scène. Le bâtiment brûle en 1613 lors d'une représentation de « Henri VIII », à cause d'un coup de canon tiré pendant le spectacle, puis est reconstruit. Une réplique moderne, le Shakespeare's Globe, a ouvert en 1997 près du site d'origine.",
+        "wiki": "Globe Theatre"
+      }
+    },
+    {
+      "q": "Dans Macbeth, qui prédit au héros qu'il deviendra roi d'Écosse ?",
+      "choix": ["Trois sorcières", "Le spectre de son père", "Un devin aveugle", "Un fou du roi"],
+      "fiche": {
+        "titre": "Macbeth",
+        "texte": "Macbeth est une tragédie de Shakespeare écrite vers 1606, inspirée de l'histoire écossaise. Au retour d'une bataille, le général Macbeth rencontre trois sorcières qui lui prédisent qu'il sera roi. Poussé par son épouse, la terrible Lady Macbeth, il assassine le roi Duncan pendant son sommeil et s'empare du trône. Mais le crime l'entraîne dans une spirale de meurtres et de paranoïa, tandis que Lady Macbeth sombre dans la folie. Par superstition, les comédiens évitent souvent de prononcer le titre de la pièce.",
+        "wiki": "Macbeth (Shakespeare)"
+      }
+    },
+    {
+      "q": "Quel roi de Shakespeare s'écrie « Mon royaume pour un cheval ! » sur le champ de bataille ?",
+      "choix": ["Richard III", "Henri V", "Le roi Lear", "Jules César"],
+      "fiche": {
+        "titre": "Richard III",
+        "texte": "Richard III est une pièce historique de Shakespeare écrite vers 1592, qui retrace l'ascension sanglante du duc de Gloucester vers le trône d'Angleterre. Présenté comme un bossu difforme, cynique et manipulateur, Richard élimine un à un ceux qui le séparent de la couronne, dont ses jeunes neveux enfermés dans la Tour de Londres. Désarçonné lors de la bataille de Bosworth, en 1485, il lance le célèbre cri « Mon royaume pour un cheval ! » avant d'être tué par le futur Henri VII, premier roi de la dynastie Tudor.",
+        "wiki": "Richard III (Shakespeare)"
+      }
+    },
+    {
+      "q": "Dans Le Marchand de Venise, quel usurier exige une livre de chair en garantie d'un prêt ?",
+      "choix": ["Shylock", "Antonio", "Bassanio", "Lorenzo"],
+      "fiche": {
+        "titre": "Shylock",
+        "texte": "Shylock est l'un des personnages principaux du « Marchand de Venise », comédie de Shakespeare écrite vers 1597. Usurier juif méprisé par les chrétiens de Venise, il accepte de prêter de l'argent au marchand Antonio, qui veut aider son ami Bassanio, à condition de pouvoir prélever une livre de sa chair s'il ne rembourse pas à temps. Lors du procès, Portia, déguisée en docteur en droit, le déjoue : il peut prendre la chair, mais sans verser une goutte de sang. Le personnage reste l'un des plus discutés du répertoire.",
+        "wiki": "Le Marchand de Venise"
+      }
+    },
+    {
+      "q": "Dans quelle pièce de Shakespeare le lutin Puck sème-t-il la confusion parmi des amoureux ?",
+      "choix": ["Le Songe d'une nuit d'été", "La Nuit des rois", "Comme il vous plaira", "Beaucoup de bruit pour rien"],
+      "fiche": {
+        "titre": "Le Songe d'une nuit d'été",
+        "texte": "Le Songe d'une nuit d'été est une comédie de Shakespeare écrite vers 1595. Dans une forêt proche d'Athènes, deux couples de jeunes amoureux, une troupe d'artisans répétant une pièce et le monde des fées se croisent le temps d'une nuit magique. Chargé par Obéron, roi des fées, de verser un philtre d'amour sur les yeux d'un amant, le malicieux lutin Puck se trompe de cible et provoque un joyeux chaos. Il affuble aussi le tisserand Bottom d'une tête d'âne, dont s'éprend la reine Titania.",
+        "wiki": "Le Songe d'une nuit d'été"
+      }
+    },
+    {
+      "q": "Comment s'appelait l'épouse de William Shakespeare ?",
+      "choix": ["Anne Hathaway", "Mary Arden", "Susanna Hall", "Elizabeth Vernon"],
+      "fiche": {
+        "titre": "Anne Hathaway",
+        "texte": "Anne Hathaway épouse William Shakespeare en 1582 à Stratford-upon-Avon ; elle a alors vingt-six ans et lui seulement dix-huit. Le couple a trois enfants : Susanna, puis les jumeaux Hamnet et Judith, nés en 1585. Hamnet meurt à onze ans, en 1596. Pendant que son mari mène sa carrière à Londres, Anne reste à Stratford. Dans son testament, Shakespeare ne lui lègue que son « deuxième meilleur lit », une clause qui a beaucoup intrigué les historiens. Elle meurt en 1623.",
+        "wiki": "William Shakespeare"
+      }
+    },
+    {
+      "q": "Combien de sonnets compte le recueil de Shakespeare publié en 1609 ?",
+      "choix": ["154", "100", "126", "212"],
+      "fiche": {
+        "titre": "Les Sonnets de Shakespeare",
+        "texte": "Les Sonnets de Shakespeare sont un recueil de 154 poèmes publiés en 1609 par l'éditeur Thomas Thorpe, avec une énigmatique dédicace à « Mr. W. H. », dont l'identité reste débattue. Les 126 premiers s'adressent pour la plupart à un beau jeune homme, le « Fair Youth », que le poète exhorte notamment à se marier pour perpétuer sa beauté. Les suivants évoquent une mystérieuse « Dame brune ». Écrits en pentamètres iambiques selon la forme du sonnet élisabéthain, ils comptent parmi les sommets de la poésie anglaise.",
+        "wiki": "Sonnets de Shakespeare"
+      }
+    }
+  ]
+}
