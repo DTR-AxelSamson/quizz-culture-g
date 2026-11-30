@@ -1,0 +1,99 @@
+{
+  "id": "medicis",
+  "titre": "Les Médicis et Florence",
+  "categorie": "Histoire",
+  "emoji": "⚜️",
+  "accroche": "Banquiers, mécènes, papes et reines : découvrez la dynastie qui fit de Florence le berceau de la Renaissance.",
+  "questions": [
+    {
+      "q": "Dans quelle ville italienne la famille Médicis a-t-elle exercé le pouvoir ?",
+      "choix": ["Florence", "Venise", "Milan", "Gênes"],
+      "fiche": {
+        "titre": "Famille de Médicis",
+        "texte": "Les Médicis sont une famille florentine qui domine la vie politique de Florence à partir du XVe siècle. D'abord simples citoyens influents dans une république, ils deviennent ducs de Florence en 1532, puis grands-ducs de Toscane en 1569. Grands mécènes, ils protègent artistes, architectes et savants, contribuant à faire de leur ville le foyer de la Renaissance. La dynastie s'éteint en 1737 avec la mort du grand-duc Jean-Gaston, et la dernière héritière lègue les collections familiales à la ville de Florence.",
+        "wiki": "Famille de Médicis"
+      }
+    },
+    {
+      "q": "Quel Médicis, protecteur des artistes de la Renaissance, est surnommé « le Magnifique » ?",
+      "choix": ["Laurent", "Cosme", "Julien", "Pierre"],
+      "fiche": {
+        "titre": "Laurent le Magnifique",
+        "texte": "Laurent de Médicis, dit Laurent le Magnifique, dirige Florence de 1469 à sa mort en 1492. Homme politique habile, il s'efforce de maintenir l'équilibre entre les États italiens. Poète lui-même, il réunit autour de lui humanistes et philosophes, et protège des artistes comme Botticelli et le jeune Michel-Ange, qu'il accueille dans son palais. Son époque est considérée comme l'âge d'or de la Renaissance florentine, même si la banque familiale décline sous son gouvernement.",
+        "wiki": "Laurent de Médicis"
+      }
+    },
+    {
+      "q": "Quelle Florentine de la famille Médicis devint reine de France en épousant Henri II ?",
+      "choix": ["Catherine de Médicis", "Marie de Médicis", "Anne d'Autriche", "Marguerite de Valois"],
+      "fiche": {
+        "titre": "Catherine de Médicis",
+        "texte": "Catherine de Médicis, née à Florence en 1519, épouse en 1533 le futur Henri II, fils de François Ier. Reine de France de 1547 à 1559, elle joue un rôle politique majeur après la mort accidentelle de son mari, lors d'un tournoi. Mère de trois rois, François II, Charles IX et Henri III, elle exerce la régence et tente de concilier catholiques et protestants pendant les guerres de Religion. Son nom reste associé au massacre de la Saint-Barthélemy, en 1572. Elle meurt en 1589.",
+        "wiki": "Catherine de Médicis"
+      }
+    },
+    {
+      "q": "Quel Médicis, banquier et homme d'État, fut honoré du titre de « Père de la patrie » ?",
+      "choix": ["Cosme l'Ancien", "Laurent le Magnifique", "Julien de Médicis", "Pierre le Goutteux"],
+      "fiche": {
+        "titre": "Cosme l'Ancien",
+        "texte": "Cosme de Médicis, dit Cosme l'Ancien, est un banquier florentin qui fonde au XVe siècle la puissance politique de sa famille. À la tête de la banque Médicis, l'une des plus prospères d'Europe, il est exilé en 1433 par ses rivaux, puis revient triomphalement à Florence l'année suivante. Sans jamais porter de titre officiel, il gouverne de fait la cité jusqu'à sa mort en 1464. Mécène de Donatello et de Brunelleschi, il reçoit après sa mort le titre de « Pater patriae », Père de la patrie.",
+        "wiki": "Cosme de Médicis"
+      }
+    },
+    {
+      "q": "Quel complot de 1478 coûta la vie à Julien de Médicis, poignardé dans la cathédrale de Florence ?",
+      "choix": ["La conjuration des Pazzi", "La conjuration des Strozzi", "La conjuration des Albizzi", "La conjuration des Sforza"],
+      "fiche": {
+        "titre": "Conjuration des Pazzi",
+        "texte": "La conjuration des Pazzi est un complot ourdi par la famille de banquiers florentins Pazzi, rivale des Médicis, avec le soutien du pape Sixte IV. Le 26 avril 1478, pendant la messe dans la cathédrale Santa Maria del Fiore, les conjurés attaquent les deux frères Médicis : Julien est tué, mais Laurent, seulement blessé, parvient à se réfugier dans la sacristie. Le peuple de Florence prend le parti des Médicis et la répression est impitoyable : plusieurs conjurés, dont l'archevêque de Pise, sont pendus aux fenêtres du palais de la Seigneurie.",
+        "wiki": "Conjuration des Pazzi"
+      }
+    },
+    {
+      "q": "Quel moine dominicain domina Florence après l'expulsion des Médicis en 1494, avant de finir sur le bûcher ?",
+      "choix": ["Jérôme Savonarole", "Nicolas Machiavel", "Pic de la Mirandole", "Marsile Ficin"],
+      "fiche": {
+        "titre": "Jérôme Savonarole",
+        "texte": "Jérôme Savonarole est un frère dominicain originaire de Ferrare, prieur du couvent San Marco de Florence. Ses sermons enflammés contre le luxe, la corruption de l'Église et le pouvoir des Médicis lui valent une immense audience. Après l'expulsion de la famille en 1494, il exerce une influence considérable sur la république florentine et organise des « bûchers des vanités » où sont brûlés objets de luxe et œuvres jugées immorales. Excommunié par le pape Alexandre VI, il est pendu puis brûlé sur la place de la Seigneurie en 1498.",
+        "wiki": "Jérôme Savonarole"
+      }
+    },
+    {
+      "q": "Quel penseur florentin dédia son traité « Le Prince » à Laurent II de Médicis ?",
+      "choix": ["Nicolas Machiavel", "François Guichardin", "Baldassare Castiglione", "Leon Battista Alberti"],
+      "fiche": {
+        "titre": "Nicolas Machiavel",
+        "texte": "Nicolas Machiavel est un diplomate et penseur politique florentin, secrétaire de la chancellerie de la République de Florence de 1498 à 1512. Écarté du pouvoir au retour des Médicis, emprisonné puis exilé dans sa propriété près de San Casciano, il rédige en 1513 « Le Prince », qu'il dédie à Laurent II de Médicis dans l'espoir de rentrer en grâce. Ce traité, qui sépare l'art de gouverner de la morale traditionnelle, n'est publié qu'en 1532. Il a donné naissance à l'adjectif « machiavélique ».",
+        "wiki": "Nicolas Machiavel"
+      }
+    },
+    {
+      "q": "Quel savant baptisa « astres médicéens » les satellites de Jupiter qu'il découvrit en 1610 ?",
+      "choix": ["Galilée", "Nicolas Copernic", "Johannes Kepler", "Tycho Brahe"],
+      "fiche": {
+        "titre": "Galilée",
+        "texte": "Galilée est un mathématicien, physicien et astronome italien, l'un des fondateurs de la science moderne. En janvier 1610, en observant le ciel avec une lunette qu'il a perfectionnée, il découvre quatre satellites de Jupiter. Il les baptise « astres médicéens » en l'honneur de Cosme II de Médicis, grand-duc de Toscane, dont il obtient la protection et le titre de premier mathématicien et philosophe. Défenseur de l'héliocentrisme, il est condamné par l'Inquisition en 1633.",
+        "wiki": "Galilée (savant)"
+      }
+    },
+    {
+      "q": "Quel musée de Florence occupe le bâtiment construit par Vasari pour les bureaux administratifs des Médicis ?",
+      "choix": ["La galerie des Offices", "Le palais Pitti", "Le Bargello", "La galerie de l'Académie"],
+      "fiche": {
+        "titre": "Galerie des Offices",
+        "texte": "La galerie des Offices, ou Uffizi en italien, est l'un des plus célèbres musées du monde. Le bâtiment est construit à partir de 1560 par l'architecte et peintre Giorgio Vasari, à la demande du duc Cosme Ier de Médicis, pour abriter les « offices », c'est-à-dire les bureaux de l'administration et des magistratures florentines. Les Médicis y installent peu à peu leurs collections d'art. Le musée conserve notamment « La Naissance de Vénus » et « Le Printemps » de Botticelli.",
+        "wiki": "Galerie des Offices"
+      }
+    },
+    {
+      "q": "Quel pape, fils de Laurent le Magnifique, excommunia Martin Luther en 1521 ?",
+      "choix": ["Léon X", "Clément VII", "Jules II", "Pie IV"],
+      "fiche": {
+        "titre": "Léon X",
+        "texte": "Léon X, né Jean de Médicis, est le deuxième fils de Laurent le Magnifique. Fait cardinal à seulement treize ans, il est élu pape en 1513. Grand mécène, il soutient Raphaël et poursuit la reconstruction de la basilique Saint-Pierre de Rome, qu'il finance notamment par la vente d'indulgences. Cette pratique provoque la révolte de Martin Luther, que Léon X condamne par une bulle en 1520, puis excommunie en janvier 1521. Il meurt la même année, peu avant que la Réforme ne se répande dans une grande partie de l'Europe.",
+        "wiki": "Léon X"
+      }
+    }
+  ]
+}
