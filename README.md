@@ -6,6 +6,7 @@ Un quiz de culture générale par jour, à installer sur son téléphone (PWA).
 - **Une fiche pour chaque erreur** : un résumé à retenir, complété par l'introduction de l'article Wikipédia (chargée à la demande, jamais stockée).
 - **Bibliothèque de fiches** : recherche, fiches « à revoir » / « acquises », et un mode **Réviser mes erreurs** qui repose les questions ratées.
 - **Scores** : série de jours, taux de réussite, graphique des 30 derniers jours, réussite par catégorie, historique complet.
+- **Rejouer un quiz passé** depuis son récap : le score d'origine est conservé, le meilleur score en rejouant s'affiche à côté.
 - **Léger** : tout l'historique tient en quelques Ko dans le `localStorage` (pour chaque jour : l'id du thème et les réponses choisies). Les fiches sont reconstruites à partir des fichiers de thèmes. Export / import des données en bas de l'écran Scores.
 - **Hors ligne** : un service worker garde l'app et les thèmes déjà joués en cache.
 
@@ -15,7 +16,7 @@ Pas de dépendance, pas de build : HTML, CSS et JavaScript natifs.
 
 1. Fusionner la branche dans `main`.
 2. Sur GitHub : **Settings → Pages → Build and deployment → Source : Deploy from a branch**, branche `main`, dossier `/ (root)`.
-3. L'app est servie sur `https://<utilisateur>.github.io/quizz-cultureG/`.
+3. L'app est servie sur `https://<utilisateur>.github.io/quizz-culture-g/`.
 
 ## Installer sur le téléphone
 
