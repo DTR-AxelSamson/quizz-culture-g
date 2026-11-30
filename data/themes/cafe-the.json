@@ -7,7 +7,7 @@
   "questions": [
     {
       "q": "De quel pays le thé est-il originaire ?",
-      "choix": ["La Chine", "L'Inde", "Le Japon", "Le Sri Lanka"],
+      "choix": ["La Chine", "Le Japon", "Le Sri Lanka", "L'Angleterre"],
       "fiche": {
         "titre": "Thé",
         "texte": "Le thé est une boisson obtenue par infusion des feuilles du théier, Camellia sinensis, un arbuste originaire de Chine. Selon la légende, l'empereur mythique Shennong l'aurait découvert vers 2737 av. J.-C., lorsque des feuilles tombèrent dans l'eau qu'il faisait bouillir. Consommé en Chine depuis l'Antiquité, le thé gagne le Japon au Moyen Âge, puis l'Europe au XVIIe siècle grâce aux marchands néerlandais. Thé vert, noir ou oolong proviennent de la même plante, seul le traitement des feuilles diffère.",
