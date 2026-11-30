@@ -33,6 +33,7 @@ const ICONS = {
   back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
   chev: '<svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
+  replay: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
   share: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
 };
 
@@ -152,6 +153,7 @@ const routes = {
   jour: viewDay,
   fiches: viewFiches,
   revision: viewRevision,
+  rejouer: viewReplay,
   scores: viewScores,
 };
 
@@ -161,9 +163,9 @@ async function render() {
   if (!sheet.hidden) hideSheet();
   const [, name = '', arg] = location.hash.split('/');
   const view = routes[name] || viewHome;
-  const tab = name === 'fiches' || name === 'revision' ? 'fiches' : name === 'scores' || name === 'jour' ? 'scores' : 'home';
+  const tab = name === 'fiches' || name === 'revision' ? 'fiches' : name === 'scores' || name === 'jour' || name === 'rejouer' ? 'scores' : 'home';
   tabbar.querySelectorAll('a').forEach((a) => a.classList.toggle('on', a.dataset.tab === tab));
-  document.body.classList.toggle('immersive', name === 'quiz' || name === 'revision');
+  document.body.classList.toggle('immersive', name === 'quiz' || name === 'revision' || name === 'rejouer');
   try {
     await view(arg, () => seq === renderSeq);
   } catch (e) {
@@ -380,6 +382,38 @@ async function share(text) {
   } catch { /* partage annulé */ }
 }
 
+function questionListHTML(theme, answers) {
+  return `<ul class="qlist">
+    ${theme.questions.map((q, i) => {
+      const c = answers[i];
+      const st = c === undefined ? 'none' : c === 0 ? 'good' : 'bad';
+      const sub = c === undefined ? 'Pas encore répondu' : c === 0 ? q.choix[0] : `${q.choix[c]} → ${q.choix[0]}`;
+      const mastered = st === 'bad' && store.mastered[`${theme.id}:${i}`];
+      return `<li><button class="qitem ${mastered ? 'mastered' : ''}" data-i="${i}" ${c === undefined ? 'disabled' : ''}>
+        <span class="mark ${st}">${st === 'good' ? '✓' : st === 'bad' ? '✕' : i + 1}</span>
+        <span class="body"><b>${esc(q.fiche.titre)}</b><span>${esc(sub)}</span></span>
+        ${c === undefined ? '' : ICONS.chev}
+      </button></li>`;
+    }).join('')}
+  </ul>`;
+}
+
+function bindQuestionList(theme, answers) {
+  app.querySelector('.qlist').addEventListener('click', (ev) => {
+    const b = ev.target.closest('.qitem');
+    if (!b || b.disabled) return;
+    const i = Number(b.dataset.i);
+    openFiche({ theme, i, chosen: answers[i], onChange: () => render() });
+  });
+}
+
+function animateRing() {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const v = app.querySelector('.ring .val');
+    if (v) v.style.strokeDashoffset = v.dataset.target;
+  }));
+}
+
 async function viewDay(key, alive) {
   const rec = store.days[key];
   if (!rec) return go('#/');
@@ -389,6 +423,8 @@ async function viewDay(key, alive) {
   const s = scoreOf(rec);
   const [h, p] = scoreMessage(s, rec.n);
   const isToday = key === dayKey();
+  // Le quiz du jour en cours se termine d'abord ; tous les autres peuvent être rejoués.
+  const canReplay = done || !isToday;
 
   app.innerHTML = `
     <div class="fade-in">
@@ -405,34 +441,80 @@ async function viewDay(key, alive) {
           </div>` : `
           <h2>Quiz inachevé</h2><p>${rec.a.length} question${rec.a.length > 1 ? 's' : ''} sur ${rec.n} répondue${rec.a.length > 1 ? 's' : ''}.</p>
           ${isToday ? '<a class="btn accent block" href="#/quiz">Reprendre</a>' : ''}`}
+        ${canReplay ? `
+          <a class="btn ${done ? 'ghost' : 'accent'} block replay-btn" href="#/rejouer/${key}">${ICONS.replay} Refaire ce quiz</a>
+          ${rec.b !== undefined ? `<p class="replay-best">Meilleur score en rejouant : <b>${rec.b}/${rec.n}</b></p>` : ''}` : ''}
       </section>
       <h2 class="section-title">Les questions</h2>
       <p class="muted" style="margin:-6px 0 12px;font-size:14px">Touche une question pour ouvrir sa fiche.</p>
-      <ul class="qlist">
-        ${theme.questions.map((q, i) => {
-          const c = rec.a[i];
-          const st = c === undefined ? 'none' : c === 0 ? 'good' : 'bad';
-          const sub = c === undefined ? 'Pas encore répondu' : c === 0 ? q.choix[0] : `${q.choix[c]} → ${q.choix[0]}`;
-          const mastered = st === 'bad' && store.mastered[`${theme.id}:${i}`];
-          return `<li><button class="qitem ${mastered ? 'mastered' : ''}" data-i="${i}" ${c === undefined ? 'disabled' : ''}>
-            <span class="mark ${st}">${st === 'good' ? '✓' : st === 'bad' ? '✕' : i + 1}</span>
-            <span class="body"><b>${esc(q.fiche.titre)}</b><span>${esc(sub)}</span></span>
-            ${c === undefined ? '' : ICONS.chev}
-          </button></li>`;
-        }).join('')}
-      </ul>
+      ${questionListHTML(theme, rec.a)}
     </div>`;
 
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    const v = app.querySelector('.ring .val');
-    if (v) v.style.strokeDashoffset = v.dataset.target;
-  }));
+  animateRing();
   document.getElementById('share')?.addEventListener('click', () => share(shareText(key, rec, theme)));
-  app.querySelector('.qlist').addEventListener('click', (ev) => {
-    const b = ev.target.closest('.qitem');
-    if (!b || b.disabled) return;
-    const i = Number(b.dataset.i);
-    openFiche({ theme, i, chosen: rec.a[i], onChange: () => render() });
+  bindQuestionList(theme, rec.a);
+}
+
+/* ---------------------------------------------------------------- replay */
+
+// Rejouer un quiz passé : le score d'origine n'est pas modifié, seul le meilleur
+// score obtenu en rejouant est conservé (rec.b).
+async function viewReplay(key, alive) {
+  const rec = store.days[key];
+  if (!rec) return go('#/scores');
+  const theme = await loadTheme(rec.t);
+  if (!alive()) return;
+  if (key === dayKey() && !isDone(rec)) return go('#/quiz');
+  const answers = [];
+  const salt = Math.random().toString(36).slice(2);
+
+  runQuiz({
+    items: theme.questions.map((_, i) => ({ theme, i })),
+    answers,
+    seedFor: (idx) => `replay:${salt}:${theme.id}:${idx}`,
+    label: (t) => `Rejouer · ${t.titre}`,
+    onAnswer: (idx, orig) => {
+      const ref = `${theme.id}:${idx}`;
+      if (orig === 0 && !store.mastered[ref] && errorRefs().some((e) => e.ref === ref)) {
+        store.mastered[ref] = dayKey();
+        save();
+      }
+    },
+    onQuit: () => go(`#/jour/${key}`),
+    onFinish: () => {
+      const s = answers.filter((c) => c === 0).length;
+      const previousBest = rec.b;
+      rec.b = Math.max(rec.b ?? 0, s);
+      save();
+      const [h, p] = scoreMessage(s, answers.length);
+      const record = previousBest !== undefined && s > previousBest;
+      app.innerHTML = `
+        <div class="fade-in">
+          <div class="quiz-top">
+            <a class="icon-btn" href="#/jour/${key}" aria-label="Retour">${ICONS.back}</a>
+            <span class="eyebrow" style="flex:1">Quiz rejoué · ${esc(fmtLong.format(keyToDate(key)))}</span>
+          </div>
+          <section class="card results-hero">
+            <p class="eyebrow">${esc(theme.emoji)} ${esc(theme.titre)}</p>
+            ${ringSVG(s, answers.length)}
+            <h2>${record ? 'Nouveau record ! 🎯' : h}</h2>
+            <p>${record ? `Tu bats ton meilleur score (${previousBest}/${rec.n}).` : p}</p>
+            <div class="replay-compare">
+              <span>La première fois <b>${isDone(rec) ? `${scoreOf(rec)}/${rec.n}` : '–'}</b></span>
+              <span>Meilleur en rejouant <b>${rec.b}/${rec.n}</b></span>
+            </div>
+            <div class="results-actions">
+              <button class="btn ghost" id="again">${ICONS.replay} Rejouer</button>
+              <a class="btn" href="#/jour/${key}">Récap du jour</a>
+            </div>
+          </section>
+          <h2 class="section-title">Cette partie</h2>
+          ${questionListHTML(theme, answers)}
+        </div>`;
+      animateRing();
+      document.getElementById('again').addEventListener('click', () => render());
+      bindQuestionList(theme, answers);
+    },
   });
 }
 
@@ -675,7 +757,7 @@ async function viewScores(_, alive) {
           const m = meta(rec.t);
           return `<a class="qitem hist-item" href="#/jour/${k}">
             <span class="emo">${esc(m.emoji)}</span>
-            <span class="body"><b>${esc(m.titre)}</b><span>${esc(cap(fmtLong.format(keyToDate(k))))}</span></span>
+            <span class="body"><b>${esc(m.titre)}</b><span>${esc(cap(fmtLong.format(keyToDate(k))))}${rec.b !== undefined ? ` · rejoué ${rec.b}/${rec.n}` : ''}</span></span>
             <span class="score">${isDone(rec) ? `${scoreOf(rec)}<span class="muted" style="font-size:14px">/${rec.n}</span>` : '<span class="chip">en cours</span>'}</span>
           </a>`;
         }).join('')}
@@ -897,7 +979,7 @@ async function boot() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && dayKey() !== currentDay) {
       currentDay = dayKey();
-      if (!location.hash.startsWith('#/quiz') && !location.hash.startsWith('#/revision')) render();
+      if (!/^#\/(quiz|revision|rejouer)/.test(location.hash)) render();
     }
   });
   render();
